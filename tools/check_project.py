@@ -76,19 +76,29 @@ def run_engine(engine, name, arguments, environment, logs, timeout, expected_mar
     error_lines = [line for line in output.splitlines()
                    if line.startswith(("ERROR:", "SCRIPT ERROR:"))]
     known_cleanup = False
+    known_dummy_cleanup = False
     if name == "startup":
         held_resources = re.findall(r"Resource still in use: (.*?) \(", output)
         known_cleanup = bool(held_resources) and set(held_resources) == {"res://audio/scene_audio/gate.mp3"}
         if known_cleanup:
             error_lines = [line for line in error_lines
-                           if line != 'ERROR: Parameter "t" is null.'
-                           and not re.match(r"ERROR: 1 resources still in use at exit[.( ]", line)]
+                           if not re.match(r"ERROR: 1 resources still in use at exit[.( ]", line)]
+        # Godot 4.7.1's headless renderer can report this exact shutdown pair.
+        # Match the renderer and its stack location; unrelated null/texture errors still fail.
+        dummy_pattern = r"^ERROR: \d+ RID allocations of type 'PN13RendererDummy14TextureStorage12DummyTextureE' were leaked at exit\.$"
+        known_dummy_cleanup = ("texture_2d_initialize (./servers/rendering/dummy/storage/texture_storage.h:85)" in output
+                               and any(re.match(dummy_pattern, line) for line in error_lines))
+        if known_dummy_cleanup:
+            error_lines = [line for line in error_lines
+                           if line != 'ERROR: Parameter "t" is null.' and not re.match(dummy_pattern, line)]
     passed = result.returncode == 0 and not error_lines
     if expected_marker and expected_marker not in output:
         passed = False
     print(f"[{name}] {'PASS' if passed else 'FAIL'}; log: {logs / (name + '.log')}")
     if known_cleanup:
         print("[startup] KNOWN ISSUE: gate.mp3 remains referenced at process exit; see the audio cleanup issue.")
+    if known_dummy_cleanup:
+        print("[startup] KNOWN ISSUE: Godot 4.7.1 dummy-renderer exit cleanup; tracked in issue #4.")
     for line in output.splitlines():
         if line.startswith(("[resources]", "[startup]", "[undo] FAIL")):
             print(line)

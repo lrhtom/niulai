@@ -25,6 +25,8 @@ func _run() -> void:
 			current_scene.queue_free()
 			await process_frame
 			await process_frame
+			await create_timer(0.5).timeout
+			RenderingServer.force_sync()
 			quit(0)
 			return
 		await create_timer(0.05).timeout

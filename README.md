@@ -28,7 +28,7 @@ $env:GODOT_BIN = 'C:\path\to\Godot_v4.7.1-stable_win64.exe'
 python tools/check_project.py
 ```
 
-The checks isolate their player data, import resources, load scripts and scenes, verify startup, and run the editor undo probe. They do not test visual appearance. The existing headless audio cleanup warning is recorded as a known issue, rather than silently discarded.
+The checks isolate their player data, import resources, load scripts and scenes, verify startup, and run the editor undo probe. They do not test visual appearance. The existing headless audio and dummy-renderer shutdown errors are matched narrowly, retained in logs and tracked in [issue #4](https://github.com/lrhtom/niulai/issues/4). Other engine and script errors fail the checks.
 
 ## Source map
 

@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import re
 import shutil
 import sys
 import zipfile
@@ -44,7 +45,9 @@ def source_files():
         for path in sorted(directory.rglob("*")):
             if path.is_symlink():
                 raise ValueError(f"Source symlinks are not supported: {path}")
-            if path.is_file() and "__pycache__" not in path.parts:
+            if (path.is_file() and "__pycache__" not in path.parts
+                    and path.suffix not in {".pyc", ".pyo"}
+                    and not re.search(r"\.blend\d+$", path.name)):
                 result.append(path)
     return result
 
@@ -110,6 +113,13 @@ def restore_archives(manifest_path, archives):
     entries = {item["path"]: item for item in manifest["files"]}
     if len(entries) != len(manifest["files"]):
         raise ValueError("Manifest contains duplicate file paths.")
+    volume_names = [item["file"] for item in manifest["volumes"]]
+    if len(volume_names) != len(set(volume_names)):
+        raise ValueError("Manifest contains duplicate archive volumes.")
+    if any(item["volume"] not in volume_names for item in entries.values()):
+        raise ValueError("Manifest references a missing archive volume.")
+    if manifest["total_files"] != len(entries) or manifest["total_source_bytes"] != sum(item["bytes"] for item in entries.values()):
+        raise ValueError("Manifest totals do not match its source file entries.")
     for name in entries:
         checked_destination(name)
 
