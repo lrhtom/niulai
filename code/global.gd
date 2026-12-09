@@ -1416,7 +1416,7 @@ func _go_win() -> void:
 	# **放在 save_data() 之前**，跟发工资/推夜数一样只改内存，统一由下面那一句落盘。
 	# **考核之前先记下"之前考过没有"**：这一局要是正好第一次考过，
 	# 它拿的是 2000 那封，不该再按自定义夜报酬多发一份（用户令 2026-09-10）。
-	var passed_before := PlayersData.exam_passed()
+	var passed_before: bool = PlayersData.exam_passed()
 	var promoted := _settle_exam()
 	_pay_custom(passed_before)
 	PlayersData.save_data()
