@@ -28,10 +28,11 @@ def checked_destination(relative):
     """Archive entries must stay inside the three source directories."""
     if "\\" in relative or ":" in relative:
         raise ValueError(f"Invalid archive path: {relative}")
-    path = (PROJECT / relative).resolve()
-    if not path.is_relative_to(PROJECT):
+    project_root = PROJECT.resolve()
+    path = (project_root / relative).resolve()
+    if not path.is_relative_to(project_root):
         raise ValueError(f"Archive path escapes project: {relative}")
-    if not any(path.is_relative_to(PROJECT / folder) for folder in SOURCE_DIRECTORIES):
+    if not any(path.is_relative_to(project_root / folder) for folder in SOURCE_DIRECTORIES):
         raise ValueError(f"Unexpected source directory: {relative}")
     return path
 
@@ -56,7 +57,7 @@ def create_archives(output):
     output = output.resolve()
     if output.exists() and any(output.iterdir()):
         raise ValueError("Output directory must be empty; existing archives are never overwritten.")
-    if any(output.is_relative_to(PROJECT / folder) for folder in SOURCE_DIRECTORIES):
+    if any(output.is_relative_to(PROJECT.resolve() / folder) for folder in SOURCE_DIRECTORIES):
         raise ValueError("Archive output cannot be inside an art-source directory.")
     output.mkdir(parents=True, exist_ok=True)
     groups = [[]]

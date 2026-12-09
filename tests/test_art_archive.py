@@ -44,6 +44,13 @@ class ArtArchiveRecoveryTests(unittest.TestCase):
         for relative in archive_tool.SOURCE_DIRECTORIES:
             self.assertEqual((archive_tool.PROJECT / relative / "sample.txt").read_text(encoding="utf-8"), relative)
 
+    def test_accepts_equivalent_project_path(self):
+        alias_parent = self.directory / "alias-parent"
+        alias_parent.mkdir()
+        archive_tool.PROJECT = alias_parent / ".." / "restored"
+        self.restore()
+        self.assertTrue((self.directory / "restored/art/blend/sample.txt").is_file())
+
     def test_refuses_to_overwrite_different_local_file(self):
         local = archive_tool.PROJECT / "art/blend/sample.txt"
         local.parent.mkdir(parents=True)
