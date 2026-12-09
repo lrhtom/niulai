@@ -34,7 +34,10 @@ jobs:
       - name: Run checks before export
         env:
           PYTHONUTF8: '1'
-        run: python tools/check_project.py
+        run: |
+          python -m unittest discover -s tests
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python tools/check_project.py
       - name: Export Windows game
         run: |
           New-Item -ItemType Directory -Path builds -Force | Out-Null

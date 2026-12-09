@@ -2,6 +2,8 @@
 
 A Godot game combining night-shift survival, multi-floor exploration and an in-game creation engine.
 
+[![Project checks](https://github.com/lrhtom/niulai/actions/workflows/ci.yml/badge.svg)](https://github.com/lrhtom/niulai/actions/workflows/ci.yml)
+
 [Play / download on Game Jolt](https://gamejolt.com/games/five-nights-at-niulai/1096445) · [Issues](https://github.com/lrhtom/niulai/issues) · [Art source archives](https://github.com/lrhtom/niulai/releases)
 
 ## Features
@@ -25,6 +27,7 @@ Import `project.godot` in Godot. The entry is `boot.tscn`, followed by the main 
 
 ```powershell
 $env:GODOT_BIN = 'C:\path\to\Godot_v4.7.1-stable_win64.exe'
+python -m unittest discover -s tests
 python tools/check_project.py
 ```
 
