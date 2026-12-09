@@ -1,0 +1,620 @@
+{
+ "cam": {
+  "fov": 78.0,
+  "pad": 2.0,
+  "reach": 178.0
+ },
+ "pano": {
+  "hfov": 360.0,
+  "vfov": 120.0,
+  "w": 2880,
+  "h": 960
+ },
+ "map": {
+  "file": "res://2d/ui/monitor/map_2f.png",
+  "w": 920,
+  "h": 560,
+  "ppm": 23.0
+ },
+ "rooms": {
+  "ele": {
+   "name": "电梯",
+   "sub": "",
+   "zone": "axis",
+   "size": [
+    3.0,
+    3.2
+   ],
+   "pano": "",
+   "heading": 0.0,
+   "doors": [
+    {
+     "to": "lobby",
+     "w": 1.6
+    }
+   ],
+   "code": "01",
+   "name_key": "F2_N01",
+   "map_px": [
+    328.0,
+    119.5
+   ],
+   "map_size": [
+    69.0,
+    73.6
+   ]
+  },
+  "lobby": {
+   "name": "前台 / 电梯厅",
+   "sub": "",
+   "zone": "axis",
+   "size": [
+    7.9,
+    6.0
+   ],
+   "pano": "res://2d/f2/lobby.png",
+   "heading": -136.61,
+   "doors": [
+    {
+     "to": "ele",
+     "wall": "W",
+     "w": 1.6,
+     "yaw": 140.6,
+     "half": 11.2,
+     "dist": 4.022,
+     "shut": false,
+     "px": 2564.8,
+     "py": 545.2
+    },
+    {
+     "to": "hub",
+     "wall": "S",
+     "w": 2.4,
+     "yaw": 43.4,
+     "half": 21.5,
+     "dist": 3.054,
+     "shut": false,
+     "px": 1787.1,
+     "py": 566.1
+    }
+   ],
+   "code": "02",
+   "name_key": "F2_N02",
+   "map_px": [
+    453.3,
+    131.0
+   ],
+   "map_size": [
+    181.7,
+    138.0
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "hub": {
+   "name": "中央路口",
+   "sub": "",
+   "zone": "axis",
+   "size": [
+    3.5,
+    9.4
+   ],
+   "pano": "res://2d/f2/hub.png",
+   "heading": -103.97,
+   "doors": [
+    {
+     "to": "lobby",
+     "wall": "N",
+     "w": 2.4,
+     "yaw": -104.0,
+     "half": 14.2,
+     "dist": 4.734,
+     "shut": false,
+     "px": 608.2,
+     "py": 535.3
+    },
+    {
+     "to": "corw",
+     "wall": "W",
+     "w": 2.2,
+     "yaw": 102.6,
+     "half": 15.5,
+     "dist": 3.954,
+     "shut": false,
+     "px": 2260.8,
+     "py": 546.3
+    },
+    {
+     "to": "core",
+     "wall": "E",
+     "w": 2.2,
+     "yaw": 49.5,
+     "half": 15.5,
+     "dist": 3.954,
+     "shut": false,
+     "px": 1835.7,
+     "py": 546.3
+    },
+    {
+     "to": "rest",
+     "wall": "S",
+     "w": 2.0,
+     "yaw": 76.0,
+     "half": 11.9,
+     "dist": 4.734,
+     "shut": false,
+     "px": 2048.2,
+     "py": 535.3
+    }
+   ],
+   "code": "03",
+   "name_key": "F2_N03",
+   "map_px": [
+    453.3,
+    308.1
+   ],
+   "map_size": [
+    80.5,
+    216.2
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "rest": {
+   "name": "休息室",
+   "sub": "",
+   "zone": "axis",
+   "size": [
+    9.0,
+    5.0
+   ],
+   "pano": "res://2d/f2/rest.png",
+   "heading": 0.0,
+   "doors": [
+    {
+     "to": "hub",
+     "wall": "N",
+     "w": 2.0,
+     "yaw": 0.0,
+     "half": 21.3,
+     "dist": 2.564,
+     "shut": false,
+     "px": 1440.0,
+     "py": 582.8
+    }
+   ],
+   "code": "04",
+   "name_key": "F2_N04",
+   "map_px": [
+    453.3,
+    473.7
+   ],
+   "map_size": [
+    207.0,
+    115.0
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "offw": {
+   "name": "集团员工办公室",
+   "sub": "西",
+   "zone": "west",
+   "size": [
+    11.2,
+    7.0
+   ],
+   "pano": "res://2d/f2/offw.png",
+   "heading": 123.12,
+   "doors": [
+    {
+     "to": "corw",
+     "wall": "S",
+     "w": 1.4,
+     "yaw": -84.1,
+     "half": 10.0,
+     "dist": 3.977,
+     "shut": false,
+     "px": 767.2,
+     "py": 545.9
+    },
+    {
+     "to": "mgr",
+     "wall": "E",
+     "w": 1.3,
+     "yaw": -146.9,
+     "half": 6.6,
+     "dist": 5.629,
+     "shut": false,
+     "px": 265.0,
+     "py": 526.5
+    }
+   ],
+   "code": "05",
+   "name_key": "F2_N05",
+   "map_px": [
+    180.8,
+    280.5
+   ],
+   "map_size": [
+    257.6,
+    161.0
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "mgr": {
+   "name": "经理办公室",
+   "sub": "",
+   "zone": "west",
+   "size": [
+    4.5,
+    7.0
+   ],
+   "pano": "res://2d/f2/mgr.png",
+   "heading": -132.6,
+   "doors": [
+    {
+     "to": "corw",
+     "wall": "S",
+     "w": 1.4,
+     "yaw": 47.4,
+     "half": 11.2,
+     "dist": 3.546,
+     "shut": false,
+     "px": 1819.2,
+     "py": 554.0
+    },
+    {
+     "to": "offw",
+     "wall": "W",
+     "w": 1.3,
+     "yaw": 137.4,
+     "half": 15.6,
+     "dist": 2.321,
+     "shut": false,
+     "px": 2539.2,
+     "py": 593.7
+    }
+   ],
+   "code": "06",
+   "name_key": "F2_N06",
+   "map_px": [
+    361.3,
+    280.5
+   ],
+   "map_size": [
+    103.5,
+    161.0
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "corw": {
+   "name": "走廊 西",
+   "sub": "",
+   "zone": "west",
+   "size": [
+    12.1,
+    2.4
+   ],
+   "pano": "res://2d/f2/corw.png",
+   "heading": 1.39,
+   "doors": [
+    {
+     "to": "hub",
+     "wall": "E",
+     "w": 2.2,
+     "yaw": 91.4,
+     "half": 10.3,
+     "dist": 6.077,
+     "shut": false,
+     "px": 2171.1,
+     "py": 523.1
+    },
+    {
+     "to": "offw",
+     "wall": "N",
+     "w": 1.4,
+     "yaw": -60.5,
+     "half": 15.0,
+     "dist": 2.613,
+     "shut": true,
+     "px": 955.7,
+     "py": 580.8
+    },
+    {
+     "to": "mgr",
+     "wall": "N",
+     "w": 1.4,
+     "yaw": 73.9,
+     "half": 9.9,
+     "dist": 4.026,
+     "shut": true,
+     "px": 2030.9,
+     "py": 545.1
+    },
+    {
+     "to": "stw",
+     "wall": "W",
+     "w": 1.6,
+     "yaw": -88.6,
+     "half": 7.5,
+     "dist": 6.077,
+     "shut": false,
+     "px": 731.1,
+     "py": 523.1
+    }
+   ],
+   "code": "07",
+   "name_key": "F2_N07",
+   "map_px": [
+    274.0,
+    388.6
+   ],
+   "map_size": [
+    278.3,
+    55.2
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "stw": {
+   "name": "西楼梯厅",
+   "sub": "新增",
+   "zone": "west",
+   "size": [
+    3.6,
+    4.6
+   ],
+   "pano": "res://2d/f2/stw.png",
+   "heading": 58.57,
+   "doors": [
+    {
+     "to": "corw",
+     "wall": "E",
+     "w": 1.6,
+     "yaw": 117.1,
+     "half": 20.1,
+     "dist": 2.185,
+     "shut": true,
+     "px": 2377.1,
+     "py": 601.0
+    }
+   ],
+   "code": "08",
+   "name_key": "F2_N08",
+   "map_px": [
+    93.4,
+    413.9
+   ],
+   "map_size": [
+    82.8,
+    105.8
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "fix": {
+   "name": "楼层维修室",
+   "sub": "",
+   "zone": "east",
+   "size": [
+    4.8,
+    7.0
+   ],
+   "pano": "res://2d/f2/fix.png",
+   "heading": 133.08,
+   "doors": [
+    {
+     "to": "core",
+     "wall": "S",
+     "w": 1.4,
+     "yaw": -46.9,
+     "half": 11.2,
+     "dist": 3.546,
+     "shut": false,
+     "px": 1064.6,
+     "py": 554.0
+    },
+    {
+     "to": "offe",
+     "wall": "E",
+     "w": 1.3,
+     "yaw": -136.9,
+     "half": 14.8,
+     "dist": 2.467,
+     "shut": false,
+     "px": 344.6,
+     "py": 586.9
+    }
+   ],
+   "code": "09",
+   "name_key": "F2_N09",
+   "map_px": [
+    548.8,
+    280.5
+   ],
+   "map_size": [
+    110.4,
+    161.0
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "offe": {
+   "name": "集团员工办公室",
+   "sub": "东",
+   "zone": "east",
+   "size": [
+    7.6,
+    7.0
+   ],
+   "pano": "res://2d/f2/offe.png",
+   "heading": -135.8,
+   "doors": [
+    {
+     "to": "core",
+     "wall": "S",
+     "w": 1.4,
+     "yaw": 44.2,
+     "half": 11.2,
+     "dist": 3.546,
+     "shut": false,
+     "px": 1793.6,
+     "py": 554.0
+    },
+    {
+     "to": "fix",
+     "wall": "W",
+     "w": 1.3,
+     "yaw": 134.2,
+     "half": 9.6,
+     "dist": 3.843,
+     "shut": false,
+     "px": 2513.6,
+     "py": 548.2
+    }
+   ],
+   "code": "10",
+   "name_key": "F2_N10",
+   "map_px": [
+    691.4,
+    280.5
+   ],
+   "map_size": [
+    174.8,
+    161.0
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "core": {
+   "name": "走廊 东",
+   "sub": "",
+   "zone": "east",
+   "size": [
+    12.4,
+    2.4
+   ],
+   "pano": "res://2d/f2/core.png",
+   "heading": -1.35,
+   "doors": [
+    {
+     "to": "hub",
+     "wall": "W",
+     "w": 2.2,
+     "yaw": -91.4,
+     "half": 10.0,
+     "dist": 6.226,
+     "shut": false,
+     "px": 709.2,
+     "py": 522.0
+    },
+    {
+     "to": "fix",
+     "wall": "N",
+     "w": 1.4,
+     "yaw": -73.8,
+     "half": 9.9,
+     "dist": 4.026,
+     "shut": true,
+     "px": 849.4,
+     "py": 545.1
+    },
+    {
+     "to": "offe",
+     "wall": "N",
+     "w": 1.4,
+     "yaw": 62.1,
+     "half": 14.3,
+     "dist": 2.743,
+     "shut": false,
+     "px": 1936.7,
+     "py": 575.9
+    },
+    {
+     "to": "ste",
+     "wall": "E",
+     "w": 1.6,
+     "yaw": 88.7,
+     "half": 7.3,
+     "dist": 6.226,
+     "shut": false,
+     "px": 2149.2,
+     "py": 522.0
+    }
+   ],
+   "code": "11",
+   "name_key": "F2_N11",
+   "map_px": [
+    636.2,
+    388.6
+   ],
+   "map_size": [
+    285.2,
+    55.2
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  },
+  "ste": {
+   "name": "东楼梯厅",
+   "sub": "新增",
+   "zone": "east",
+   "size": [
+    3.6,
+    4.6
+   ],
+   "pano": "res://2d/f2/ste.png",
+   "heading": -58.57,
+   "doors": [
+    {
+     "to": "core",
+     "wall": "W",
+     "w": 1.6,
+     "yaw": -117.1,
+     "half": 20.1,
+     "dist": 2.185,
+     "shut": false,
+     "px": 502.9,
+     "py": 601.0
+    }
+   ],
+   "code": "12",
+   "name_key": "F2_N12",
+   "map_px": [
+    820.2,
+    413.9
+   ],
+   "map_size": [
+    82.8,
+    105.8
+   ],
+   "size_px": [
+    2880,
+    960
+   ]
+  }
+ }
+}

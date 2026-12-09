@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cdtx1ao585s1v"
+path="res://.godot/imported/system start.mp3-f10951b0bb0e7ff710aeb25576c7d410.mp3str"
+
+[deps]
+
+source_file="res://audio/sfx/system start.mp3"
+dest_files=["res://.godot/imported/system start.mp3-f10951b0bb0e7ff710aeb25576c7d410.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

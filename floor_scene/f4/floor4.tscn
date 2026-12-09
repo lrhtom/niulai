@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://4wmyquxdh71s"]
+
+[ext_resource type="Script" uid="uid://dp1ibgr265251" path="res://code/floor4/f4_floor.gd" id="1_floor"]
+[ext_resource type="Texture2D" uid="uid://dxhq4tgl5dend" path="res://2d/f4/room/lobby.png" id="2_lobby"]
+[ext_resource type="Script" uid="uid://vw4aefpd31po" path="res://code/floor4/f4_baozi.gd" id="3_baozi"]
+[ext_resource type="Script" uid="uid://crqe5sui31wf4" path="res://code/floor4/f4_flash.gd" id="4_flash"]
+[ext_resource type="Texture2D" uid="uid://cvombjgcpb1eb" path="res://2d/f4/flash.png" id="5_flashtex"]
+[ext_resource type="Script" uid="uid://dixp4bbs6xff1" path="res://code/floor2/floor2_player.gd" id="6_player"]
+[ext_resource type="Script" uid="uid://dwv6bixfsuku7" path="res://code/floor4/f4_doors.gd" id="7_doors"]
+[ext_resource type="Script" uid="uid://bd7qko4mb7vl" path="res://code/floor4/f4_hud.gd" id="8_hud"]
+[ext_resource type="Script" uid="uid://ch16stjgk8baq" path="res://code/floor4/f4_tablet.gd" id="9_tablet"]
+[ext_resource type="Texture2D" uid="uid://co7u2va6gcxmm" path="res://2d/ui/monitor/map_4f.png" id="10_map"]
+[ext_resource type="Script" uid="uid://b4lp7re4ppvxh" path="res://code/floor4/f4_hunt.gd" id="12_hunt"]
+[ext_resource type="Script" uid="uid://dvor23xmg706e" path="res://code/floor4/f4_eyes.gd" id="13_eyes"]
+[ext_resource type="Shader" uid="uid://dlkdh0wy38rch" path="res://2d/fx/perspective_pan.gdshader" id="sh_perspective"]
+[ext_resource type="Script" uid="uid://b6fde66ao6lqi" path="res://code/perspective_pan_fx.gd" id="s_perspective"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_perspective"]
+shader = ExtResource("sh_perspective")
+shader_parameter/fov_deg = 72.0
+shader_parameter/warp = 0.75
+shader_parameter/vertical_perspective = 0.35
+
+[node name="Floor4" type="Node2D" unique_id=734340676 groups=["f4_floor"]]
+script = ExtResource("1_floor")
+
+[node name="dark" type="CanvasModulate" parent="." unique_id=256459779]
+color = Color(0.055, 0.062, 0.072, 1)
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1933956657]
+scale = Vector2(2, 2)
+texture = ExtResource("2_lobby")
+
+[node name="baozi" type="Sprite2D" parent="bg" unique_id=156698842]
+visible = false
+script = ExtResource("3_baozi")
+
+[node name="hunt" type="Node" parent="." unique_id=1906009045]
+script = ExtResource("12_hunt")
+
+[node name="f4_player" type="Camera2D" parent="." unique_id=468026892]
+script = ExtResource("6_player")
+
+[node name="perspective_fx" type="ColorRect" parent="f4_player" unique_id=1816778734]
+material = SubResource("ShaderMaterial_perspective")
+offset_left = -1280.0
+offset_top = -800.0
+offset_right = 1280.0
+offset_bottom = 800.0
+mouse_filter = 2
+script = ExtResource("s_perspective")
+
+[node name="flash_light" type="PointLight2D" parent="." unique_id=850528520]
+energy = 0.0
+blend_mode = 2
+texture = ExtResource("5_flashtex")
+texture_scale = 6.4
+script = ExtResource("4_flash")
+
+[node name="hud" type="CanvasLayer" parent="." unique_id=1179982530]
+
+[node name="doors" type="Control" parent="hud" unique_id=370612205]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("7_doors")
+
+[node name="eyes" type="CanvasLayer" parent="." unique_id=430106413]
+layer = 2
+script = ExtResource("13_eyes")
+
+[node name="hud_top" type="CanvasLayer" parent="." unique_id=1575763083]
+layer = 3
+
+[node name="panel" type="Control" parent="hud_top" unique_id=453849821]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("8_hud")
+
+[node name="tablet" type="Node2D" parent="hud_top" unique_id=1943539973]
+position = Vector2(1280, 710.0)
+script = ExtResource("9_tablet")
+
+[node name="map" type="Sprite2D" parent="hud_top/tablet" unique_id=44977578]
+texture = ExtResource("10_map")

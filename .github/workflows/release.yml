@@ -1,0 +1,56 @@
+name: Draft Windows release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Version tag matching project.godot, for example v26.9.141
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  windows-build:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Validate release version
+        run: |
+          $projectText = Get-Content -LiteralPath project.godot -Raw
+          if ($projectText -notmatch '(?m)^config/version="([0-9.]+)"') { throw 'Project version missing.' }
+          if ($env:RELEASE_TAG -ne "v$($Matches[1])") { throw 'Release tag must match the project version.' }
+      - name: Install engine and Windows export templates
+        run: ./tools/install_godot.ps1 -Destination "$env:RUNNER_TEMP/godot" -WithExportTemplates
+      - name: Run checks before export
+        env:
+          PYTHONUTF8: '1'
+        run: python tools/check_project.py
+      - name: Export Windows game
+        run: |
+          New-Item -ItemType Directory -Path builds -Force | Out-Null
+          & $env:GODOT_BIN --headless --path . --export-release "Five night's at NIULAI" builds/niulai.exe
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Compress-Archive -LiteralPath builds/niulai.exe -DestinationPath builds/niulai-windows.zip -Force
+      - name: Create draft for manual play testing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view $env:RELEASE_TAG --json isDraft > "$env:RUNNER_TEMP/existing-release.json" 2>$null
+          if ($LASTEXITCODE -eq 0) {
+            $existing = Get-Content -LiteralPath "$env:RUNNER_TEMP/existing-release.json" -Raw | ConvertFrom-Json
+            if (-not $existing.isDraft) { throw 'Refusing to replace a published release.' }
+            gh release upload $env:RELEASE_TAG builds/niulai-windows.zip --clobber
+          } else {
+            gh release create $env:RELEASE_TAG builds/niulai-windows.zip --target $env:GITHUB_SHA --draft --title "NIULAI $env:RELEASE_TAG" --notes 'Draft build. Verify visuals, audio, saves and key gameplay before publishing. The playable project page is https://gamejolt.com/games/five-nights-at-niulai/1096445.'
+          }
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

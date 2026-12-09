@@ -1,0 +1,30 @@
+{
+ "size": [
+  2880,
+  960
+ ],
+ "rooms": [
+  "air",
+  "ele",
+  "lobby",
+  "hypo",
+  "stage",
+  "corn_w",
+  "corn_c",
+  "corn_e",
+  "rack1",
+  "rack2",
+  "rack3",
+  "rack4",
+  "corm_w",
+  "corm_c",
+  "corm_e",
+  "stw",
+  "ste",
+  "cell1",
+  "cell2",
+  "cell3",
+  "cell4"
+ ],
+ "missing": []
+}

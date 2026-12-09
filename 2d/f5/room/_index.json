@@ -1,0 +1,30 @@
+{
+ "size": [
+  2880,
+  960
+ ],
+ "rooms": [
+  "wash",
+  "ele",
+  "lobby",
+  "mess",
+  "rec",
+  "stw",
+  "ste",
+  "corn_w",
+  "corn_c",
+  "corn_e",
+  "d01",
+  "d02",
+  "d03",
+  "d04",
+  "corm_w",
+  "corm_c",
+  "corm_e",
+  "dream",
+  "cine",
+  "bath",
+  "dry"
+ ],
+ "missing": []
+}

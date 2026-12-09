@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://dq501whskex5q"]
+
+[ext_resource type="Script" uid="uid://br8c06yo76rnh" path="res://code/floor5/f5_floor.gd" id="1_floor"]
+[ext_resource type="Texture2D" uid="uid://djxqu4f7eafwf" path="res://2d/f5/room/lobby.png" id="2_lobby"]
+[ext_resource type="Script" uid="uid://dixp4bbs6xff1" path="res://code/floor2/floor2_player.gd" id="3_player"]
+[ext_resource type="Texture2D" uid="uid://t6v1e040oup1" path="res://2d/f5/phone.png" id="4_phone"]
+[ext_resource type="Script" uid="uid://cwqfga4ac023q" path="res://code/floor2/phone.gd" id="5_phonescript"]
+[ext_resource type="Texture2D" uid="uid://bjf5lo08c5iit" path="res://2d/ui/monitor/map_5f.png" id="6_map"]
+[ext_resource type="Script" uid="uid://cy8muysahlbve" path="res://code/floor5/f5_map.gd" id="7_mapscript"]
+[ext_resource type="Script" uid="uid://bshrxog12fjhd" path="res://code/floor5/f5_doors.gd" id="8_doors"]
+[ext_resource type="Script" uid="uid://boury7knxvo62" path="res://code/floor5/f5_hud.gd" id="9_hud"]
+[ext_resource type="Script" path="res://code/floor5/f5_phone_layer.gd" id="10_phlayer"]
+
+[ext_resource type="Shader" path="res://2d/fx/perspective_pan.gdshader" id="sh_perspective"]
+[ext_resource type="Script" path="res://code/perspective_pan_fx.gd" id="s_perspective"]
+[ext_resource type="Script" path="res://code/evidence/pickups.gd" id="999_pickups"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_perspective"]
+shader = ExtResource("sh_perspective")
+shader_parameter/fov_deg = 72.0
+shader_parameter/warp = 0.75
+shader_parameter/vertical_perspective = 0.35
+
+[node name="Floor5" type="Node2D" unique_id=1858486888 groups=["f5_floor"]]
+script = ExtResource("1_floor")
+
+[node name="bg" type="Sprite2D" parent="." unique_id=509724927]
+scale = Vector2(2, 2)
+texture = ExtResource("2_lobby")
+
+[node name="f5_player" type="Camera2D" parent="." unique_id=118793387]
+script = ExtResource("3_player")
+
+[node name="perspective_fx" type="ColorRect" parent="f5_player"]
+material = SubResource("ShaderMaterial_perspective")
+offset_left = -1280.0
+offset_top = -800.0
+offset_right = 1280.0
+offset_bottom = 800.0
+mouse_filter = 2
+script = ExtResource("s_perspective")
+
+[node name="phone_layer" type="CanvasLayer" parent="."]
+layer = 2
+script = ExtResource("10_phlayer")
+
+[node name="phone" type="Sprite2D" parent="phone_layer" unique_id=439082861]
+position = Vector2(-818, 0)
+texture = ExtResource("4_phone")
+script = ExtResource("5_phonescript")
+
+[node name="map" type="Sprite2D" parent="phone_layer/phone" unique_id=133342148]
+position = Vector2(6, -401)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("6_map")
+script = ExtResource("7_mapscript")
+
+[node name="phone_hint" type="Label" parent="phone_layer" unique_id=182465253]
+auto_translate_mode = 2
+offset_left = -1280.0
+offset_top = 620.0
+offset_right = 1280.0
+offset_bottom = 700.0
+theme_override_colors/font_color = Color(0.494, 0.769, 0.784, 1)
+theme_override_font_sizes/font_size = 56
+text = "[SPACE]  RAISE PHONE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hud" type="CanvasLayer" parent="." unique_id=908329514]
+
+[node name="doors" type="Control" parent="hud" unique_id=519095062]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("8_doors")
+
+[node name="hud_top" type="CanvasLayer" parent="." unique_id=983519442]
+layer = 3
+
+[node name="panel" type="Control" parent="hud_top" unique_id=882321966]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("9_hud")
+
+[node name="pickups" type="Control" parent="hud"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("999_pickups")
+floor_key = "f5"

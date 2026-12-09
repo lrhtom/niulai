@@ -1,0 +1,34 @@
+{
+ "size": [
+  2560,
+  1600
+ ],
+ "default": "shanhe",
+ "walls": [
+  {
+   "id": "shanhe",
+   "src": "poster_maoyan",
+   "why": "官方海报「画见山河 · 美润童心」"
+  },
+  {
+   "id": "shuimo",
+   "src": "still_maoyan_05",
+   "why": "官方海报「牛来」水墨大图"
+  },
+  {
+   "id": "d3",
+   "src": "still_maoyan_01",
+   "why": "官方海报 · 倒计时 3 天"
+  },
+  {
+   "id": "d2",
+   "src": "still_maoyan_02",
+   "why": "官方海报 · 倒计时 2 天"
+  },
+  {
+   "id": "d1",
+   "src": "still_maoyan_03",
+   "why": "官方海报 · 倒计时 1 天"
+  }
+ ]
+}

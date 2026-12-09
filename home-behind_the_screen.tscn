@@ -1,0 +1,51 @@
+[gd_scene load_steps=7 format=3 uid="uid://cn1egl1k05i0g"]
+
+[ext_resource type="Script" uid="uid://v0spuqgdifrd" path="res://code/home.gd" id="1_home"]
+[ext_resource type="Texture2D" uid="uid://bvhu8k6kru8kx" path="res://2d/home/room.png" id="2_room"]
+[ext_resource type="Script" uid="uid://dixp4bbs6xff1" path="res://code/floor2/floor2_player.gd" id="3_look"]
+
+[ext_resource type="Shader" path="res://2d/fx/perspective_pan.gdshader" id="sh_perspective"]
+[ext_resource type="Script" path="res://code/perspective_pan_fx.gd" id="s_perspective"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_perspective"]
+shader = ExtResource("sh_perspective")
+shader_parameter/fov_deg = 72.0
+shader_parameter/warp = 0.75
+shader_parameter/vertical_perspective = 0.35
+
+[node name="HomeBehindTheScreen" type="Node2D" unique_id=800137679]
+script = ExtResource("1_home")
+
+[node name="bg" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("2_room")
+
+[node name="look" type="Camera2D" parent="."]
+script = ExtResource("3_look")
+
+[node name="perspective_fx" type="ColorRect" parent="look"]
+material = SubResource("ShaderMaterial_perspective")
+offset_left = -1280.0
+offset_top = -800.0
+offset_right = 1280.0
+offset_bottom = 800.0
+mouse_filter = 2
+script = ExtResource("s_perspective")
+
+[node name="ui" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="hint" type="Label" parent="ui"]
+auto_translate_mode = 2
+mouse_filter = 2
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -900.0
+offset_top = -128.0
+offset_right = 900.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 0
+horizontal_alignment = 1
+vertical_alignment = 1

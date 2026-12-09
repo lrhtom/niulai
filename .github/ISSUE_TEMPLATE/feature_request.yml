@@ -1,0 +1,22 @@
+name: 功能或维护任务
+description: 定义目标和验收条件
+title: "[Task] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 目标与使用场景
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: 涉及模块
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收条件
+      description: 写明怎样判断任务已经完成。
+    validations:
+      required: true

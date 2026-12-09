@@ -1,0 +1,20 @@
+# Normalize EOL for all files that Git considers text files.
+* text=auto eol=lf
+
+# Text scenes, scripts, SVG and import settings remain readable in diffs.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.glb binary
+*.bin binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.m4a binary
+*.hdr binary
+*.ttf binary
+*.otf binary
+*.ico binary
+*.translation -text

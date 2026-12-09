@@ -1,0 +1,1317 @@
+{
+ "floor": "4F",
+ "pano": {
+  "w": 2880,
+  "h": 960,
+  "hfov": 360.0,
+  "vfov": 120.0
+ },
+ "cam": {
+  "fov": 78.0,
+  "pad": 2.0
+ },
+ "map": {
+  "png": "res://2d/ui/monitor/map_4f.png",
+  "w": 960,
+  "h": 760,
+  "ppm": 23.0,
+  "origin": [
+   52,
+   62
+  ]
+ },
+ "entry": "lobby",
+ "o2": {
+  "air": 1.0
+ },
+ "power": {
+  "ste": 1.0
+ },
+ "order": [
+  "air",
+  "ele",
+  "lobby",
+  "hypo",
+  "stage",
+  "corn_w",
+  "corn_c",
+  "corn_e",
+  "rack1",
+  "rack2",
+  "rack3",
+  "rack4",
+  "corm_w",
+  "corm_c",
+  "corm_e",
+  "stw",
+  "ste",
+  "cell1",
+  "cell2",
+  "cell3",
+  "cell4"
+ ],
+ "rooms": {
+  "air": {
+   "id": "air",
+   "code": "01",
+   "name_cn": "氧气室",
+   "sub_cn": "整层唯一",
+   "zone": "head",
+   "kind": "air",
+   "heading": -180.0,
+   "size": [
+    10.5,
+    6.0,
+    4.0
+   ],
+   "rect": [
+    0.0,
+    0.0,
+    10.5,
+    6.0
+   ],
+   "center": [
+    5.25,
+    3.0
+   ],
+   "o2": 1.0,
+   "power": 0.0,
+   "neighbours": [
+    "corn_w"
+   ],
+   "doors": [
+    {
+     "to": "corn_w",
+     "px": 1440.0,
+     "py": 558.7,
+     "yaw": -0.0,
+     "w": 1.4,
+     "dist": 3.04,
+     "wall": "S",
+     "seam": 167.1
+    }
+   ],
+   "fill": {
+    "kind": "o2",
+    "obj": "ebtl x24",
+    "px": 1966.6,
+    "py": 537.2,
+    "dist": 2.98,
+    "ok": true
+   }
+  },
+  "ele": {
+   "id": "ele",
+   "code": "02",
+   "name_cn": "电梯",
+   "sub_cn": "",
+   "zone": "head",
+   "kind": "ele",
+   "heading": -90.0,
+   "size": [
+    3.0,
+    3.2,
+    2.8
+   ],
+   "rect": [
+    10.5,
+    0.9,
+    13.5,
+    4.1
+   ],
+   "center": [
+    12.0,
+    2.5
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "lobby"
+   ],
+   "doors": [
+    {
+     "to": "lobby",
+     "px": 1440.0,
+     "py": 633.0,
+     "yaw": -0.0,
+     "w": 1.6,
+     "dist": 1.59,
+     "wall": "E",
+     "seam": 153.3
+    }
+   ]
+  },
+  "lobby": {
+   "id": "lobby",
+   "code": "03",
+   "name_cn": "交接班室",
+   "sub_cn": "",
+   "zone": "head",
+   "kind": "lobby",
+   "heading": 136.61,
+   "size": [
+    7.9,
+    6.0,
+    3.6
+   ],
+   "rect": [
+    13.5,
+    0.0,
+    21.4,
+    6.0
+   ],
+   "center": [
+    17.45,
+    3.0
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corn_c",
+    "ele"
+   ],
+   "doors": [
+    {
+     "to": "corn_c",
+     "px": 1092.9,
+     "py": 558.7,
+     "yaw": -43.4,
+     "w": 2.4,
+     "dist": 3.04,
+     "wall": "S",
+     "seam": 115.1
+    },
+    {
+     "to": "ele",
+     "px": 1870.6,
+     "py": 539.5,
+     "yaw": 53.8,
+     "w": 1.6,
+     "dist": 4.02,
+     "wall": "W",
+     "seam": 114.9
+    }
+   ]
+  },
+  "hypo": {
+   "id": "hypo",
+   "code": "04",
+   "name_cn": "制氮机房",
+   "sub_cn": "整层压氧",
+   "zone": "head",
+   "kind": "hypo",
+   "heading": -135.92,
+   "size": [
+    6.0,
+    6.0,
+    4.0
+   ],
+   "rect": [
+    21.4,
+    0.0,
+    27.4,
+    6.0
+   ],
+   "center": [
+    24.4,
+    3.0
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corn_e",
+    "stage"
+   ],
+   "doors": [
+    {
+     "to": "stage",
+     "px": 1072.6,
+     "py": 558.7,
+     "yaw": -45.9,
+     "w": 1.0,
+     "dist": 3.04,
+     "wall": "E",
+     "seam": 124.8
+    },
+    {
+     "to": "corn_e",
+     "px": 1792.6,
+     "py": 558.7,
+     "yaw": 44.1,
+     "w": 1.2,
+     "dist": 3.04,
+     "wall": "S",
+     "seam": 124.8
+    }
+   ]
+  },
+  "stage": {
+   "id": "stage",
+   "code": "05",
+   "name_cn": "成品暂存区",
+   "sub_cn": "下线的玩偶堆这儿",
+   "zone": "head",
+   "kind": "stage",
+   "heading": 139.7,
+   "size": [
+    7.8,
+    6.0,
+    4.0
+   ],
+   "rect": [
+    27.4,
+    0.0,
+    35.2,
+    6.0
+   ],
+   "center": [
+    31.3,
+    3.0
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corn_e",
+    "hypo"
+   ],
+   "doors": [
+    {
+     "to": "corn_e",
+     "px": 1117.6,
+     "py": 558.7,
+     "yaw": -40.3,
+     "w": 1.8,
+     "dist": 3.04,
+     "wall": "S",
+     "seam": 123.2
+    },
+    {
+     "to": "hypo",
+     "px": 1837.6,
+     "py": 540.8,
+     "yaw": 49.7,
+     "w": 1.0,
+     "dist": 3.93,
+     "wall": "W",
+     "seam": 123.1
+    }
+   ]
+  },
+  "corn_w": {
+   "id": "corn_w",
+   "code": "06",
+   "name_cn": "北通道 西",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": 153.18,
+   "size": [
+    13.5,
+    3.2,
+    3.6
+   ],
+   "rect": [
+    0.0,
+    6.0,
+    13.5,
+    9.2
+   ],
+   "center": [
+    6.75,
+    7.6
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "air",
+    "corn_c",
+    "rack1"
+   ],
+   "doors": [
+    {
+     "to": "corn_c",
+     "px": 505.4,
+     "py": 515.2,
+     "yaw": -116.8,
+     "w": 2.6,
+     "dist": 6.77,
+     "wall": "E",
+     "seam": 52.3
+    },
+    {
+     "to": "rack1",
+     "px": 1570.7,
+     "py": 586.7,
+     "yaw": 16.3,
+     "w": 1.8,
+     "dist": 2.25,
+     "wall": "S",
+     "seam": 141.9
+    },
+    {
+     "to": "air",
+     "px": 2320.2,
+     "py": 586.7,
+     "yaw": 110.0,
+     "w": 1.4,
+     "dist": 2.25,
+     "wall": "N",
+     "seam": 52.7
+    }
+   ]
+  },
+  "corn_c": {
+   "id": "corn_c",
+   "code": "07",
+   "name_cn": "北通道 中",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": 51.89,
+   "size": [
+    7.9,
+    3.2,
+    3.6
+   ],
+   "rect": [
+    13.5,
+    6.0,
+    21.4,
+    9.2
+   ],
+   "center": [
+    17.45,
+    7.6
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corn_e",
+    "corn_w",
+    "lobby",
+    "rack2"
+   ],
+   "doors": [
+    {
+     "to": "rack2",
+     "px": 415.1,
+     "py": 624.0,
+     "yaw": -128.1,
+     "w": 2.0,
+     "dist": 1.68,
+     "wall": "S",
+     "seam": 21.2
+    },
+    {
+     "to": "corn_w",
+     "px": 1135.1,
+     "py": 540.0,
+     "yaw": -38.1,
+     "w": 2.6,
+     "dist": 3.98,
+     "wall": "W",
+     "seam": 123.8
+    },
+    {
+     "to": "lobby",
+     "px": 1855.1,
+     "py": 624.0,
+     "yaw": 51.9,
+     "w": 2.4,
+     "dist": 1.68,
+     "wall": "N",
+     "seam": 92.6
+    },
+    {
+     "to": "corn_e",
+     "px": 2575.1,
+     "py": 540.0,
+     "yaw": 141.9,
+     "w": 2.6,
+     "dist": 3.98,
+     "wall": "E",
+     "seam": 20.0
+    }
+   ]
+  },
+  "corn_e": {
+   "id": "corn_e",
+   "code": "08",
+   "name_cn": "北通道 东",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": -173.75,
+   "size": [
+    13.8,
+    3.2,
+    3.6
+   ],
+   "rect": [
+    21.4,
+    6.0,
+    35.2,
+    9.2
+   ],
+   "center": [
+    28.3,
+    7.6
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corn_c",
+    "hypo",
+    "rack3",
+    "rack4",
+    "stage"
+   ],
+   "doors": [
+    {
+     "to": "stage",
+     "px": 545.4,
+     "py": 549.6,
+     "yaw": -111.8,
+     "w": 1.8,
+     "dist": 3.44,
+     "wall": "N",
+     "seam": 53.5
+    },
+    {
+     "to": "rack4",
+     "px": 994.6,
+     "py": 549.6,
+     "yaw": -55.7,
+     "w": 1.6,
+     "dist": 3.44,
+     "wall": "S",
+     "seam": 111.2
+    },
+    {
+     "to": "rack3",
+     "px": 2031.6,
+     "py": 536.3,
+     "yaw": 73.9,
+     "w": 1.8,
+     "dist": 4.25,
+     "wall": "S",
+     "seam": 94.1
+    },
+    {
+     "to": "corn_c",
+     "px": 2210.0,
+     "py": 514.5,
+     "yaw": 96.3,
+     "w": 2.6,
+     "dist": 6.92,
+     "wall": "W",
+     "seam": 73.1
+    },
+    {
+     "to": "hypo",
+     "px": 2388.4,
+     "py": 536.3,
+     "yaw": 118.6,
+     "w": 1.2,
+     "dist": 4.25,
+     "wall": "N",
+     "seam": 53.4
+    }
+   ]
+  },
+  "rack1": {
+   "id": "rack1",
+   "code": "09",
+   "name_cn": "总装线 A",
+   "sub_cn": "骨架",
+   "zone": "open",
+   "kind": "line",
+   "heading": -73.61,
+   "size": [
+    10.5,
+    6.4,
+    4.6
+   ],
+   "rect": [
+    0.0,
+    9.2,
+    10.5,
+    15.6
+   ],
+   "center": [
+    5.25,
+    12.4
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corm_w",
+    "corn_w",
+    "rack2"
+   ],
+   "doors": [
+    {
+     "to": "corn_w",
+     "px": 851.1,
+     "py": 553.8,
+     "yaw": -73.6,
+     "w": 1.8,
+     "dist": 3.24,
+     "wall": "N",
+     "seam": 90.9
+    },
+    {
+     "to": "rack2",
+     "px": 1571.1,
+     "py": 525.3,
+     "yaw": 16.4,
+     "w": 1.4,
+     "dist": 5.28,
+     "wall": "E",
+     "seam": 156.1
+    },
+    {
+     "to": "corm_w",
+     "px": 2056.3,
+     "py": 544.5,
+     "yaw": 77.0,
+     "w": 1.6,
+     "dist": 3.71,
+     "wall": "S",
+     "seam": 90.8
+    }
+   ]
+  },
+  "rack2": {
+   "id": "rack2",
+   "code": "10",
+   "name_cn": "总装线 B",
+   "sub_cn": "填充",
+   "zone": "open",
+   "kind": "line",
+   "heading": -36.68,
+   "size": [
+    10.9,
+    6.4,
+    4.6
+   ],
+   "rect": [
+    10.5,
+    9.2,
+    21.4,
+    15.6
+   ],
+   "center": [
+    15.95,
+    12.4
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corm_c",
+    "corn_c",
+    "rack1",
+    "rack3"
+   ],
+   "doors": [
+    {
+     "to": "rack1",
+     "px": 426.6,
+     "py": 523.6,
+     "yaw": -126.7,
+     "w": 1.4,
+     "dist": 5.47,
+     "wall": "W",
+     "seam": 46.0
+    },
+    {
+     "to": "corn_c",
+     "px": 1347.5,
+     "py": 547.0,
+     "yaw": -11.6,
+     "w": 2.0,
+     "dist": 3.57,
+     "wall": "N",
+     "seam": 152.8
+    },
+    {
+     "to": "rack3",
+     "px": 1866.6,
+     "py": 523.6,
+     "yaw": 53.3,
+     "w": 1.4,
+     "dist": 5.47,
+     "wall": "E",
+     "seam": 119.4
+    },
+    {
+     "to": "corm_c",
+     "px": 2385.6,
+     "py": 547.0,
+     "yaw": 118.2,
+     "w": 2.0,
+     "dist": 3.57,
+     "wall": "S",
+     "seam": 46.2
+    }
+   ]
+  },
+  "rack3": {
+   "id": "rack3",
+   "code": "11",
+   "name_cn": "总装线 C",
+   "sub_cn": "缝合",
+   "zone": "open",
+   "kind": "line",
+   "heading": 45.45,
+   "size": [
+    6.0,
+    6.4,
+    4.6
+   ],
+   "rect": [
+    21.4,
+    9.2,
+    27.4,
+    15.6
+   ],
+   "center": [
+    24.4,
+    12.4
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corm_e",
+    "corn_e",
+    "rack2",
+    "rack4"
+   ],
+   "doors": [
+    {
+     "to": "corm_e",
+     "px": 363.6,
+     "py": 553.8,
+     "yaw": -134.5,
+     "w": 1.6,
+     "dist": 3.24,
+     "wall": "S",
+     "seam": 31.6
+    },
+    {
+     "to": "rack2",
+     "px": 1083.6,
+     "py": 558.7,
+     "yaw": -44.5,
+     "w": 1.4,
+     "dist": 3.04,
+     "wall": "W",
+     "seam": 122.5
+    },
+    {
+     "to": "corn_e",
+     "px": 1803.6,
+     "py": 553.8,
+     "yaw": 45.5,
+     "w": 1.8,
+     "dist": 3.24,
+     "wall": "N",
+     "seam": 119.0
+    },
+    {
+     "to": "rack4",
+     "px": 2523.6,
+     "py": 558.7,
+     "yaw": 135.5,
+     "w": 1.4,
+     "dist": 3.04,
+     "wall": "E",
+     "seam": 31.6
+    }
+   ]
+  },
+  "rack4": {
+   "id": "rack4",
+   "code": "12",
+   "name_cn": "总装线 D",
+   "sub_cn": "装眼",
+   "zone": "open",
+   "kind": "line",
+   "heading": 74.45,
+   "size": [
+    7.8,
+    6.4,
+    4.6
+   ],
+   "rect": [
+    27.4,
+    9.2,
+    35.2,
+    15.6
+   ],
+   "center": [
+    31.3,
+    12.4
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corm_e",
+    "corn_e",
+    "rack3"
+   ],
+   "doors": [
+    {
+     "to": "corm_e",
+     "px": 830.5,
+     "py": 544.5,
+     "yaw": -76.2,
+     "w": 1.6,
+     "dist": 3.71,
+     "wall": "S",
+     "seam": 91.6
+    },
+    {
+     "to": "rack3",
+     "px": 1315.6,
+     "py": 540.8,
+     "yaw": -15.6,
+     "w": 1.4,
+     "dist": 3.93,
+     "wall": "W",
+     "seam": 154.4
+    },
+    {
+     "to": "corn_e",
+     "px": 2035.6,
+     "py": 553.8,
+     "yaw": 74.4,
+     "w": 1.6,
+     "dist": 3.24,
+     "wall": "N",
+     "seam": 91.7
+    }
+   ]
+  },
+  "corm_w": {
+   "id": "corm_w",
+   "code": "13",
+   "name_cn": "中通道 西",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": 23.72,
+   "size": [
+    9.9,
+    3.2,
+    3.6
+   ],
+   "rect": [
+    3.6,
+    15.6,
+    13.5,
+    18.8
+   ],
+   "center": [
+    8.55,
+    17.2
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "cell1",
+    "corm_c",
+    "rack1",
+    "stw"
+   ],
+   "doors": [
+    {
+     "to": "cell1",
+     "px": 535.0,
+     "py": 586.7,
+     "yaw": -113.1,
+     "w": 1.2,
+     "dist": 2.25,
+     "wall": "S",
+     "seam": 52.0
+    },
+    {
+     "to": "stw",
+     "px": 909.8,
+     "py": 528.0,
+     "yaw": -66.3,
+     "w": 1.6,
+     "dist": 4.98,
+     "wall": "W",
+     "seam": 104.6
+    },
+    {
+     "to": "rack1",
+     "px": 1284.5,
+     "py": 586.7,
+     "yaw": -19.4,
+     "w": 1.6,
+     "dist": 2.25,
+     "wall": "N",
+     "seam": 141.0
+    },
+    {
+     "to": "corm_c",
+     "px": 2349.8,
+     "py": 528.0,
+     "yaw": 113.7,
+     "w": 2.6,
+     "dist": 4.98,
+     "wall": "E",
+     "seam": 51.6
+    }
+   ]
+  },
+  "corm_c": {
+   "id": "corm_c",
+   "code": "14",
+   "name_cn": "中通道 中",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": 0.0,
+   "size": [
+    7.9,
+    3.2,
+    3.6
+   ],
+   "rect": [
+    13.5,
+    15.6,
+    21.4,
+    18.8
+   ],
+   "center": [
+    17.45,
+    17.2
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corm_e",
+    "corm_w",
+    "rack2"
+   ],
+   "doors": [
+    {
+     "to": "corm_w",
+     "px": 720.0,
+     "py": 540.0,
+     "yaw": -90.0,
+     "w": 2.6,
+     "dist": 3.98,
+     "wall": "W",
+     "seam": 71.9
+    },
+    {
+     "to": "rack2",
+     "px": 1440.0,
+     "py": 624.0,
+     "yaw": 0.0,
+     "w": 2.0,
+     "dist": 1.68,
+     "wall": "N",
+     "seam": 149.3
+    },
+    {
+     "to": "corm_e",
+     "px": 2160.0,
+     "py": 540.0,
+     "yaw": 90.0,
+     "w": 2.6,
+     "dist": 3.98,
+     "wall": "E",
+     "seam": 71.9
+    }
+   ]
+  },
+  "corm_e": {
+   "id": "corm_e",
+   "code": "15",
+   "name_cn": "中通道 东",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": -11.89,
+   "size": [
+    10.2,
+    3.2,
+    3.6
+   ],
+   "rect": [
+    21.4,
+    15.6,
+    31.6,
+    18.8
+   ],
+   "center": [
+    26.5,
+    17.2
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "cell4",
+    "corm_c",
+    "rack3",
+    "rack4",
+    "ste"
+   ],
+   "doors": [
+    {
+     "to": "corm_c",
+     "px": 624.9,
+     "py": 526.6,
+     "yaw": -101.9,
+     "w": 2.6,
+     "dist": 5.13,
+     "wall": "W",
+     "seam": 63.9
+    },
+    {
+     "to": "rack3",
+     "px": 923.3,
+     "py": 569.1,
+     "yaw": -64.6,
+     "w": 1.6,
+     "dist": 2.69,
+     "wall": "N",
+     "seam": 98.9
+    },
+    {
+     "to": "rack4",
+     "px": 1840.3,
+     "py": 549.6,
+     "yaw": 50.0,
+     "w": 1.6,
+     "dist": 3.44,
+     "wall": "N",
+     "seam": 116.9
+    },
+    {
+     "to": "ste",
+     "px": 2064.9,
+     "py": 526.6,
+     "yaw": 78.1,
+     "w": 1.6,
+     "dist": 5.13,
+     "wall": "E",
+     "seam": 93.0
+    },
+    {
+     "to": "cell4",
+     "px": 2289.5,
+     "py": 549.6,
+     "yaw": 106.2,
+     "w": 1.2,
+     "dist": 3.44,
+     "wall": "S",
+     "seam": 63.9
+    }
+   ]
+  },
+  "stw": {
+   "id": "stw",
+   "code": "16",
+   "name_cn": "西楼梯间",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "stair",
+   "heading": -68.75,
+   "size": [
+    3.6,
+    4.6,
+    3.6
+   ],
+   "rect": [
+    0.0,
+    15.6,
+    3.6,
+    20.2
+   ],
+   "center": [
+    1.8,
+    17.9
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "corm_w"
+   ],
+   "doors": [
+    {
+     "to": "corm_w",
+     "px": 1440.0,
+     "py": 600.6,
+     "yaw": -0.0,
+     "w": 1.6,
+     "dist": 2.0,
+     "wall": "E",
+     "seam": 158.2
+    }
+   ]
+  },
+  "ste": {
+   "id": "ste",
+   "code": "17",
+   "name_cn": "充电室",
+   "sub_cn": "电池充电柜",
+   "zone": "open",
+   "kind": "stair",
+   "heading": 68.75,
+   "size": [
+    3.6,
+    4.6,
+    3.6
+   ],
+   "rect": [
+    31.6,
+    15.6,
+    35.2,
+    20.2
+   ],
+   "center": [
+    33.4,
+    17.9
+   ],
+   "o2": 0.0,
+   "power": 1.0,
+   "neighbours": [
+    "corm_e"
+   ],
+   "doors": [
+    {
+     "to": "corm_e",
+     "px": 1440.0,
+     "py": 600.6,
+     "yaw": 0.0,
+     "w": 1.6,
+     "dist": 2.0,
+     "wall": "W",
+     "seam": 158.2
+    }
+   ],
+   "fill": {
+    "kind": "power",
+    "obj": "pwc1_gl",
+    "px": 1990.0,
+    "py": 554.4,
+    "dist": 1.98,
+    "ok": true
+   }
+  },
+  "cell1": {
+   "id": "cell1",
+   "code": "18",
+   "name_cn": "喷涂间",
+   "sub_cn": "西口",
+   "zone": "deep",
+   "kind": "oven",
+   "heading": -44.62,
+   "size": [
+    6.9,
+    6.4,
+    2.5
+   ],
+   "rect": [
+    3.6,
+    18.8,
+    10.5,
+    25.2
+   ],
+   "center": [
+    7.05,
+    22.0
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "cell2",
+    "corm_w"
+   ],
+   "doors": [
+    {
+     "to": "corm_w",
+     "px": 1083.0,
+     "py": 553.8,
+     "yaw": -44.6,
+     "w": 1.2,
+     "dist": 3.24,
+     "wall": "N",
+     "seam": 124.9
+    },
+    {
+     "to": "cell2",
+     "px": 1803.0,
+     "py": 548.6,
+     "yaw": 45.4,
+     "w": 1.2,
+     "dist": 3.49,
+     "wall": "E",
+     "seam": 124.9
+    }
+   ]
+  },
+  "cell2": {
+   "id": "cell2",
+   "code": "19",
+   "name_cn": "烘道 前段",
+   "sub_cn": "",
+   "zone": "deep",
+   "kind": "oven",
+   "heading": 0.0,
+   "size": [
+    10.9,
+    6.4,
+    2.5
+   ],
+   "rect": [
+    10.5,
+    18.8,
+    21.4,
+    25.2
+   ],
+   "center": [
+    15.95,
+    22.0
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "cell1",
+    "cell3"
+   ],
+   "doors": [
+    {
+     "to": "cell1",
+     "px": 720.0,
+     "py": 523.6,
+     "yaw": -90.0,
+     "w": 1.2,
+     "dist": 5.47,
+     "wall": "W",
+     "seam": 83.7
+    },
+    {
+     "to": "cell3",
+     "px": 2160.0,
+     "py": 523.6,
+     "yaw": 90.0,
+     "w": 1.2,
+     "dist": 5.47,
+     "wall": "E",
+     "seam": 83.7
+    }
+   ]
+  },
+  "cell3": {
+   "id": "cell3",
+   "code": "20",
+   "name_cn": "烘道 后段",
+   "sub_cn": "",
+   "zone": "deep",
+   "kind": "oven",
+   "heading": 0.0,
+   "size": [
+    6.0,
+    6.4,
+    2.5
+   ],
+   "rect": [
+    21.4,
+    18.8,
+    27.4,
+    25.2
+   ],
+   "center": [
+    24.4,
+    22.0
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "cell2",
+    "cell4"
+   ],
+   "doors": [
+    {
+     "to": "cell2",
+     "px": 720.0,
+     "py": 558.7,
+     "yaw": -90.0,
+     "w": 1.2,
+     "dist": 3.04,
+     "wall": "W",
+     "seam": 78.9
+    },
+    {
+     "to": "cell4",
+     "px": 2160.0,
+     "py": 558.7,
+     "yaw": 90.0,
+     "w": 1.2,
+     "dist": 3.04,
+     "wall": "E",
+     "seam": 78.9
+    }
+   ]
+  },
+  "cell4": {
+   "id": "cell4",
+   "code": "21",
+   "name_cn": "冷却段",
+   "sub_cn": "东口",
+   "zone": "deep",
+   "kind": "oven",
+   "heading": 47.66,
+   "size": [
+    4.2,
+    6.4,
+    2.5
+   ],
+   "rect": [
+    27.4,
+    18.8,
+    31.6,
+    25.2
+   ],
+   "center": [
+    29.5,
+    22.0
+   ],
+   "o2": 0.0,
+   "power": 0.0,
+   "neighbours": [
+    "cell3",
+    "corm_e"
+   ],
+   "doors": [
+    {
+     "to": "cell3",
+     "px": 1101.3,
+     "py": 591.3,
+     "yaw": -42.3,
+     "w": 1.2,
+     "dist": 2.16,
+     "wall": "W",
+     "seam": 122.2
+    },
+    {
+     "to": "corm_e",
+     "px": 1821.3,
+     "py": 553.8,
+     "yaw": 47.7,
+     "w": 1.2,
+     "dist": 3.24,
+     "wall": "N",
+     "seam": 121.9
+    }
+   ]
+  }
+ }
+}

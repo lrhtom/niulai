@@ -1,0 +1,1703 @@
+keys,en,zh_CN
+MENU_START,START NIGHT,开始夜班
+MENU_CUSTOM,CUSTOM NIGHT,自定义夜班
+MENU_HELP,HOW TO PLAY,玩法说明
+MENU_SETTINGS,SETTINGS / LANGUAGE,设置 / 语言
+MENU_HOME,GO HOME,回家
+MENU_QUIT,QUIT,退出
+SET_TITLE,SETTINGS,设置
+SET_LANGUAGE,LANGUAGE,语言
+SET_LANG_ZH,中文,中文
+SET_LANG_EN,English,English
+SET_BACK,BACK,返回
+SET_APPLY,APPLY,应用
+SET_VOLUME,VOLUME,音量
+SET_VOL_MASTER,MASTER,主音量
+SET_VOL_SFX,SOUND EFFECTS,音效
+SET_VOL_AMBIENT,AMBIENCE,环境音
+CN_NIULAI,NIULAI,牛来
+CN_LEOPARD,LEOPARD,豹子
+CN_WOLF,WOLF,狼
+CN_LIULAI_MA,NIULAI MA,牛来妈
+CN_SNAKE,SNAKE,蛇
+CN_BACK,BACK,返回
+CN_ALL20,MANAGER EXAM,经理升职考核
+CN_START,START NIGHT,开始夜班
+HELP_SUBHEAD,SECURITY LODGE B1.001,安保值班室 B1.001
+HELP_CLOSE,CLICK OUTSIDE TO CLOSE,点击空白处关闭
+HELP_K_GOAL,GOAL,目标
+HELP_K_LOOK,LOOK,视角
+HELP_K_CAMS,CAMS,监控
+HELP_K_DOORS,DOORS,门
+HELP_K_POWER,POWER,电量
+HELP_K_THREAT,THREAT,威胁
+HELP_K_WATCH,WATCH,看哪
+HELP_K_DEFEND,DEFEND,怎么防
+HELP_K_IFNOT,IF NOT,失手
+HELP_P1_TITLE,HOW TO PLAY,玩法说明
+HELP_P1_L1,LAST TO 06:00AM ON YOUR POWER,撑到早上六点，别把电用光
+HELP_P1_L2,ONE NIGHT IS SIX REAL MINUTES,一夜等于现实六分钟
+HELP_P1_L3,MOUSE TO A SCREEN EDGE TO PAN,鼠标推到边缘平移视角
+HELP_P1_L4,CLICK THE TURN BAR FOR THE WINDOW,点转身那条才能看身后的窗
+HELP_P1_L5,HOVER THE BOTTOM BAR TO RAISE IT,鼠标移到底部把监控拉起来
+HELP_P1_L6,01-11 ARE ROOMS  12-15 ARE VENTS,01-11 是房间，12-15 是通风管
+HELP_P1_L7,RIGHT SCREEN SHUTS WEST AND EAST,右屏的按钮关西门和东门
+HELP_P1_L8,EACH DOOR X2   THE TABLET X1,每扇关着的门耗电 x2，平板 x1
+HELP_P2_L1,WORKS THE WHOLE FLOOR,整层楼都会走
+HELP_P2_L2,AND COMES TO BOTH DOORS,两扇门都会来
+HELP_P2_L3,CAM 07 WEST CORNER,07 西走廊尽头
+HELP_P2_L4,CAM 09 EAST CORNER,09 东走廊尽头
+HELP_P2_L5,07 MEANS SHUT THE WEST DOOR,他在 07 就关西门
+HELP_P2_L6,09 MEANS SHUT THE EAST DOOR,他在 09 就关东门
+HELP_P2_L7,HOLD IT UNTIL HE LEAVES,关到他离开那间前厅
+HELP_P2_L8,AN OPEN DOOR AT 07 OR 09 KILLS,07 或 09 时门开着就是死
+HELP_P3_L1,KEEPS TO THE WEST HALF,只在西半边活动
+HELP_P3_L2,ONLY THE WEST DOOR,只走西门
+HELP_P3_L3,CAM 01 02 05 06 07 11,看 01 02 05 06 07 11
+HELP_P3_L4,07 IS THE LAST ROOM,07 是她最后一间
+HELP_P3_L5,SHUT THE WEST WHILE SHE SITS IN 07,她坐进 07 就关西门
+HELP_P3_L6,THE EAST DOOR NEVER MATTERS,东门对他毫无意义
+HELP_P3_L7,WEST DOOR OPEN AT 07 ENDS THE RUN,07 时西门开着这局就结束
+HELP_P4_L1,KEEPS TO THE EAST HALF,只在东半边活动
+HELP_P4_L2,ONLY THE EAST DOOR,只走东门
+HELP_P4_L3,CAM 02 03 04 08 09 10 11,看 02 03 04 08 09 10 11
+HELP_P4_L4,09 IS THE LAST ROOM,09 是他最后一间
+HELP_P4_L5,SHUT THE EAST WHILE HE SITS IN 09,他坐进 09 就关东门
+HELP_P4_L6,THE WEST DOOR NEVER MATTERS,西门对他毫无意义
+HELP_P4_L7,EAST DOOR OPEN AT 09 ENDS THE RUN,09 时东门开着这局就结束
+HELP_P5_L1,BOTH DOORS AND THE VENTS,两扇门加通风管
+HELP_P5_L2,SHE COMES UP BEHIND YOU,会从你身后冒出来
+HELP_P5_L3,CAM 07 AND 09 AS USUAL,07 和 09 照常看
+HELP_P5_L4,FROM 14 OR 15 SHE HITS THE WINDOW,14 或 15 之后下一步就是窗口
+HELP_P5_L5,AT A DOOR SHUT THAT DOOR,她在门口就关那扇门
+HELP_P5_L6,AT THE WINDOW DOORS DO NOTHING,她在窗口时门没有用
+HELP_P5_L7,TURN AND CLICK HER FIVE TIMES,转身点她五下才赶得走
+HELP_P5_L8,SHE WILL NOT WAIT THERE FOR LONG,她不会在窗口等太久
+HELP_P6_L1,NEVER TOUCHES A DOOR,从不碰门
+HELP_P6_L2,IT EATS YOUR POWER,它偷你的电
+HELP_P6_L3,ON NO CAMERA AT ALL,任何监控都看不到
+HELP_P6_L4,THE POWER BAR IS THE TELL,电量掉得快就是它
+HELP_P6_L5,TURN AROUND AND HOLD THE MOUSE,转过身去按住鼠标
+HELP_P6_L6,LIGHT THE TORCH AND FIND IT,点亮手电找到它
+HELP_P6_L7,CLICK IT THREE TO FIVE TIMES,点它三到五下它才走
+HELP_P6_L8,IT CANNOT KILL YOU - ONLY DRAIN,它杀不死你，只会耗电
+TITLE_SUB,NIGHT WATCH - SECURITY LODGE B1.001,夜班值守 - 安保值班室 B1.001
+TITLE_HINT,HOLD OUT FROM 12:00AM TO 06:00AM,从午夜 12:00 撑到早上 06:00
+CN_SUBHEAD,SET EACH ANIMATRONIC 0 TO 20,把每只玩偶设成 0 到 20
+CN_HINT,0 - NEVER MOVES    20 - AS FAST AS IT GETS,0 - 完全不动    20 - 快到极限
+MENU_BEHIND,BEHIND THE SCREEN,幕后
+ROAM_MOVE,WASD MOVE   MOUSE LOOK   CLICK SELECT,WASD 移动   鼠标 转视角   点击 选择
+ROAM_KEYS,SPACE HIDE UI   ESC RELEASE MOUSE,空格 隐藏界面   ESC 释放鼠标
+ROAM_SOON,COMING SOON,敬请期待
+HOME_HINT,MOVE THE MOUSE TO LOOK AROUND   CLICK WHAT LIGHTS UP,移动鼠标环视房间   点亮起来的东西
+HOME_BACK,BACK TO WORK,回去上班
+EL_NIGHT,NIGHT %d,第 %d 夜
+NCARD_DUTY,ON DUTY,值班
+NCARD_TIME,00:00 AM,00:00 AM
+HUD_NIGHT_SHIFT,NIGHT,夜班
+EL_PICK,PICK A FLOOR,选择楼层
+EL_HERE,CURRENT FLOOR,当前楼层
+EL_LODGE,SECURITY LODGE,安保值班室
+EL_DENIED,ACCESS DENIED,权限不足
+EL_CLOSED,FLOOR CLOSED,楼层未开放
+EL_FREE,FREE MODE,自由值班
+EL_FREE_ON,CUSTOM NIGHT ON,已开启自定义夜模式
+EL_FREE_OFF,CUSTOM NIGHT OFF,已关闭自定义夜模式
+EL_FREE_A,FREE SHIFT,自由值班
+EL_FREE_B,CUSTOM SHIFT,自定义值班
+EL_OPEN,OPEN DOOR,开门
+EL_N_B2,ADVANCED R&D,顶级研发部
+EL_N_B1,DUTY ROOM,值班楼层
+EL_N_1F,ACTIVITY,活动室
+EL_N_2F,STAFF OFFICE,员工办公区
+EL_N_3F,PRODUCTION,制作部
+EL_N_6F,EXEC STUDIO,高层工作室
+EL_MOVING,MOVING,运行中
+EL_ARRIVED,ARRIVED,已到站
+RANK_INTERN,INTERN,实习生
+RANK_STAFF,STAFF,正式员工
+RANK_MANAGER,MANAGER,经理
+RANK_BOSS,BOSS,老板
+PROMO_T,CONGRATULATIONS,恭喜升职
+PROMO_SUB,YOU CLEARED THE MANAGER EXAM,你通过了经理升职考核
+PROMO_RANK,FROM STAFF TO MANAGER,正式员工 → 经理
+PROMO_PAY,BONUS %d IN YOUR MAILBOX,奖金 %d 已进邮箱
+PROMO_BACK,CLICK TO RETURN TO MAIN MENU,点击返回主菜单
+PROMO_STAFF_T,CONGRATULATIONS,恭喜转正
+PROMO_STAFF_SUB,FIVE NIGHTS SURVIVED - YOUR PROBATION IS OVER,五个夜班全部撑过来了，考核期结束
+PROMO_STAFF_RANK,FROM INTERN TO STAFF,实习生 → 正式员工
+PROMO_STAFF_PAY,PAY %d AND YOUR NOTICE ARE IN THE MAILBOX,工资 %d 和转正通知都在邮箱里
+MENU_STAFF,NIULAI OS,牛来操作系统
+STF_TITLE,STAFF FILE,员工档案
+STF_NAME,NAME,姓名
+STF_RANK,POSITION,职位
+STF_NIGHT,NIGHT,夜班
+STF_MONEY,FUNDS,资金
+STF_RENAME,CLICK TO RENAME,点这里改名
+STF_SHOP,SHOP,商店
+STF_TASKS,ODD JOBS,随机任务
+STF_SOON,NOT OPEN YET,尚未开放
+SHP_TITLE,SHOP,商店
+SHP_CAM,CAMERA,摄像头等级
+SHP_TORCH,FLASHLIGHT,手电筒等级
+SHP_POWER,POWER CELL,电源耐用度
+SHP_ECHO,SWALLOW ECHO SENSOR,燕子管道回声检测系统
+SHP_BATT,BATTERIES,电池数量
+SHP_BUY,BUY,购买
+SHP_MAX,MAX,满级
+SHP_OWNED,OWNED,已持有
+SHP_POOR,NOT ENOUGH FUNDS,资金不足
+SHP_DONE,PURCHASED,购买成功
+SHP_NIULAI,NIULAI UPGRADES,牛来升级系统
+SHP_REQ,REQUIRES %s,权限 %s
+SHP_D_CAM,Clearer feed. Sees further down the hall.,画面更清楚，走廊尽头也看得见。
+SHP_D_TORCH,Wider beam. Brighter. Fewer blind spots.,光圈更大更亮，死角更少。
+SHP_D_BATT,Spare cells. On the desk screen open GEAR and use one to refill half the power. Only works at or below half.,备用电池。在值班台左屏切到「装备等级」页使用，补满一半电量。电量高于一半时用不了。
+SHP_D_POWER,The cell drains slower every night.,电源更耐用，每夜掉电更慢。
+SHP_D_ECHO,Hear what is crawling inside the pipes.,听管道里的回声。有东西在爬的时候你会先知道。
+ECHO_NEED,ECHO SENSOR NOT INSTALLED,未安装云雀回声探测系统
+SHP_D_NIULAI,Upgrades Niulai's speed to near-teleport high-speed movement and adds a deceptive movement AI.,将速度升级为近乎瞬移的高速移动能力，并且有欺骗式的移动AI。
+SHP_UP_YES,UPGRADE ON,升级系统 已开启
+SHP_UP_NO,UPGRADE OFF,升级系统 已关闭
+SHP_UP_TURN_ON,TURN ON,开启升级
+SHP_UP_TURN_OFF,TURN OFF,关闭升级
+SHP_D_PAPA,Not guaranteed to be completely safe.,不保证完全安全。
+SHP_WIPE,MEMORY ERASER,记忆消除器
+SHP_D_WIPE,Wipes everything. Name rank funds nights gear. Then the game restarts.,把一切归零：名字、职位、资金、夜数、装备。然后游戏重启。
+SHP_FREE,FREE,免费
+SHP_WIPE_ASK,PRESS AGAIN TO ERASE EVERYTHING,再点一次，一切归零
+SHP_D_AGENT,A Niulai agent that can reach into the digital world.,可以控制电子世界的牛来agent。
+CN_PAPA,NIULAI PAPA,牛来爸
+CN_LOCKED,?,?
+CN_UP_ON,NIULAI UPGRADE  ON,牛来升级系统：开
+CN_UP_OFF,NIULAI UPGRADE  OFF,牛来升级系统：关
+CN_ADULT,ADULT NIULAI,牛来成年体
+CN_AGENT,AGENT NIULAI,agent牛来
+HELP_Q,???,？？？
+HELP_K_WHAT,WHAT,身份
+HELP_P9_L1,CONTROLS THE DIGITAL WORLD,可以控制电子世界的牛来agent
+RADAR_BEHIND,BEHIND YOU,在身后
+RADAR_AWAY,AWAY,没出现
+RADAR_DOOR_L,LEFT DOOR,左门口
+RADAR_DOOR_R,RIGHT DOOR,右门口
+CN_BOSS,BOSS MODE,老板视察模式
+CN_BOSS_SUB,BOSS CLEARANCE ONLY,需要老板权限
+CN_BOSS_ON,ON,已开启
+CN_BOSS_OFF,OFF,已关闭
+CN_BOSS_HINT,BOSS MODE WORKS IN CUSTOM NIGHT ONLY,老板视察模式只在自定义夜里有效
+CN_PERK_POWER,INFINITE POWER,无限电力
+CN_PERK_RADAR,TOY TELEPATHY,玩具心灵感应
+CN_PERK_AUTO,STAR EMPLOYEE AI,优秀员工代打
+CN_SOON,COMING SOON,敬请期待
+CN_PERK_TIME,TIME RULE,时间法则
+NOTE_TITLE,1 NEW MESSAGE,1 条新消息
+NOTE_READ,READ,阅读
+NOTE_IGNORE,IGNORE,忽略
+EL_DUTY,REGULAR DUTY %d,正式值班 %d
+STF_MAIL,MAILBOX,邮箱
+MAIL_TITLE,MAILBOX,邮箱
+MAIL_EMPTY,NO MAIL YET,收件箱是空的
+MAIL_WAGE_T,NIGHT %d PAY,第 %d 夜工资
+MAIL_DUTY_T,DUTY PAY,正式值班工资
+MAIL_JOB_T,JOB BOUNTY,任务赏金
+MAIL_WAGE_B,Payroll for the shift you just finished. Claim it below.,上一班的工钱。在下面领走。
+MAIL_DUTY_B,Standard duty pay. One shift one payment.,正式值班的工钱。一班一结。
+MAIL_JOB_B,Bounty for a job you finished. Claim it below.,完成任务的赏金。在下面领走。
+MAIL_EXAM_T,MANAGER EXAM BONUS,经理升职考核奖金
+MAIL_EXAM_B,Bonus for clearing the manager exam. Claim it below.,通过经理升职考核的奖金。在下面领走。
+MAIL_AMOUNT,AMOUNT,金额
+MAIL_CLAIM,CLAIM,领取
+MAIL_CLAIMED,CLAIMED,已领取
+MAIL_NONE,NO BOUNTY,没有赏金
+MAIL_GOT,RECEIVED %d,到账 %d
+MAIL_DEL,DELETE,删除
+MAIL_DEL_OK,SURE?,确认删除
+MAIL_DEL_LOCK,CLAIM FIRST,先领赏金
+MAIL_DELETED,MAIL DELETED,邮件已删除
+SCR_TAB_DATA,ALL DATA,全部数据
+SCR_TAB_GEAR,GEAR,装备等级
+SCR_G_CAM,CAM,摄像头
+SCR_G_TORCH,LIGHT,手电筒
+SCR_G_POWER,CELL,电源
+SCR_G_ECHO,ECHO,回声
+SCR_G_LV,Lv %d,%d 级
+SCR_G_BATT,BATT,电池
+SCR_BATT_USE,USE BATTERY x%d,使用电池 x%d
+SCR_BATT_NONE,NO BATTERY,没有电池
+SCR_BATT_FULL,POWER TOO HIGH,电量过高
+SCR_BATT_MAX,ALL 20 LOCKED,全20 不能用
+SCR_BATT_OK,BATTERY USED,已用一节电池
+PH_D1_01,WELCOME TO NIULAI ENTERTAINMENT.,欢迎来到牛来娱乐公司。
+PH_D1_02,I AM THE CHIEF RESEARCHER HERE.,我是这儿的首席研究员。
+PH_D1_03,YOU ARE OUR NEW INTERN ON THE NIGHT SHIFT.,你是我们新来的实习生，上夜班。
+PH_D1_04,CLEAR FIVE NIGHTS AND YOU PASS THE REVIEW.,连上五个夜班，转正考核就算过了。
+PH_D1_05,EACH NIGHT RUNS FROM MIDNIGHT TO 06:00 AM.,每一夜要从午夜撑到早上六点。
+PH_D1_06,YOUR POWER IS RATIONED AND IT NEVER COMES BACK.,你的电是定量的，用掉就不会回来。
+PH_D1_07,A SHUT DOOR COSTS DOUBLE AND THE TABLET COSTS ONE.,关着的门每秒耗两倍电，举着平板耗一倍。
+PH_D1_08,YOU CAN DRAG THE MAP BY THE GRIP IN ITS TOP LEFT CORNER.,监控里那张地图可以拖动，抓它左上角那个角就行。
+PH_D1_09,TWO OF THEM MOVE TONIGHT - LEOPARD AND WOLF.,今晚会动的有两只：豹子和狼。
+PH_D1_10,LEOPARD WORKS THE WEST HALF ONLY.,豹子只走西半边。
+PH_D1_11,YOU WILL SEE HER ON 01 02 05 06 AND 11.,她会出现在 01、02、05、06、11。
+PH_D1_12,AFTER 06 WEST HALL SHE ALWAYS GOES TO 07.,她一进 06 西走廊，下一步必到 07。
+PH_D1_13,07 WEST CORNER IS RIGHT AT THE LEFT DOOR.,07 西走廊尽头就贴着左门。
+PH_D1_14,WOLF WORKS THE EAST HALF ONLY.,狼只走东半边。
+PH_D1_15,YOU WILL SEE HIM ON 02 03 04 10 AND 11.,他会出现在 02、03、04、10、11。
+PH_D1_16,AFTER 08 EAST HALL HE ALWAYS GOES TO 09.,他一进 08 东走廊，下一步必到 09。
+PH_D1_17,09 EAST CORNER IS RIGHT AT THE RIGHT DOOR.,09 东走廊尽头就贴着右门。
+PH_D1_18,SHUT THAT DOOR WHILE THEY SIT THERE.,他们坐在那两间时，对应的门必须是关着的。
+PH_D1_19,OPEN IT AGAIN THE MOMENT THEY LEAVE.,他们一走就赶紧开回来。
+PH_D1_20,NIULAI HIMSELF DOES NOT MOVE UNTIL NIGHT THREE.,牛来本人要到第三夜才开始动。
+PH_D1_21,ONE MORE THING BEFORE YOU START.,开工前还有件事。
+PH_D1_22,THE LAPTOP IN THE LOBBY OPENS YOUR STAFF FILE.,大厅里那台笔记本上方能打开员工档案。
+PH_D1_23,IT LISTS FOUR THINGS - NAME POSITION NIGHT AND FUNDS.,里面是四项：姓名、职位、夜班、资金。
+PH_D1_24,THE NAME STARTS AS ANONYMOUS AND YOU CAN TYPE OVER IT.,姓名默认是 Anonymous，点一下就能改。
+PH_D1_25,IT SAVES ON ENTER OR WHEN YOU CLICK AWAY.,按回车或者点到别处，改的名字就存下了。
+PH_D1_26,POSITION RUNS INTERN THEN STAFF THEN MANAGER THEN BOSS.,职位从实习生往上是正式员工、经理、老板。
+PH_D1_27,YOU CANNOT SET IT - ONLY CLEARED NIGHTS MOVE IT.,职位改不了，只能靠打通夜班往上升。
+PH_D1_28,NIGHT THERE IS YOUR PROGRESS NOT THE SHIFT YOU ARE ON.,夜班那一项是你的进度，不是你正在打的这一夜。
+PH_D1_29,FUNDS IS WHAT THE SHOP SPENDS AND THE SHOP IS ON THAT PAGE.,资金是商店花的钱，商店入口也在那一页。
+PH_D1_30,THE ONE NEXT TO IT IS YOUR MAILBOX.,旁边那个是邮箱。
+PH_D1_31,PAY FOR EACH SHIFT LANDS THERE AND YOU CLAIM IT BY HAND.,每上完一班工资就寄到那里，得自己点领取。
+PH_D1_32,THE FIVE REVIEW NIGHTS PAY 100 UP TO 500.,考核期那五夜是 100 到 500，一夜一档。
+PH_D1_33,AFTER YOU GO PERMANENT IT IS 1000 A SHIFT.,转正之后每班一千。
+PH_D1_34,JOBS WILL COME BY MAIL TOO AND THE BOUNTY IS CLAIMED THERE.,以后派给你的活也走邮箱，干完在里面领赏金。
+PH_D1_35,THE LOBBY SIGN LIGHTS UP WHEN MAIL IS UNREAD.,邮箱里有没看过的信，大厅那块牌子会亮起来。
+PH_D1_36,GOOD LUCK.,祝你好运。
+PH_D2_01,NICE WORK.,干得不错。
+PH_D2_02,SECOND NIGHT. THE SNAKE IS OUT NOW.,第二夜，蛇出来了。
+PH_D2_03,IT IS ON NO CAMERA AND IT TOUCHES NO DOOR.,它不上任何摄像头，也不碰门。
+PH_D2_04,IT DRINKS YOUR POWER INSTEAD.,它偷的是你的电。
+PH_D2_05,THE TELL IS THE BAR FALLING WITH BOTH DOORS OPEN.,判断方法：两扇门都开着，电量却在掉。
+PH_D2_06,CLICK THE TURN AROUND BAR TO FACE THE WINDOW BEHIND YOU.,点屏幕底下那条转身按钮，转过去就是身后那扇窗。
+PH_D2_07,HOLD THE MOUSE DOWN TO LIGHT THE TORCH.,按住鼠标点亮手电筒。
+PH_D2_08,IT SITS IN ONE OF SIX SPOTS OUT THERE.,它会在窗外六个位置里的某一个。
+PH_D2_09,CLICK IT THREE TO FIVE TIMES BEFORE IT LEAVES.,点它三到五下它才走。
+PH_D2_10,IT CANNOT KILL YOU BUT IT CAN DRAIN YOU DRY.,它杀不死你，但能把你的电抽干。
+PH_D2_11,LEOPARD AND WOLF ARE BOTH FASTER TONIGHT.,豹子和狼今晚都更快了。
+PH_D2_12,GOOD LUCK.,祝你好运。
+PH_D3_01,YOU ARE DOING WELL.,表现不错。
+PH_D3_02,BUT DO NOT GET CARELESS.,但是不能大意。
+PH_D3_03,THIRD NIGHT. NIULAI IS MOVING NOW.,第三夜，牛来开始动了。
+PH_D3_04,HE IS THE ONLY ONE WHO WALKS ALL ELEVEN ROOMS.,十一间房他全都走，只有他这样。
+PH_D3_05,SO HE CAN COME TO EITHER DOOR.,所以两扇门他都可能来。
+PH_D3_06,07 MEANS SHUT THE LEFT DOOR.,他在 07 就关左门。
+PH_D3_07,09 MEANS SHUT THE RIGHT DOOR.,他在 09 就关右门。
+PH_D3_08,HIS ROUTE IS NOT A LINE SO CHECK BOTH ENDS.,他的路线不是一条线，两头都得看。
+PH_D3_09,LEOPARD IS STILL WEST AND WOLF IS STILL EAST.,豹子照旧走西，狼照旧走东。
+PH_D3_10,THE SNAKE IS STILL BEHIND YOU.,蛇还是在你身后。
+PH_D3_11,THREE THINGS TO WATCH AND ONE POWER BAR.,三件事要盯，电量只有一条。
+PH_D3_12,GOOD LUCK.,祝你好运。
+PH_D4_01,FOURTH NIGHT. LIULAI MA IS AWAKE.,第四夜，牛来妈醒了。
+PH_D4_02,SHE WALKS THE ROOMS AND USES 07 AND 09 LIKE THE REST.,她跟其他几只一样走房间，也走 07 和 09。
+PH_D4_03,BUT SHE IS THE ONLY ONE WHO GOES INTO THE VENTS.,但只有她会钻通风管。
+PH_D4_04,CAMS 12 TO 15 ARE THE FOUR VENT LINES.,12 到 15 号机位是四条通风管。
+PH_D4_05,14 AND 15 ARE THE LAST TWO.,14 和 15 是最后两条。
+PH_D4_06,FROM 14 OR 15 HER ONLY NEXT STOP IS THE WINDOW.,从 14 或 15 出来，她下一步只能是窗口。
+PH_D4_07,SO 14 OR 15 MEANS TURN AROUND NOW.,所以看到 14 或 15，立刻转身。
+PH_D4_08,DOORS DO NOTHING WHILE SHE IS AT THE WINDOW.,她在窗口时关门没有任何用。
+PH_D4_09,CLICK HER FIVE TIMES TO PUSH HER BACK.,点她五下才能把她赶回去。
+PH_D4_10,SHE WILL NOT WAIT THERE FOR LONG.,她不会在那儿等太久。
+PH_D4_11,ALL FIVE OF THEM ARE OUT TONIGHT.,今晚五只全在。
+PH_D4_12,THE NIULAI MOVIE MADE OUR BOSS RICH OVERNIGHT.,牛来那部电影让我们老板意外暴富。
+PH_D4_13,IT EARNED 6500 TIMES WHAT IT COST.,那片子赚了 6500 倍的利润。
+PH_D4_14,SO HE HIRED THE BEST AI TRAINER IN THE WORLD.,于是他雇了世界上最顶级的人工智能训练师。
+PH_D4_15,THAT WOULD BE ME.,也就是我。
+PH_D4_16,I TRAIN THE TOYS FOR THE THEME PARK.,我的活是给主题乐园的玩具做训练。
+PH_D4_17,THE PARK IS FOR THE FUTURE NIULAI ENTERTAINMENT GROUP.,那座乐园是给以后的牛来娱乐集团建的。
+PH_D4_18,THEIR LOGIC AND WEIGHTS ARE NOT FINISHED YET.,但它们的逻辑和权重还没训练完。
+PH_D4_19,TOMORROW YOU GO PERMANENT.,明天你就能转正了。
+PH_D4_20,KEEP IT UP.,加油。
+PH_D4_21,GOOD LUCK.,祝你好运。
+PH_D5_01,CONGRATULATIONS.,恭喜你。
+PH_D5_02,TONIGHT IS THE LAST NIGHT OF THE REVIEW.,今天是考核的最后一天。
+PH_D5_03,FIFTH NIGHT. NOBODY NEW IS COMING.,第五夜，没有新面孔了。
+PH_D5_04,ALL FIVE OF THEM ARE SIMPLY FASTER.,五只只是全都变快了。
+PH_D5_05,LEOPARD AND WOLF ARE AT FULL SPEED.,豹子和狼已经是满速。
+PH_D5_06,NIULAI AND LIULAI MA BOTH MOVE QUICKER TOO.,牛来和牛来妈也都更快了。
+PH_D5_07,THE SNAKE COMES BACK MORE OFTEN.,蛇回来得更勤。
+PH_D5_08,SO TONIGHT THE REAL ENEMY IS THE POWER BAR.,所以今晚真正的对手是电量条。
+PH_D5_09,RAISE THE TABLET IN SHORT LOOKS ONLY.,平板只能短促地看一眼就放下。
+PH_D5_10,CHECK 07 AND 09 FIRST EVERY TIME.,每次都先看 07 和 09。
+PH_D5_11,OPEN A DOOR THE MOMENT IT IS SAFE.,一安全就立刻把门开回来。
+PH_D5_12,CLEAR TONIGHT AND THE REVIEW IS PASSED.,撑过今晚，转正考核就通过了。
+PH_D5_13,ONE LAST THING OFF THE RECORD.,最后说句题外话。
+PH_D5_14,THAT MOVIE WAS NOT GOOD.,那部电影其实拍得很差。
+PH_D5_15,IT BLEW UP ON CHEAP LUCK AND INTERNET TRAFFIC.,它是靠低质量加互联网运气流量炸开的。
+PH_D5_16,I STILL DO NOT THINK IT DESERVED ANY OF THIS.,说实话，我到现在也不觉得它配。
+PH_D5_17,BUT IT SIGNS MY PAYCHECK.,但我的工资是它发的。
+PH_D5_18,GOOD LUCK.,祝你好运。
+PH_DUTY_01,GOOD EVENING. HAVE A PLEASANT SHIFT.,晚上好。祝你夜班愉快。
+F2_TAB_IN,RAISE PHONE,举起手机
+F2_TAB_OUT,PRESS AGAIN TO LOWER,再按一次收起手机
+F2_N01,ELEVATOR,电梯
+F2_N02,LOBBY,前台
+F2_N03,JUNCTION,中央路口
+F2_N04,BREAK ROOM,休息室
+F2_N05,OFFICE W,办公室 西
+F2_N06,MANAGER,经理室
+F2_N07,CORRIDOR W,走廊 西
+F2_N08,STAIRS W,西楼梯
+F2_N09,MAINTENANCE,维修室
+F2_N10,OFFICE E,办公室 东
+F2_N11,CORRIDOR E,走廊 东
+F2_N12,STAIRS E,东楼梯
+F2_GO,GO TO %s,去 %s
+F2_HERE,YOU ARE HERE,当前位置
+F2_KEY_HINT,[SPACE]  %s,[空格]  %s
+F2_DENY,ACCESS DENIED - %s CLEARANCE,权限不足，需要%s权限
+F2_ASK_FIX_T,MAINTENANCE - PAYS 100-200,例行维修 · 100-200 元
+F2_ASK_FIX_B,RUN ROUTINE MAINTENANCE NOW?,现在做例行维修吗？
+F2_ASK_YES,START,开始
+F2_ASK_NO,LATER,暂不
+F2_NOTE_HINT,TAP A HIGHLIGHTED ROOM ON THE MAP,点地图上高亮的房间看简介
+F2_NOTE_MGR,MANAGER'S OFFICE. A SNAKE PLUSH SITS IN HERE.,经理办公室。里面摆着一只蛇玩偶。
+F2_NOTE_FIX,REPAIR PANEL INSIDE. FIX BROKEN EQUIPMENT HERE.,里面有修复面板。器具坏了在这儿修。
+F2_TAB_SONAR,ACOUSTIC SCAN,声音探测
+F2_TAB_FIX,SYSTEM MAINTENANCE,系统维护
+F2_TAB_HELP,HELP,帮助
+F2_FIX_S1,POWER BUS,总电线
+F2_FIX_S2,VENT FANS,通风机组
+F2_FIX_S3,DOOR LOCKS,门禁锁
+F2_FIX_S4,CAMERA LINE,监控线路
+F2_FIX_S5,WATER LOOP,水循环
+F2_FIX_S6,NETWORK,网络
+F2_FIX_HINT,OPEN A JOB WITH THE WRENCH. LIGHTS MUST BE ON.,点扳手打开一项。灯必须开着。
+F2H_L1,SIX MAINTENANCE JOBS. FINISH ALL SIX THEN CLOCK OUT AT THE DOOR,六项维护任务 全做完再去门口下班
+F2H_L2,OPEN A JOB FROM THE LIST THEN PRESS CONFIRM WHEN IT LOOKS RIGHT,从列表点开一项 做好了按确定
+F2H_L3,CONFIRM CHECKS IT. PASS AND THAT JOB LOCKS FOR GOOD,确定才判定 过了这一项就锁死
+F2H_L4,NOTHING CAN BE OPERATED WHILE THE LIGHTS ARE OFF,灯关着的时候什么都动不了
+F2H_L5,THE BULB SWITCH ON THE DESK SCREEN TOGGLES THEM,灯的开关在工作台那块屏幕上
+F2H_L6,A SNAKE CRAWLS THIS FLOOR - EACH JOB YOU LOG MAKES IT FASTER,有条蛇在这层楼爬 每交一关它就快一点
+F2H_L7,ACOUSTIC SCAN BLINKS ITS POSITION FOR 3 SECONDS,按声音探测 它的位置会闪三下
+F2H_L8,IF IT REACHES YOU WITH THE LIGHTS ON YOU ARE DEAD,它爬到你跟前时灯还开着 就完了
+F2H_L9,DARKNESS THROWS IT BACK ACROSS THE FLOOR,关灯能把它弹回楼层另一头
+SHIFT_WIN_T,SHIFT COMPLETE,兼职完成
+SHIFT_FAIL_T,SHIFT UNFINISHED,兼职没做完
+SHIFT_FAIL_B,YOU CLOCKED OUT WITH WORK LEFT ON THE BOARD. THAT DOES NOT PAY.,活没干完就打卡走人。这种没有工钱。
+SHIFT_DEAD_T,SHIFT TERMINATED,当班中止
+SHIFT_DEAD_B,SOMETHING REACHED YOU BEFORE YOU CLOCKED OUT. THIS SHIFT IS VOID.,还没打卡就被摸到了。这一班作废。
+SHIFT_PAY,PAID INTO YOUR MAILBOX  %d,已打入邮箱  %d
+SHIFT_NOPAY,NO PAY THIS TIME,这次没有工钱
+SHIFT_BACK,CLICK ANYWHERE TO GO BACK,点击任意处返回
+F2_DAYS_OFF,CLOCK OUT,下班
+F2_OK,CONFIRM,确定
+F2_BACK,BACK,返回
+F2_NOT_DONE,NOT FINISHED YET,还没做完
+F2_DONE,LOGGED - LOCKED,已登记 · 锁定
+F2_LOCKED,DONE,已完成
+F2_IP_WANT,SHOULD BE %s,应为 %s
+F2_T1_H,LINK EACH LEFT TERMINAL TO THE SAME NUMBER ON THE RIGHT,把左边每个接线柱连到右边同号的那个
+F2_T2_H,CLICK A FAN TO TURN IT. ALL TEN MUST STAND BASE-DOWN,点风扇转九十度。十台底座都要朝下
+F2_T3_H,CLICK ALL THIRTY LOCKS ONCE,三十把锁挨个点一遍
+F2_T4_H,HOLD THE MOUSE ON THE PAD UNTIL IT REACHES 100,鼠标停在重启板上不动 直到 100
+F2_T5_H,TURN EACH PIPE TO MATCH THE ARROW ABOVE IT,把每段水管转到跟上面那个箭头一致
+F2_T6_H,SET EACH ADDRESS TO THE VALUE ON ITS RIGHT,把每个地址调成右边写的那个
+F3_ELE,BACK TO LIFT,回到电梯
+F3_TAB_HELP,HELP,帮助
+F3_TAB_ROOMS,LOCATE,定位
+F3_HELP_T,HOW TO GET AROUND,怎么在这层走
+F3_HELP_1,WASD / ARROWS  move,WASD / 方向键  移动
+F3_HELP_2,SPACE  echo ping - the wave lights what it reaches,空格  回声探测 —— 音波扫到的地方才看得见
+F3_HELP_3,Hover the bar at the screen edge to raise or lower this phone,鼠标扫过屏幕边上那条竖条  举起 / 收起手机
+F3_HELP_4,Walls stop the wave. Sound will not go through them.,墙会挡住音波 —— 照不穿
+F3_HELP_5,The amber lift marker is always lit. That is the way out.,琥珀色那个电梯标记一直亮着 —— 那是出口
+F3_ROOMS_T,ROOM FINDER,房间定位
+F3_ROOMS_NONE,None yet. Every room on this floor is dark.,还没有。这一层现在全是黑的。
+F3_ROOMS_HINT,Only the lift and the wolf workshop can be entered for now.,现在进得去的只有电梯和狼的维修室。
+F3_NAV_NOW,GUIDING TO %s,当前目标 %s
+F3_NAV_DIST,%d m,%d 米
+F3_NAV_HERE,ARRIVED,已到达
+F3_N01,LIFT,电梯
+F3_N02,CONCEPT ART,原画间
+F3_N03,STUDIO LOBBY,制作部前厅
+F3_N04,SCREENING ROOM,样片放映室
+F3_N05,MASTER ARCHIVE,母带资料库
+F3_N06,PANTRY,茶水间
+F3_N07,MODELLING,建模间
+F3_N08,JUNCTION,中央路口
+F3_N09,VFX ROOM,特效间
+F3_N10,COOLING PLANT,冷却机房
+F3_N11,CORRIDOR W,走廊 西
+F3_N12,CORRIDOR E,走廊 东
+F3_N13,STAIRS W,西楼梯厅
+F3_N14,STAIRS E,东楼梯厅
+F3_N15,SOUND CONTROL,录音控制室
+F3_N16,EDIT SUITE,剪辑室
+F3_N17,ART STORE,美术库房
+F3_N18,VOICE BOOTH,配音棚
+F3_N19,MIXING ROOM,混音室
+F3_N20,THE OLD DESK,初创工位
+F3_N21,LINK ATRIUM,接驳中庭
+F3_N22,LOADING DOCK,货运月台
+F3_N23,PLANT SPINE,厂房主廊
+F3_N24,RENDER FARM,渲染农场
+F3_N25,UPS ROOM,不间断电源室
+F3_N26,CHILLER PLANT,冷冻站
+F3_N27,MOCAP STAGE,动捕棚
+F3_N28,MOCAP CONTROL,动捕控制室
+F3_N29,PROP STORE,道具间
+F3_N30,WOLF WORKSHOP,狼的维修室
+F3_N31,FIGURE SHOP,手办工房
+F3_N32,PAINT SHOP,涂装间
+WF_TITLE,WOLF WORKSHOP,狼的维修室
+WF_HINT,Click the wolf to enter its chassis - hover the bar at the bottom for the monitor,点击狼 进入机体  ·  鼠标扫过屏幕底边那条 拉起监控
+WF_BACK,LEAVE,离开
+WF_JACK,ENTERING CHASSIS,正在进入机体
+WF_TIP_CLICK,CLICK,点击
+WF_TIP_FMT,CLICK: %s,点击：%s
+WF_TIP_WOLF,CLICK: ENTER THE CHASSIS,点击：进入机体
+WF_TIP_WOLF_BUSY,PUT THE MONITOR DOWN FIRST,先把监控放下才进得去
+WF_TIP_EXIT,CLICK: DISCONNECT,点击：断开连接
+WF_TIP_TAB,CLICK: OPEN THIS PAGE,点击：翻到这一页
+RV_TITLE,INTRUSION SCAN,入侵检测
+RV_UNIT,UNIT NL-W05  WOLF - CHASSIS LINK LIVE,单元 NL-W05  狼  ·  机体链路已接通
+RV_OPTIC,OPTICAL FEED,光学信号
+RV_EXIT,DISCONNECT,断开连接
+RV_INFECT,INFECTED,感染进程
+RV_HINT,WASD or arrows to look around - click a virus to purge it,WASD / 方向键 转头  ·  点击病毒杀毒
+RV_WARN,Every one you miss teaches it something.,每漏掉一个 它就多学会一点。
+WM_TITLE,DIAGNOSTIC BENCH,诊断台
+WM_UNIT,UNIT NL-W05 - WEIGHTS NOT FINISHED,单元 NL-W05  ·  权重 87% 未完成
+WM_R_INFECT,INFECTED PROCESSES,感染进程
+WM_R_TWITCH,SPASM RATE,抽搐频率
+WM_R_WEIGHT,TRAINING DONE,训练完成度
+WM_R_LINK,CHASSIS LINK,机体链路
+WM_LINK_OK,READY,就绪
+WM_LINK_BUSY,OVERLOADED,过载
+WM_HELP_T,HOW THIS SHIFT WORKS,这班怎么上
+WM_H1,A virus spawns every 5-10 seconds - whether or not you are watching.,病毒每 5-10 秒长一个 —— 你看不看着它都在长。
+WM_H2,Only the chassis view can see them. Click one to purge it.,只有进了机体才看得见病毒 用鼠标点掉它们。
+WM_H3,Let five stack up and the wolf comes for you.,攒到 5 个 狼就会扑上来。
+WM_H4,You cannot enter the chassis while this monitor is up.,监控举着的时候进不了机体 —— 看读数是要花时间的。
+WM_BACK,BACK TO 3F,返回 3F
+WM_BAR_UP,HOVER TO RAISE THE MONITOR,鼠标扫过 拉起监控
+WM_BAR_DN,HOVER TO LOWER THE MONITOR,鼠标扫过 收起监控
+WM_F_SYS,BENCH SYSTEM V1.03,维修台系统 V1.03
+WM_F_REC,REC,录制中
+WM_F_PLATE,3F PRODUCTION - WOLF BENCH,3F 制作部 · 狼维修台
+WM_F_CH,CH 3-30,通道 3-30
+WM_TAB_BRIEF,TASK BRIEF,任务描述
+WM_TAB_TRAIN,TRAINING,训练任务
+WM_TAB_OFF,CLOCK OFF,下班
+WMB_T,TONIGHT ON THIS BENCH,今晚在这张台子上
+WMB_1,Unit NL-W05 has four training stages left unfinished.,单元 NL-W05 还剩四段训练没做完。
+WMB_2,Run all four from the TRAINING tab. They save as you go.,四段都在「训练任务」那一页里 做到哪算哪。
+WMB_3,Purge its viruses from inside the chassis or it will come for you.,病毒要进机体里点掉 不然它会扑上来。
+WMB_4,You cannot clock off until all four stages are done.,四段没做完 下不了班。
+WMB_PAY,FINISHING ALL FOUR PAYS 150-250,四段全做完 奖金 150-250
+WMT_T,TRAINING STAGES,训练任务
+WMT_HINT,Four stages in order. Each one unlocks the next.,四段按顺序做 —— 做完一段才解锁下一段。
+WMT_G1,DATA PREP,数据准备与处理
+WMT_G2,PRETRAINING,预训练阶段
+WMT_G3,SUPERVISED FINE-TUNING,监督微调阶段
+WMT_G4,PREFERENCE ALIGNMENT,人类偏好对齐
+WMT_DONE,DONE,已完成
+WMT_TODO,NOT DONE,未完成
+WMT_LOCKED,LOCKED,未解锁
+WMT_ENTER,ENTER,进入
+WMT_PROG,STAGES DONE,已完成段数
+WMO_T,CLOCK OFF,下班
+WMO_LOCK,Four stages are not finished. The door log will not close.,四段训练没做完 打卡机不给你签退。
+WMO_OK,All four stages are in. You can go.,四段都进去了 可以走了。
+WMO_BTN,CLOCK OFF,下班
+GD_T,DATA PREP,数据准备与处理
+GD_HINT,Drag each card into its bin. Four per bin. The x in the corner throws one away.,把牌拖进下面对应的分类 每类 4 张。左上角的 × 丢掉不要的。
+GD_COLLECT,COLLECT,数据收集
+GD_FINISH,COLLECT AND SORT,完成采集和分类
+GD_BUSY,Clear the board before collecting more.,先把大框里的牌处理完 才能再收集。
+GP_T,PRETRAINING,预训练阶段
+GP_HINT,Chain all four words. The last letter of one must be the first letter of the next.,从上面挑 4 个单词连成一条链 —— 前一个的末字母 = 后一个的首字母。四个全要连上。
+GP_PROBE,PROBE,探测
+GP_BAD,The chain is not complete.,链没连全 或者有一节接错了。
+GP_OK,All four link up.,四个全接上了。
+GS_T,SUPERVISED FINE-TUNING,监督微调阶段
+GS_HINT,One tile is a different colour. Click it. Ten rounds.,有一块颜色不一样 点它。共 10 关。
+GS_LV,ROUND,关卡
+GS_FINISH,TUNED,微调完毕
+GR_T,PREFERENCE ALIGNMENT,人类偏好对齐
+GR_HINT,The reel cycles 0-9. Stop it on the target digit. A miss only restarts that slot.,数字在 0-9 里转 转到目标数字就点停。错了只有这一格重来。
+GR_TARGET,TARGET,目标
+GR_STOP,STOP,停
+GR_FINISH,ALIGNED,已对齐
+GR_MISS,Missed. This slot starts over.,错了 这一格重来。
+WM_G_BACK,BACK,返回
+WM_G_DONE,STAGE COMPLETE,这一段完成了
+EL_N_4F,ASSEMBLY,总装车间
+F4_O2,O2,氧气
+F4_SHOCK,SHOCKS,电击
+F4_ECHO,SKYLARK ECHO SYSTEM,云雀回声系统
+F4_ECHO_READY,SKYLARK ECHO SYSTEM ready - one ping locates it,云雀回声系统就绪 —— 放一发就知道它在哪间屋
+F4_ECHO_CD,SKYLARK recharging  %ds,云雀充能中  %d 秒
+F4_ECHO_AT,LAST SEEN  %s,上一发探到  %s
+F4_FAIL_O2,THE BOTTLE RAN OUT,气瓶空了
+F4_R_AIR,OXYGEN ROOM,氧气室・整层唯一
+F4_R_ELE,LIFT,电梯
+F4_R_LOBBY,SHIFT ROOM,交接班室
+F4_R_HYPO,NITROGEN PLANT,制氮机房・整层压氧
+F4_R_STAGE,FINISHED GOODS,成品暂存区・待发
+F4_R_CORN_W,NORTH AISLE W,北通道 西
+F4_R_CORN_C,NORTH AISLE C,北通道 中
+F4_R_CORN_E,NORTH AISLE E,北通道 东
+F4_R_RACK1,LINE A - FRAMES,总装线 A・骨架
+F4_R_RACK2,LINE B - STUFFING,总装线 B・填充
+F4_R_RACK3,LINE C - STITCHING,总装线 C・缝合
+F4_R_RACK4,LINE D - EYES,总装线 D・装眼
+F4_R_CORM_W,MID AISLE W,中通道 西
+F4_R_CORM_C,MID AISLE C,中通道 中
+F4_R_CORM_E,MID AISLE E,中通道 东
+F4_R_STW,WEST STAIRS,西楼梯间
+F4_R_STE,CHARGING ROOM,充电室・电池充电柜
+F4_R_CELL1,SPRAY BOOTH,喷涂间・西口
+F4_R_CELL2,CURING TUNNEL 1,烘道 前段
+F4_R_CELL3,CURING TUNNEL 2,烘道 后段
+F4_R_CELL4,COOLING BAY,冷却段・东口
+F4_HP,LEOPARD HP,豹拉 HP
+F4_TAB_IN,RAISE TABLET   /   TAB,举起平板   /   TAB
+F4_TAB_OUT,LOWER TABLET   /   TAB,收起平板   /   TAB
+F4_FLASH,FLASH,闪光灯
+F4_POWER,POWER,电力
+F4_TAB_HELP,HELP,帮助
+F4_TAB_DATA,DATA,数据
+F4_COST,shock %d%% - the battery feeds nothing else,电击 %d%% —— 电池只喂这一样
+F4_HELP_K1,SPACE,空格
+F4_HELP_D1,"flash - lights the whole room for a moment, then fades",闪光灯 —— 照亮整间屋，然后淡出
+F4_HELP_K2,S,S
+F4_HELP_D2,"shock it 10 times to paralyse it, then submit it",电击 —— 电满 10 次它就瘫了，然后交付
+F4_HELP_K3,SKYLARK,云雀
+F4_HELP_D3,one ping tells you which room it is in,放一发就知道它在哪间屋
+F4_HELP_K4,CLICK,点门
+F4_HELP_D4,click a doorway to walk - click the lift to clock off,点门洞走过去；点电梯下班
+F4_HELP_K5,BOTTOM BAR,横条
+F4_HELP_D5,touch the bottom bar to raise or lower this tablet,鼠标碰底边那条就举起 / 收起
+F4_HELP_O2,"O2 below 20%, your sight starts going black",氧气 <20% 视野开始发黑
+F4_HELP_PW,"Only the shock draws power - one battery, exactly 10 shots",只有电击耗电，一块电池 10 下
+F4_HELP_FILL,Hover the button in the O2 or charging room,只在氧气室 / 充电室能补：鼠标放到按钮上
+F4_M_AIR,OXYGEN,氧气室
+F4_M_STE,CHARGER,充电室
+F4_M_ELE,LIFT,电梯
+F4_TAB_DELIVER,SUBMIT,交付
+F4_DELIVER,SUBMIT,交付
+F4_HELP_GOAL,"GOAL - shock the leopard until it is paralysed, so it will sit still for the inquiry",目标 —— 把豹拉电到瘫痪，让它乖乖接受调查
+F4_ECHO_NONE,NOTHING OUT THERE - it is already down,什么都没探到 —— 它已经瘫痪了
+EL_N_5F,STAFF DORM,员工宿舍
+F5_R_WASH,LAUNDRY,洗衣房
+F5_R_ELE,LIFT,电梯
+F5_R_LOBBY,WARDEN DESK,宿管台
+F5_R_MESS,TEA ROOM,公共茶水间
+F5_R_REC,COMMON ROOM,活动室
+F5_R_STW,WEST STAIRS,西楼梯厅
+F5_R_STE,EAST STAIRS,东楼梯厅
+F5_R_CORN_W,NORTH HALL W,北通道 西
+F5_R_CORN_C,NORTH HALL C,北通道 中
+F5_R_CORN_E,NORTH HALL E,北通道 东
+F5_R_D01,ROOM 501,寝室 501
+F5_R_D02,ROOM 502,寝室 502
+F5_R_D03,ROOM 503,寝室 503
+F5_R_D04,ROOM 504,寝室 504
+F5_R_CORM_W,MID HALL W,中通道 西
+F5_R_CORM_C,MID HALL C,中通道 中
+F5_R_CORM_E,MID HALL E,中通道 东
+F5_R_DREAM,DREAM LAB 505,梦境测试房 505
+F5_R_CINE,STAFF CINEMA 506,员工影厅 506
+F5_R_BATH,WASHROOM,公共盥洗室
+F5_R_DRY,DRYING ROOM,晾晒间
+F6_R_STW,WEST STAIRS,西楼梯厅
+F6_R_TEA,TEA BAR,茶水吧台
+F6_R_ELE,LIFT,电梯
+F6_R_LOBBY,RECEPTION,前台 / 秘书区
+F6_R_BOARD,BOARD ROOM,董事会议室
+F6_R_STE,EAST STAIRS,东楼梯厅
+F6_R_CORW,HALL WEST,走廊 西
+F6_R_CORC,HALL CENTRE,走廊 中
+F6_R_CORE,HALL EAST,走廊 东
+F6_R_CEO,CEO OFFICE,CEO 办公室
+F6_R_CHIEF,CHIEF RESEARCHER,首席研究员办公室
+F6_R_FOUNDER,FOUNDER OFFICE,创始人办公室
+F6_R_ARCH,LEGAL ARCHIVE,法务档案室
+F5_LOCKED,%s - STAFF ONLY,%s · 需要正式员工权限
+F5_TEST_GO,DREAM TEST - PAYS %d TO %d,梦境测试 · 薪资 %d-%d 元
+F5_TEST_BUSY,LYING DOWN...,正在躺下……
+F5_TEST_PAID,TEST DONE - %d SENT TO YOUR MAILBOX,测试完成 —— %d 元已进邮箱
+MAIL_DREAM_T,DREAM TEST FEE,梦境测试费
+MAIL_DREAM_B,Payment for one dream test on 5F. Claim it below.,5F 梦境测试房一轮测试的报酬。在下面领走。
+DRM_N01,LECTURE THEATRE,报告厅
+DRM_N02,REFECTORY,食堂
+DRM_N03,COMMON ROOM,学生活动室
+DRM_N04,AV STORE,后台器材间
+DRM_N05,KITCHEN,后厨
+DRM_N06,WEST CORRIDOR,西走廊
+DRM_N07,WEST STAIR LOBBY,西楼梯厅
+DRM_N08,EAST CORRIDOR,东走廊
+DRM_N09,EAST STAIR LOBBY,东楼梯厅
+DRM_N10,STORE,储藏室
+DRM_N11,GAMES ROOM,电竞休闲房
+DRM_N12,VENT NW,风管 西北段
+DRM_N13,VENT NE,风管 东北段
+DRM_N14,VENT SW,风管 西南段
+DRM_N15,VENT SE,风管 东南段
+DRM_N16,VENT OVER THEATRE,风管 报告厅顶
+DRM_N17,VENT OVER COMMON RM,风管 活动室顶
+DRM_OFFICE,SECURITY LODGE,值班室
+DRM_HINT,CLICK A WAY OUT,点一个出口
+DRM_B01,Tiered seats. One lit stage,阶梯座席，讲台上一条灯带
+DRM_B02,Full glazing. Neat tables,整面落地玻璃，桌椅排得齐
+DRM_B03,Sofas and a vending machine,软座矮桌，角落一台售货机
+DRM_B04,Flight cases. One lamp on,航空箱和更衣柜，只亮一盏
+DRM_B05,Steel and white tile. Shiny,不锈钢和白瓷砖，反光最多
+DRM_B06,Long hall. Glass one side,长廊，一侧玻璃一侧木墙
+DRM_B07,Stairs. A way to the lodge,楼梯厅，一条路通值班室
+DRM_B08,The west corridor's twin,跟西走廊对称的另一条
+DRM_B09,Stairs. A way to the lodge,楼梯厅，一条路通值班室
+DRM_B10,Tight racks. Lamp flickers,货架挤成窄道，灯在闪
+DRM_B11,Rigs and screens. Brightest,机位灯带和投影墙，最亮
+DRM_B12,West trunk. A branch right,干管西段，右侧一个分岔
+DRM_B13,Bends left. One work lamp,尽头左转，弯里一盏灯
+DRM_B14,Two grilles leak light,脚下两块格栅在漏光
+DRM_B15,A shaft. Green at the foot,尽头是竖井，井底发绿
+DRM_B16,Cold white leaks up,脚下格栅漏冷白，正对讲台
+DRM_B17,Party lights leak up,脚下两块格栅，彩灯照上来
+DRM_BOFF,He is in there,他在里面。到了就醒
+DRM_WAKE,FORCE WAKE,强制唤醒
+DRM_WAKE_ASK,WAKE UP NOW?,确定要现在醒过来吗？
+DRM_WAKE_NOTE,YOU GET NOTHING FOR THIS RUN,这一趟拿不到钱
+DRM_WAKE_YES,WAKE UP,醒过来
+DRM_WAKE_NO,STAY,再待会儿
+DRM_PWR,LODGE POWER,保安室电力
+DRM_PWR_OUT,POWER OUT - HE IS BLIND,断电了 · 他什么都看不见
+DRM_DOOR_W,WEST DOOR,西门
+DRM_DOOR_E,EAST DOOR,东门
+DRM_DOOR_SHUT,SHUT,已关
+DRM_DOOR_OPEN,OPEN,开着
+DRM_LOCKED,THAT DOOR IS SHUT,那扇门关着
+DRM_GUARD,SIGNAL,信号
+DRM_G_IDLE,NOT WATCHING,没在看
+DRM_G_LOST,? ? ?,? ? ?
+DRM_EXPOSE,EXPOSURE,暴露值
+DRM_TITLE,YOU ARE THE MOTHER,你是牛来妈
+DRM_HELP_BTN,?,?
+DRM_HELP_T,HOW THIS WORKS,怎么玩
+DRM_H_JOB,YOUR JOB,任务
+DRM_H_JOB1,You are the mother. Cross B1 and reach the security lodge.,你是牛来妈。穿过 B1 走到值班室。
+DRM_H_JOB2,The lodge opens only from the west door or the east door.,值班室只有西门和东门两条路进得去。
+DRM_H_MOVE,HOW YOU MOVE,怎么走
+DRM_H_MOVE1,Click a doorway on screen and you walk that way.,点画面上的门就往那边走。
+DRM_H_MOVE2,Aim the reticle at a way out - the room reads bottom left.,准星瞄住一个出口 —— 左下角报那间屋。
+DRM_H_MOVE3,The map lights the cell that door leads to.,地图上会亮起那扇门通向的格子。
+DRM_H_MECH,WHAT HE DOES,保安在做什么
+DRM_H_MECH1,A round is 3-5 random cameras. 3-6 seconds each.,他每一轮随机看 3–5 个监控，每个 3–6 秒。
+DRM_H_MECH2,Then he always checks both doors. Then he idles 5-10 seconds.,一轮末尾必查西门和东门，然后空 5–10 秒。
+DRM_H_MECH3,Bottom right is his next five. Weak signal shows fewer.,右下角是他接下来五步 —— 信号越差看得越少。
+DRM_H_MECH4,In the room he watches EXPOSURE climbs 1 per 0.05s.,站在他正看的屋里，暴露值每 0.05 秒 +1。
+DRM_H_MECH5,A vent drains it 1 per 0.05s - but SIGNAL falls 1 per 0.1s.,躲进风管每 0.05 秒 -1 —— 但信号每 0.1 秒 -1。
+DRM_H_MECH6,Out of the vent the signal creeps back 1 per 0.01s.,出了管子信号每 0.01 秒 +1 慢慢回来。
+DRM_H_MECH7,He burns 1 power a camera and 2 a shut door.,他看监控烧 1 份电、关门烧 2 份。
+DRM_H_MECH8,Stand at a door and it shuts at once. It opens when you leave.,你一站到门口那扇门就关 —— 离开才开。
+DRM_H_MECH9,Every room has its own exposure. Standing in it adds 1 per 0.05s.,每间屋各有一条暴露值 —— 你待在里面每 0.05 秒 +1。
+DRM_H_MECH11,At 100 that room jumps to the top of his list. Leaving does not clear it.,满 100 那间屋就插到他链表最前面 —— 而且离开也不会清零。
+DRM_H_MECH10,No vents in the corridors or the stair lobbies. No ducking out near a door.,走廊和楼梯厅一个风口都没有 —— 门口附近钻不进管子。
+DRM_H_WIN,HOW YOU WIN,怎么赢
+DRM_H_WIN1,Drain LODGE POWER. With it out he cannot watch or shut a door.,把保安室的电耗光。断了电他既看不了监控也关不上门。
+DRM_H_WIN2,Cameras alone last all night. So go and stand at a door.,光看监控他能烧一整夜 —— 所以你得去站门口。
+DRM_H_WIN3,A shut door burns double power - and it is locked to you too.,关着的门烧双倍电 —— 同时对你也是锁着的。
+DRM_H_WIN4,Once the power dies the doors stay open. Walk in.,电一断门就再也关不上。走进去就成了。
+DRM_H_LOSE,HOW YOU LOSE,怎么输
+DRM_H_LOSE1,EXPOSURE reaches 100 - he has seen you.,暴露值到 100 —— 他看清你了。
+DRM_H_LOSE2,SIGNAL reaches zero - too long in the vents.,信号归零 —— 在管子里待太久断了联系。
+DRM_H_LOSE3,The clock reaches 06:00 AM - a night is six minutes.,天亮 06:00 —— 一夜就六分钟。
+DRM_H_LOSE4,Force wake is not a loss - but this run pays nothing.,强制唤醒不算输 —— 但这一趟一分钱没有。
+DRM_G_DEAD,ALL CAMERAS DOWN,监控全瘫
+DRM_NOWAY,NO WAY IN - SHUT,关着 · 进不去
+DRM_REACH,WAYS OUT,可到达
+HP_GO,START,开始
+HP_FIX_T,FLOOR MAINTENANCE,楼层维修
+HP_FIX_1,Six systems on the tablet - wiring / fans / locks / reboot / pipes / IP.,平板上六个系统各是一个小任务 —— 接线、风扇、门禁、重启、水管、IP。
+HP_FIX_2,Finishing one is not enough. You must press CONFIRM yourself.,做完一个不算过 —— 得你自己按「确定」才结算。
+HP_FIX_3,Progress is kept. Closing the tablet or switching pages loses nothing.,进度不会丢：收平板、切页签、回列表，做到哪儿还是哪儿。
+HP_FIX_4,Lights out means hands off - that is the snake. Deal with it first.,灯灭的时候动不了 —— 那是蛇来了，先躲。
+HP_FIX_5,Six done then clock off.,六个全做完再打卡下班。
+HP_WOLF_T,DEBUG THE WOLF,给狼杀毒
+HP_WOLF_1,Click the wolf to get inside it. The strip at the screen edge raises the monitor.,点狼进入机体。屏幕底边那条拉起监控。
+HP_WOLF_2,Inside a virus shows up every 5-10 seconds. Aim and click to kill it.,机体里每 5–10 秒长一个病毒 —— 瞄准点掉它。
+HP_WOLF_3,They keep growing while you are away. Raising the monitor costs you.,你不看着的时候病毒照样长 —— 拉监控是要付代价的。
+HP_WOLF_4,Let five pile up and the wolf gets you.,攒到 5 个，狼就跳杀。
+HP_WOLF_5,The more viruses the harder it twitches. That is your warning.,病毒越多它抽得越厉害 —— 那就是警告。
+HP_LEOPARD_T,BRING THE LEOPARD BACK,把豹拉带回来
+HP_LEOPARD_1,The whole floor is dark. Only the torch at screen centre shows anything.,整层是黑的 —— 只有屏幕正中那束手电照得见。
+HP_LEOPARD_2,Oxygen drains the whole shift. Only the oxygen room refills it.,氧气一直在掉，没了就窒息。只有氧气室能补。
+HP_LEOPARD_3,Find the leopard and shock it ten times to put it down.,找到豹拉，电十次把它电倒。
+HP_LEOPARD_4,Then SUBMIT it on the tablet - shocking alone is not the job.,电倒之后还要在平板上「交付」才算带回。
+HP_LEOPARD_5,The phone lies flat: a map plus the lark echo.,手机是横着的：地图 + 云雀回声。
+HP_DREAM_T,YOU ARE THE MOTHER,你是牛来妈
+HP_DREAM_1,Cross B1 and reach the security lodge. Only the west or the east door.,穿过 B1 走到值班室。只有西门和东门进得去。
+HP_DREAM_2,The guard cycles the cameras. Being in the room he watches raises EXPOSURE.,保安轮着看监控。你站在他正看的那间屋就涨暴露值。
+HP_DREAM_3,Each room fills its own meter too. At 100 he comes to look at that one.,每间屋自己也在攒暴露值 —— 满 100 他就来看这一间。
+HP_DREAM_4,Stand at a door and it shuts. A shut door burns double power - drain it to get in.,站到门口那扇门就关。关着的门烧双倍电 —— 耗光了才进得去。
+HP_DREAM_5,A night is six minutes. Press ? in there for the full manual.,一夜六分钟。进去之后按右上角「?」随时翻手册。
+OS_START,START,开始
+OS_SHUTDOWN,SHUT DOWN,关机
+OS_APP_WEB,BROWSER,浏览器
+OS_APP_SET,SETTINGS,系统设置
+OS_SET_WALL,WALLPAPER,桌面背景
+OS_SET_NOWALL,NO WALLPAPERS FOUND,没有找到壁纸
+OS_W_SHANHE,MOUNTAINS AND RIVERS,画见山河
+OS_W_SHUIMO,INK POSTER,水墨海报
+OS_W_D3,COUNTDOWN 3,倒计时 3 天
+OS_W_D2,COUNTDOWN 2,倒计时 2 天
+OS_W_D1,COUNTDOWN 1,倒计时 1 天
+SHP_LEVEL,LEVEL,档位
+SHP_PRICE,PRICE,价格
+OS_W_NAV_HOME,START HERE,从这里开始
+OS_W_NAV_FILM,THE FILM,那部电影
+OS_W_NAV_CAST,THE CAST,角色表
+OS_W_NAV_LEGAL,CREDITS,素材与版权
+OS_W_T_HOME,BEHIND THE SCENES,幕后制作
+OS_W_HOME_1,This is a fan game built on top of a real film. These pages are about the film itself and about how this game was put together.,这是一部同人游戏，改编自一部真实存在的电影。这几页讲的是那部电影本身，以及这个游戏是怎么拼出来的。
+OS_W_HOME_2,The film is real. The security company is not. The AI trainers are not. Nobody in the film ever worked a night shift.,电影是真的。游戏里那家保安公司不是，那几个 AI 训练师也不是。电影里没有任何人上过夜班。
+OS_W_HOME_3,Pick a page on the left.,左边挑一页。
+OS_W_T_FILM,THE FILM,那部电影
+OS_W_FILM_1,NIULAI is a Chinese animated feature. Two people made it by hand over about five years on second hand equipment with no outside investment.,《牛来》是一部国产动画电影。两个人用二手设备手工做了大约五年，没有任何外部投资。
+OS_W_FILM_2,Director and writer and voice: Xin Yumeng. Co writer and composer and voice: Sun Lifang. They are daughter and mother.,导演／编剧／配音：信雨萌。联合编剧／作曲／配音：孙丽芳。两人是母女。
+OS_W_FILM_3,It opened on 2026-08-05. Ten days later it was down to four screenings a day and had sold 7705 yuan of tickets.,2026 年 8 月 5 日上映。十天后全国只剩 4 场排片，累计票房 7705 元。
+OS_W_FILM_4,Then the internet found it. Within two weeks the box office passed 50 million yuan. That is about 6500 times where it started.,然后互联网发现了它。两周之内票房冲过 5000 万元 —— 大约是起点的 6500 倍。
+OS_W_FILM_5,People did not go because it is good. They went because it is strange. What they kept talking about was the feeling of a human hand. You can see the two people who made it in every frame.,大家不是因为它好才去看的，是因为它抽象。被反复提起的那个词是「活人感」——你能在每一帧里看见做它的那两个人。
+OS_W_FILM_6,The film uses no AI at all. Not one generated element. The story in this game about hiring AI trainers is made up and it is made up on purpose.,全片没有使用任何 AI 生成元素。游戏里「老板雇了 AI 训练师」那套说法是编的，而且是故意跟事实唱反调。
+OS_W_T_CAST,THE CAST,角色表
+OS_W_CAST_1,The dolls in this game are not original characters. They are the cast of the film.,游戏里这几只玩偶不是原创角色，它们就是电影的主要角色。
+OS_W_C_NIULAI,The calf. Timid. Most of the film is his dream.,主角小牛。胆小。电影的绝大部分是他的梦。
+OS_W_C_MAMA,His mother. In the dream she dies saving him.,他妈妈。梦里为救他而死。
+OS_W_C_LEOPARD,A lonely leopard. The only friend he makes. Dies for him too.,一头孤独的豹子。他唯一交到的朋友，最后也为他而死。
+OS_W_C_WOLF,The wolf pack. Attacks twice.,狼群。袭击了两次。
+OS_W_C_SNAKE,He thought it was a piece of rope. It bit him.,他以为那是根绳头，伸手去摸，被咬了一口。
+OS_W_C_PAPA,His father. Head of the herd. Cold about all of it.,他爸爸。牛群首领，对什么都态度冷漠。
+OS_W_T_LEGAL,CREDITS AND RIGHTS,素材与版权
+OS_W_LEGAL_1,The posters and stills in this game including the wallpaper behind this window belong to Dalian Jingyuan Culture Media and to Xin Yumeng.,游戏里的海报和剧照（包括这扇窗背后那张壁纸）版权属于大连境缘文化传媒有限公司和信雨萌。
+OS_W_LEGAL_2,This is a fan work. It is not endorsed by them and it is not licensed.,本作是同人作品，未获授权也未获认可。
+OS_W_LEGAL_3,The doll models are generated assets. They were not taken from the film.,玩偶模型是生成出来的资产，不是从电影里扒的。
+OS_W_LEGAL_4,The Chinese font is Fusion Pixel Font under SIL OFL 1.1. The English font is a 5 by 7 terminal bitmap with 69 glyphs and no comma. That is why none of these pages have one.,中文字体是 Fusion Pixel Font，SIL OFL 1.1 许可。英文字体是一套 5x7 点阵终端字，一共 69 个字形、没有逗号 —— 所以英文那几页里一个逗号都没有。
+OS_W_LEGAL_5,Sound and texture assets outside that list are CC0 and are logged one by one in art/lib/LICENSES.md.,除此之外的音效和贴图素材是 CC0，逐条登记在 art/lib/LICENSES.md。
+MAIL_TO,TO,收件人
+MAIL_FROM,FROM,发件人
+MAIL_FROM_CO,NIULAI ENTERTAINMENT,牛来娱乐公司
+MAIL_FROM_CHIEF,CHIEF RESEARCHER,首席研究员
+MAIL_FROM_BOSS,THE BOSS,老板
+MAIL_STAFF_T,REVIEW PASSED,转正通知
+MAIL_STAFF_B,Congratulations %s. Five nights cleared. Your probation is over. From tonight your position is STAFF.,恭喜 %s。五个夜班全部通过，考核期到此结束——从今晚起你的职位是正式员工。
+MAIL_MGR_T,PROMOTED TO MANAGER,升职通知
+MAIL_MGR_B,Congratulations %s. You cleared the manager exam with every one of them set to 20. Your position is now MANAGER.,恭喜 %s。经理升职考核通过——五只全开到 20 你都撑下来了。你的职位现在是经理。
+OS_SET_FACE,EMPLOYEE PHOTO,员工头像
+OS_F_NONE,NO PHOTO,没有照片
+OS_UPLOAD,UPLOAD PHOTO,上传照片
+OS_UPLOAD_KIND,IMAGES,图片
+OS_UPLOAD_OK,PHOTO UPDATED,换好了
+OS_UPLOAD_BAD,COULD NOT READ THAT FILE,这个文件读不出来
+OS_F_CUSTOM,MY PHOTO,我的照片
+OS_W_CUSTOM,MY PICTURE,我的图片
+OS_APP_GAL,GALLERY,图库
+OS_G_MAP,MAPS,地图集
+OS_G_ROOM,ROOMS,房间集
+OS_G_BACK,BACKSTAGE,幕后集
+OS_G_EMPTY,NOTHING IN THIS BOOK YET,这本册子还是空的
+OS_G_EMPTY_BACK,DROP YOUR PHOTOS INTO 2d/ui/os/back stage img,把照片放进 2d/ui/os/back_stage_img 就会出现在这里
+CR_NAV,CREDITS,制作名单
+CR_DIRECT,DIRECTOR,导演
+CR_WRITE,WRITER,编剧
+CR_DESIGN,GAME DESIGN,玩法设计
+CR_LEVEL,LEVEL DESIGN,关卡设计
+CR_ART,ART DIRECTION,美术
+CR_MODEL,3D MODELLING,建模
+CR_LIGHT,LIGHTING,灯光
+CR_ANIM,ANIMATION,动画
+CR_UI,USER INTERFACE,界面
+CR_CODE,PROGRAMMING,程序
+CR_SOUND,SOUND,音效
+CR_I18N,LOCALISATION,本地化
+CR_TEST,TESTING,测试
+CR_PROD,PRODUCER,制作人
+CR_THANKS,THANKS FOR PLAYING,感谢游玩
+CR_TRIBUTE,IN TRIBUTE TO ALL THE GAME MAKERS WHO BROUGHT US JOY,向全部给我们带来快乐的游戏作者 致敬
+F6_SANDBOX_BTN,PLANNING SANDBOX,规划沙盒
+FE_TITLE,GAME MAKER,游戏工坊
+FE_TAB_LOGO,OPENING,开场
+FE_TAB_MENU,MENU,主菜单
+FE_TAB_PHONE,PHONE,电话
+FE_TAB_ROOMS,ROOMS,房间
+FE_TAB_TOYS,TOYS,玩偶
+FE_TAB_SETTINGS,RULES,规则
+FE_VALIDATE,CHECK IT,检查一下
+FE_EXPORT,EXPORT TO WEB,导出为网页
+FE_PROJECTS,MY GAMES,我的作品
+FE_BACK_OFFICE,BACK TO OFFICE,返回办公室
+FE_OK,OK,确定
+FE_CANCEL,CANCEL,取消
+FE_CLOSE,CLOSE,关闭
+FE_CONFIRM,ARE YOU SURE?,确认一下？
+FE_ON,ON,开
+FE_OFF,OFF,关
+FE_NONE,NONE,无
+FE_SAVED,SAVED.,已保存。
+FE_CLEAR,CLEAR,清空
+FE_PICK,PICK,选择
+FE_GENERATE,GENERATE,生成
+FE_ADD_IMAGES,ADD IMAGES,添加图片
+FE_AI_GEN,AI,AI 生成
+FE_INTERVAL,SECONDS PER FRAME,每张停留 秒
+FE_N_IMAGES,%d IMAGES,%d 张图
+FE_N_DOORS,%d DOOR LINES,%d 条门线
+FE_NO_IMAGE,NO IMAGE,没有图
+FE_NO_CAMERA,NO CAMERA,无监控
+FE_IMPORT_FAIL,Could not import that file.,这个文件导不进来（只认 png jpg webp bmp tga 和 ogg mp3 wav）。
+FE_LOAD_FAIL,Could not open that project.,这个项目打不开。
+FE_KIND_IMAGES,Images,图片
+FE_KIND_AUDIO,Audio,音频
+FE_KIND_FONT,Fonts,字体
+FE_PICK_IMAGES,Pick images,选择图片
+FE_PICK_AUDIO,Pick an audio file,选择音频
+FE_PICK_FONT,Pick a font file,选择字体文件
+FE_OPEN_FOLDER,OPEN FOLDER,打开文件夹
+FE_OPEN_BROWSER,PLAY IN BROWSER,在浏览器里打开
+FE_FIT_VIEW,FIT VIEW,适应视图
+FE_STATUS,%d errors   %d warnings,%d 个错误   %d 个警告
+FE_ERR_PREFIX,ERROR:,错误：
+FE_WARN_PREFIX,Warning:,警告：
+FE_ALL_GOOD,All good. Ready to export.,全部通过，可以导出。
+FE_NIGHT_N,NIGHT %d,第 %d 夜
+FE_SIDE_L,LEFT DOOR,左门
+FE_SIDE_R,RIGHT DOOR,右门
+FE_OFFICE,OFFICE,保安室
+FE_LANG_ZH,Chinese,中文
+FE_LANG_EN,English,英文
+FE_FX_NONE,NONE,无
+FE_FX_FADE,FADE,淡入
+FE_FX_FLICKER,FLICKER,闪烁
+FE_FX_GLITCH,GLITCH,故障
+FE_FX_STATIC,STATIC,雪花
+FE_FX_ZOOM,ZOOM,推近
+FE_FX_TYPEWRITER,TYPEWRITER,打字机
+FE_FX_FLASH,FLASH,白闪
+FE_FX_SHAKE,SHAKE,抖动
+FE_BLK_PREV,PREVIOUS ROOM,上一间房
+FE_BLK_START,START ROOM,起点
+FE_BLK_RANDOM,RANDOM VISITED ROOM,随机去过的房
+FE_UNLOCK_ALWAYS,ALWAYS,一直可玩
+FE_UNLOCK_AFTER5,AFTER NIGHT 5,打通第 5 夜后
+FE_PROJECTS_TITLE,PLANNING SANDBOX - PROJECTS,规划沙盒 · 项目
+FE_PROJECTS_NOTE,Pick a project or make a new one. Double click opens. Each project lives in its own folder on disk. The sample project is built from this game and can be exported right away.,选一个项目或新建一个，双击打开。每个项目住在磁盘上它自己的文件夹里。「示例工程」用本作的素材搭好，可以直接导出试玩。
+FE_NO_PROJECTS,No projects yet.,还没有项目。
+FE_NEW_PROJECT,NEW,新建
+FE_OPEN_PROJECT,OPEN,打开
+FE_DUP_PROJECT,DUPLICATE,复制
+FE_DEL_PROJECT,DELETE,删除
+FE_DEMO_PROJECT,SAMPLE PROJECT,示例工程
+FE_DEMO_BUILDING,Building the sample project...,正在搭示例工程…
+FE_CONFIRM_DEL_PROJECT,Delete project %s and all its images?,删除项目「%s」和它的全部图片？
+FE_NEW_PROJECT_PLACEHOLDER,game name,游戏名字
+FE_UNTITLED,Untitled,未命名
+FE_ROOMS_TOYS,%d rooms  %d toys,%d 间房  %d 只玩偶
+FE_P_LOGO,LOGO SCREEN,标志页
+FE_P_LOGO_NOTE,The first screen. Load one image or several. Several play as an animation. With no image the title text is shown.,游戏打开的第一屏。载入一张或多张图，多张会自动轮播成动画；没有图就显示标题文字。
+FE_LOGO_IMAGES,LOGO IMAGES,标志图集
+FE_LOGO_EFFECT,ENTRANCE EFFECT,出场特效
+FE_LOGO_EFFECT_HELP,How the logo appears after the first click.,第一次点击后标志怎么出现。
+FE_LOGO_TITLE,TITLE TEXT,标题文字
+FE_LOGO_TITLE_HELP,Used when there is no logo image. Empty means the project name.,没有标志图时显示；留空用项目名。
+FE_LOGO_SUBTITLE,SUBTITLE,副标题
+FE_LOGO_DURATION,SECONDS SHOWN,停留秒数
+FE_LOGO_SKIP,CLICK TO SKIP,点击可跳过
+FE_LOGO_BG,BACKGROUND,背景（可选）
+FE_LOGO_BG_NOTE,Optional full screen background behind the logo.,标志后面铺满屏幕的底图，可不填。
+FE_P_MENU,MAIN MENU,主菜单
+FE_P_MENU_NOTE,Four fixed buttons: start / custom night / extras / quit. You can change their text and the effect that plays when clicked.,写死四颗按钮：开始游戏 / 自定义夜 / 幕后 / 退出。可以改字，以及点击时播放的特效。
+FE_MENU_BG,MENU BACKGROUND,菜单背景
+FE_MENU_MUSIC,MENU MUSIC,菜单音乐
+FE_MENU_AMBIENT,SCREEN EFFECT,整屏效果
+FE_MENU_AMBIENT_HELP,A faint effect over the whole menu all the time.,整个菜单常驻的一层淡淡效果。
+FE_MENU_BUTTONS,BUTTONS,按钮
+FE_MENU_BUTTONS_NOTE,Left field is the text. Empty uses the default for the export language. Right field is the click effect.,左边是按钮文字，留空按导出语言给默认字；右边是点击特效。
+FE_BTN_START,START,开始游戏
+FE_BTN_CUSTOM,CUSTOM NIGHT,自定义夜
+FE_BTN_EXTRAS,EXTRAS,幕后
+FE_BTN_QUIT,QUIT,退出
+FE_MENU_QUIT_NOTE,Browsers do not let a page close its own tab. Quit fades to black and tells the player to close the tab.,浏览器不允许网页关掉自己的标签页，「退出」会黑屏并提示玩家自己关掉。
+FE_PHONE_NOTE,One line per sentence. Each line becomes one caption. Empty lines are skipped.,一行一句，每行就是一条字幕；空行会被跳过。
+FE_PHONE_TITLE,NIGHT %d PHONE CALL,第 %d 夜的电话
+FE_PHONE_THIS_NIGHT,THIS NIGHT,这一夜
+FE_PHONE_EFFECT,CAPTION EFFECT,字幕特效
+FE_PHONE_DELAY,RINGS AFTER SEC,开场几秒来电
+FE_PHONE_DELAY_HELP,Seconds after the night starts before the call comes in.,夜班开始后多少秒来电。
+FE_PHONE_AUDIO,RECORDING,录音
+FE_PHONE_AUDIO_NOTE,Optional. The recording plays while the captions run.,可选。有录音就边放边出字幕。
+FE_AI_PHONE,AI WRITE THIS CALL,AI 写这一夜的台词
+FE_PHONE_COPY_PREV,COPY PREVIOUS NIGHT,复制上一夜
+FE_PHONE_GLOBAL,ALL NIGHTS,全局
+FE_PHONE_LINE_SECONDS,SECONDS PER LINE,每句至少 秒
+FE_PHONE_LINE_SECONDS_HELP,Longer lines stay longer on their own.,长句会自动多停一会儿。
+FE_PHONE_RING,RING FIRST,先响铃
+FE_AUDIO_PHONE_RING,RING SOUND,铃声
+FE_NEW_ROOM,NEW ROOM,新建房间
+FE_NEW_ROOM_HERE,NEW ROOM HERE,在这里新建房间
+FE_ROOMS_BAR_HINT,Right drag from one room to another to connect them. Right click a room to add a left or right door.,右键从一间房拖到另一间 = 连一条路；右键点一间房 = 给保安室加左门 / 右门。
+FE_MAP_PREVIEW,MAP PREVIEW,地图预览
+FE_MAP_PREVIEW_NOTE,This is the map the player sees on the monitor. It follows the card positions.,玩家在监控上看到的地图就长这样，跟着卡片位置走。
+FE_MAP_YOU,YOU,你
+FE_ROOMS_HOWTO,HOW TO,怎么用
+FE_ROOMS_HOWTO_1,Left drag a card to move it. The map is laid out the same way.,左键拖卡片挪位置，地图布局跟着变。
+FE_ROOMS_HOWTO_2,Right drag from a room to the office to add a door line. Pick left or right door.,右键从房间拖到保安室 = 加一条门线，选左门还是右门。
+FE_ROOMS_HOWTO_3,Right drag between two rooms to link them on the map.,右键在两间房之间拖 = 地图上连一条线。
+FE_ROOMS_HOWTO_4,Click a door line to set how long a toy waits at the door before it attacks.,点门线可以设置玩偶到门口后多久进攻。
+FE_ROOMS_HOWTO_5,Click a card to edit its images. Several images play as an animation.,点卡片编辑它的图集，多张图会自动轮播。
+FE_OFFICE_NOTE,The room you sit in. A wide image pans with the mouse. Buttons and door overlays use this image's pixels.,你坐着的那间。图比屏幕宽就跟着鼠标平移；按钮和门板叠图都按这张图的像素定位。
+FE_OFFICE_PAN,PAN WITH MOUSE,跟鼠标平移
+FE_OFFICE_PAN_HELP,Off keeps the image centered.,关掉就固定居中。
+FE_OFFICE_BLACKOUT,BLACKOUT IMAGES,断电后的画面
+FE_OFFICE_BLACKOUT_NOTE,Shown when power hits zero. Empty means the office is just darkened.,电量归零后显示；留空就把办公室压暗。
+FE_DOOR_L,LEFT DOOR,左门
+FE_DOOR_R,RIGHT DOOR,右门
+FE_DOOR_CLOSED_IMG,Closed door overlay. Same size as the office image with transparency.,门关上时叠的图，跟办公室图同尺寸、带透明。
+FE_DOOR_BUTTON,DOOR BUTTON POSITION,门按钮位置
+FE_BUTTON_SIZE,BUTTON SIZE,按钮宽高
+FE_ROOM,ROOM,房间
+FE_ROOM_NAME,NAME,名字
+FE_ROOM_CODE,CAMERA NUMBER,机位编号
+FE_ROOM_CODE_HELP,Follows the room order. Use the order buttons below.,跟着房间顺序走，用下面的上移下移改。
+FE_ROOM_CAMERA,HAS CAMERA,有监控
+FE_ROOM_CAMERA_HELP,Off means the room shows no signal on the monitor. Toys still pass through it.,关掉的话监控里显示无信号，玩偶照样会经过。
+FE_ROOM_IMAGES,ROOM IMAGES,房间图集
+FE_ROOM_IMAGES_NOTE,What the camera shows. Several images play as an animation.,监控里看到的画面，多张自动轮播。
+FE_ROOM_DOORS,DOORS TO THE OFFICE,通向保安室的门
+FE_ROOM_DOORS_NOTE,A room next to the office can lead to the left door or the right door or both.,紧挨保安室的房间可以通左门、右门或两边都通。
+FE_LINK_DOOR_L,TO LEFT DOOR,通向左门
+FE_LINK_DOOR_R,TO RIGHT DOOR,通向右门
+FE_ROOM_ORDER,ORDER,顺序
+FE_ROOM_ORDER_HELP,Camera numbers and the number keys follow this order.,机位编号和数字键都按这个顺序。
+FE_ORDER_UP,UP,上移
+FE_ORDER_DOWN,DOWN,下移
+FE_DEL_ROOM,DELETE ROOM,删除房间
+FE_CONFIRM_DEL_ROOM,Delete room %s? Toy paths through it are removed too.,删除房间「%s」？经过它的玩偶路径也会一起删。
+FE_DOOR_LINE,DOOR LINE,门线
+FE_DOOR_LINE_NOTE,A toy that reaches this door waits here. If the door is open when the wait ends it attacks. If closed it is blocked and goes back.,玩偶走到这扇门口会等一会儿：等完门还开着就进攻；门关着就被挡回去。
+FE_DOOR_WAIT,WAIT AT DOOR,到门后多久进攻
+FE_DOOR_WAIT_HELP,Seconds. This is the attack speed. Smaller is deadlier.,秒数。就是进攻速度，越小越狠。
+FE_RAND_LO,RANDOM MIN,随机倍数 最小
+FE_RAND_HI,RANDOM MAX,随机倍数 最大
+FE_RAND_HELP,The time is multiplied by a random number in this range.,时间会乘上这个范围里的一个随机数。
+FE_LINK_LINE,MAP LINK,地图连线
+FE_LINK_LINE_NOTE,Only a line on the map. Copy map links on the toys page to turn them into a path.,只是地图上的一条线。到玩偶页按「复制地图连线」可以变成路径。
+FE_DEL_LINE,DELETE LINE,删除这条线
+FE_LINK_ADDED,Link added.,已连线。
+FE_LINK_REMOVED,Link removed.,已取消连线。
+FE_DOOR_EXISTS,That door line already exists.,这条门线已经有了。
+FE_WAIT_S,%ss,%s 秒
+FE_TOYS,TOYS,玩偶
+FE_TOYS_EMPTY,No toys yet. Make one and draw its path on the map.,还没有玩偶。新建一只，然后在地图上画它的路线。
+FE_NEW_TOY,NEW TOY,新建玩偶
+FE_TOYS_BAR_HINT,Right drag from a dot to another dot to add a step for this toy. End at a door. Click a dot for images and position. Click an arrow for weight and time.,右键从一个点拖到另一个点 = 这只玩偶的一步，最后要拖到门上；点一个点设图和站位；点箭头设权重和时间。
+FE_COPY_MAP,COPY MAP LINKS,复制地图连线
+FE_COPIED_N_EDGES,Added %d steps from the map.,从地图复制了 %d 步。
+FE_NO_TOY_SELECTED,Pick a toy first.,先选一只玩偶。
+FE_ERR_LINK_OFFICE,Connect to the left door or the right door instead of the office.,要连到左门或右门，不是保安室本身。
+FE_ERR_SELF_LOOP,A room can not lead to itself.,房间不能连到自己。
+FE_ERR_FROM_DOOR,A step can not start at a door.,不能从门口出发。
+FE_ERR_NO_DOOR,That room has no door line on that side. Add one on the rooms page.,这间房没有通向那扇门的门线，先去房间页连门线。
+FE_ERR_DUP_EDGE,That step already exists.,这一步已经有了。
+FE_DOOR_LINE_IS_PAGE4,Door lines are edited on the rooms page.,门线在房间页改。
+FE_SET_START,SET AS START,设为起点
+FE_DEL_NODE_EDGES,REMOVE ALL STEPS HERE,删掉经过这里的所有步
+FE_TOY,TOY,玩偶
+FE_TOY_NAME,NAME,名字
+FE_TOY_ICON,ICON,头像
+FE_TOY_START,START ROOM,起点
+FE_TOY_START_HELP,Where it is when the night begins.,夜班开始时它在哪间房。
+FE_TOY_LEVELS,DIFFICULTY PER NIGHT,每夜难度
+FE_TOY_LEVELS_NOTE,0 to 20. Every step time a d20 is rolled. At or under the level it moves. 20 always moves. 0 never moves.,0 到 20。每到一步的时间就掷一次 d20，掷出不超过难度就走一步：20 每次必走，0 整夜不动。
+FE_TOY_CUSTOM,IN CUSTOM NIGHT,出现在自定义夜
+FE_TOY_CUSTOM_HELP,Off hides it from the custom night screen.,关掉就不出现在自定义夜的列表里。
+FE_TOY_BEHAVIOUR,BEHAVIOUR,行为
+FE_TOY_BLOCKED,IF BLOCKED GO TO,被门挡住后去
+FE_TOY_BLOCKED_HELP,Where it goes after a closed door stops it.,被关着的门挡住之后退到哪儿。
+FE_TOY_MOVE_FX,MOVE EFFECT,移动特效
+FE_TOY_MOVE_FX_HELP,Static burst on the monitor when it moves in or out of the room you watch.,它进出你正在看的房间时监控闪一下雪花。
+FE_TOY_JUMPSCARE,JUMPSCARE,跳杀
+FE_TOY_JUMPSCARE_NOTE,Full screen images played when it gets you. Several images play as an animation.,抓到你时铺满全屏的图，多张自动轮播。
+FE_JS_DURATION,SECONDS,持续 秒
+FE_JS_SOUND,SOUND,音效
+FE_TOY_PATH,PATH,路线
+FE_PATH_OK,Path reaches the office.,路线能走到保安室。
+FE_PATH_BAD,Path does not reach the office. Right drag steps on the map and end at a door.,路线到不了保安室。在地图上右键拖出步子，最后拖到门上。
+FE_TOY_PATH_NOTE,Weights decide which step is taken when a room has several. Time is how long it waits before rolling.,一间房有几条出路时按权重挑；时间是掷骰前等多久。
+FE_CLEAR_PATH,CLEAR PATH,清空路线
+FE_DEL_TOY,DELETE TOY,删除玩偶
+FE_CONFIRM_DEL_TOY,Delete toy %s?,删除玩偶「%s」？
+FE_TOY_IN_ROOM,TOY IN THIS ROOM,玩偶在这间房
+FE_TOY_ROOM_NOTE,Images of this toy as seen on this camera. Drag the marker to place it. Several images play as an animation.,这只玩偶在这个机位里的样子。拖标记摆位置，多张图自动轮播。
+FE_TOY_DOOR_NOTE,Images of this toy standing in the doorway. You see it while the door is open. Closing the door hides it.,这只玩偶站在门口的样子。门开着就看得见，关上门就被挡住。
+FE_PLACER_NOTE,Drag on the picture to move it. Coordinates are pixels of the background image.,在图上拖动就能挪，坐标是底图的像素。
+FE_TOY_SCALE,SCALE,缩放
+FE_TOY_SCALE_HELP,1 keeps the image at its own pixel size.,1 = 图片原尺寸。
+FE_TOY_X,X,X
+FE_TOY_Y,Y,Y
+FE_OUT_EDGES,STEPS FROM HERE,从这里出发的步
+FE_BACK_TO_TOY,BACK TO TOY,回到玩偶设置
+FE_PATH_EDGE,STEP,一步
+FE_PATH_EDGE_NOTE,From one room to the next. The toy waits time x random then rolls against its difficulty.,从一间房到下一间。玩偶等「时间 x 随机倍数」秒后按难度掷骰。
+FE_EDGE_WEIGHT,WEIGHT,权重
+FE_EDGE_WEIGHT_HELP,Bigger means this step is picked more often.,越大越常走这一步。
+FE_EDGE_TIME,SECONDS,时间 秒
+FE_EDGE_TIME_HELP,Base seconds before the next roll.,下一次掷骰前的基础秒数。
+FE_ADD_REVERSE,ADD REVERSE STEP,加一条反向步
+FE_S_GENERAL,PROJECT,项目
+FE_S_NAME,NAME,名字
+FE_S_LANG,GAME LANGUAGE,游戏语言
+FE_S_LANG_HELP,Language of the exported game's own text.,导出的游戏里运行时文字用哪种语言。
+FE_S_NIGHT,NIGHT,夜晚
+FE_S_HOURS,HOURS PER NIGHT,一夜几小时
+FE_S_HOUR_SECONDS,SECONDS PER HOUR,每小时多少秒
+FE_S_HOUR_SECONDS_HELP,60 makes a 6 hour night last 6 minutes.,60 的话 6 小时的夜 = 6 分钟。
+FE_S_CLOCK,CLOCK LOOK,时间怎么显示
+FE_S_CLOCK_NOTE,"Each hour can be a picture instead of text. An hour with no picture still shows its text, so mixing the two is fine.",每个整点都能换成一张图。图片模式下哪个点没放图，那个点还是画字，所以想混着来也行。
+FE_S_HOUR_N,HOUR %d,%d 点
+FE_S_HOUR_PIC,HOUR %d PICTURE,%d 点的图
+FE_S_POWER_LOOK,POWER LOOK,电量怎么显示
+FE_S_POWER_LOOK_NOTE,"The percent number is always text - a picture cannot follow a live number. Pictures replace the words in front of it.",百分数永远是字（数字是活的，图钉不住）；图换掉的是它前面那几个字。
+FE_S_LOOK_POWER,POWER LEFT,剩余电量
+FE_S_LOOK_USAGE,USAGE,耗电
+FE_S_LOOK_USAGE_ICON,USAGE BARS,耗电的格子
+FE_S_LOOK_MODE,SHOW AS,怎么显示
+FE_S_LOOK_MODE_HELP,"Picture mode falls back to the text whenever the picture is missing.",图片模式下没放图就退回画字。
+FE_S_LOOK_FONT,FONT,字体
+FE_S_LOOK_PIC,PICTURE,那几个字的图
+FE_S_LOOK_BAR_N,BAR %d PICTURE,耗 %d 格时的图
+FE_HUD_MODE_TEXT,TEXT,文字
+FE_HUD_MODE_IMAGE,PICTURE,图片
+FE_HUD_MODE_BARS,DEFAULT BARS,默认那几格
+FE_S_POWER,POWER,电量
+FE_S_POWER_ON,POWER SYSTEM,启用电量
+FE_S_POWER_START,START PERCENT,起始百分比
+FE_S_DRAIN_BASE,DRAIN BASE,基础耗电
+FE_S_DRAIN_DOOR,DRAIN PER DOOR,每扇关着的门
+FE_S_DRAIN_CAM,DRAIN CAMERA,举着监控
+FE_S_DRAIN_HELP,Percent per second.,每秒掉多少百分点。
+FE_S_BLACKOUT_TOY,AFTER BLACKOUT,断电后来的
+FE_S_BLACKOUT_TOY_HELP,This toy attacks some seconds after the power dies. None means you can survive till morning.,断电几秒后由这只玩偶进攻；选无就能撑到天亮。
+FE_S_BLACKOUT_LO,BLACKOUT MIN SEC,断电后最少 秒
+FE_S_BLACKOUT_HI,BLACKOUT MAX SEC,断电后最多 秒
+FE_S_CAMERA,MONITOR,监控
+FE_S_FLIP,FLIP SECONDS,翻板 秒
+FE_S_FLIP_BY,FLIP BY,怎么翻上来
+FE_S_FLIP_BY_HELP,"Mouse over is how the real game feels: touch the bar and it flips, move off the bar before it can flip again.",鼠标碰到 = 正片里那个手感：碰到就翻，鼠标先挪开才能再翻一次。
+FE_FLIP_CLICK,CLICK,点一下
+FE_FLIP_HOVER,MOUSE OVER,鼠标碰到
+FE_FLIP_BOTH,EITHER,两个都行
+FE_S_FLIP_KEY,KEYBOARD TOO,键盘也能翻
+FE_S_FLIP_KEY_HELP,Space or C flips the monitor.,空格 / C 键也能翻。
+FE_S_STATIC,STATIC NOISE,雪花噪点
+FE_S_MAP_IMAGE,MAP IMAGE,地图底图
+FE_S_MAP_IMAGE_NOTE,Optional picture behind the map boxes.,可选，铺在地图格子后面。
+FE_S_CUSTOM,CUSTOM NIGHT,自定义夜
+FE_S_UNLOCK,UNLOCK,解锁条件
+FE_S_SCREENS,SCREENS,过场画面
+FE_SCR_INTRO,Night intro,每夜开场
+FE_SCR_SIX_AM,6 AM,6 AM
+FE_SCR_GAME_OVER,Game over,GAME OVER
+FE_SCR_ENDING,Ending after night 5,打通第 5 夜的结局
+FE_SCR_TEXT,TEXT,文字
+FE_SCR_SECONDS,SECONDS,停留 秒
+FE_S_EXTRAS,EXTRAS,幕后
+FE_S_EXTRAS_NOTE,A gallery. One line of text per image.,一个图集，每张图配一行字。
+FE_S_EXTRAS_TITLE,TITLE,标题
+FE_S_EXTRAS_TEXTS,CAPTIONS,每张一句
+FE_S_AUDIO,SOUNDS,音效
+FE_S_AUDIO_NOTE,A button with its own sound uses that. Empty slots here use built in synthesized sounds.,按钮自己设了声音就用按钮自己的。这里留空的槽用运行时合成的替身音。
+FE_AUDIO_AMBIENT,AMBIENT LOOP,环境音 循环
+FE_AUDIO_MENU_MUSIC,MENU MUSIC,菜单音乐
+FE_AUDIO_DOOR,DOOR SHUT,关门
+FE_AUDIO_CAM_OPEN,MONITOR UP,举起监控
+FE_AUDIO_CAM_CLOSE,MONITOR DOWN,放下监控
+FE_AUDIO_CAM_SWITCH,CAMERA SWITCH,切换机位
+FE_AUDIO_JUMPSCARE,JUMPSCARE,跳杀
+FE_AUDIO_SIX_AM,6 AM,6 AM
+FE_AUDIO_POWER_OUT,POWER OUT,断电
+FE_AUDIO_CLICK,CLICK,点击
+FE_AUDIO_STATIC,STATIC,雪花
+FE_AUDIO_BLOCKED,BLOCKED,撞门
+FE_AUDIO_HOVER,HOVER,鼠标移上去
+FE_AUDIO_DOOR_OPEN,DOOR OPEN,开门
+FE_S_MUSIC,MUSIC,背景音乐
+FE_S_MUSIC_NOTE,Each track loops while its screen is up. Empty means no music there. The custom night menu and extras keep playing the menu music.,每一首在它那一屏循环放，空着就不放。自定义夜选关页和幕后空着的话，接着放主菜单那首。
+FE_BGM_NIGHT_N,NIGHT %d,第 %d 夜
+FE_BGM_CUSTOM,CUSTOM NIGHT,自定义夜
+FE_BGM_INTRO,NIGHT INTRO,每夜开场
+FE_BGM_SIX_AM,6 AM,6 点
+FE_BGM_GAME_OVER,GAME OVER,游戏结束
+FE_BGM_ENDING,ENDING,结局
+FE_BGM_CUSTOM_MENU,CUSTOM MENU,自定义夜选关
+FE_BGM_EXTRAS,EXTRAS,幕后
+FE_P_SOUND,SOUND,声音
+FE_P_SOUND_NOTE,Empty uses the sound set in step 6.,空着就用第 6 步「音效」里那一声。
+FE_P_SND_CLICK,CLICK,点击音
+FE_P_SND_HOVER,HOVER,移上去
+FE_P_SND_SHUT,SHUT,关门音
+FE_P_SND_OPEN,OPEN,开门音
+FE_P_SND_SWITCH,SWITCH SOUND,切换音
+FE_S_AI,AI,AI
+FE_S_AI_NOTE,OpenAI style API. Fill the base url and key. Text and images use the models below. Anthropic urls work for text only. The key stays on this machine.,OpenAI 风格接口：填 base url 和 key，文字和图片各用下面的模型。Anthropic 的地址只能写字不能出图。key 只存在这台机器上。
+FE_S_AI_URL,BASE URL,接口地址
+FE_S_AI_KEY,API KEY,API KEY
+FE_S_AI_TEXT_MODEL,TEXT MODEL,文字模型
+FE_S_AI_IMAGE_MODEL,IMAGE MODEL,图片模型
+FE_S_AI_IMAGE_SIZE,IMAGE SIZE,图片尺寸
+FE_S_AI_TEST,TEST CONNECTION,测试连接
+FE_AI_TEST_OK,AI replied. Connection works.,AI 回话了，连接正常。
+FE_AI_TEST_FAIL,No reply.,没有回复。
+FE_AI_NO_KEY,No API key. Fill it on the settings page.,没填 API key，去设置页填。
+FE_AI_BUSY,Still working on the last request.,上一个请求还没回来。
+FE_AI_NO_IMAGES_HERE,This provider does not make images.,这家接口不出图。
+FE_AI_NET_FAIL,Network error.,网络错误。
+FE_AI_EMPTY,Nothing came back.,什么都没回来。
+FE_AI_WORKING,Asking the AI...,正在问 AI…
+FE_AI_DONE,Done.,好了。
+FE_AI_FAIL,AI failed.,AI 失败：
+FE_AI_COUNT,HOW MANY,几张
+FE_AI_IMG_NOTE,Images are added to this set. Takes a while.,生成的图会加到这个图集里。要等一会儿。
+FE_S_MAINT,MAINTENANCE,维护
+FE_S_GC,REMOVE UNUSED FILES,清理没用到的文件
+FE_S_GC_DONE,Removed %d files.,清掉了 %d 个文件。
+FE_S_PATHS_NOTE,Settings and the project list live here. The projects themselves live in their own folders.,设置和项目列表在这个文件夹；项目本身在各自绑定的文件夹里。
+FE_V_NO_ROOMS,There are no rooms.,一间房都没有。
+FE_V_NO_DOORS,The office has no door line. Right drag a room onto the office.,保安室没有门线。右键把一间房拖到保安室上。
+FE_V_NO_TOYS,There are no toys.,一只玩偶都没有。
+FE_V_DOOR_ROOM,A door line points at a room that no longer exists: %s,有条门线指向不存在的房间：%s
+FE_V_OFFICE_NO_IMG,The office has no image.,保安室没有图。
+FE_V_LOGO_EMPTY,No logo image and no title text.,既没有标志图也没有标题文字。
+FE_V_TOY_NO_START,%s has no start room.,%s 没有起点。
+FE_V_BAD_EDGE,%s has a step to a room that no longer exists.,%s 的路线里有一步指向不存在的房间。
+FE_V_DOOR_BAD,%s steps from %s to the %s but that room has no such door line.,%s 从「%s」走到%s，但这间房没有那条门线。
+FE_V_TOY_NO_PATH,%s can never reach the office. Its path must end at a door.,%s 永远到不了保安室，路线最后要连到门上。
+FE_V_TOY_DEAD_NODE,%s can not reach %s from its start.,%s 从起点走不到「%s」。
+FE_V_TOY_NO_IMG,%s has no image in %s so it is invisible there.,%s 在「%s」没有图，那里会隐身。
+FE_V_TOY_NO_JS,%s has no jumpscare images.,%s 没有跳杀图。
+FE_V_WEIGHT_ZERO,%s at %s has all step weights at 0.,%s 在「%s」的出路权重全是 0。
+FE_V_NIGHT_IDLE,Night %d has no toy that moves.,第 %d 夜没有会动的玩偶。
+FE_V_ROOM_NO_IMG,Room %s has no image.,房间「%s」没有图。
+FE_V_ROOM_UNVISITED,No toy ever visits %s.,没有玩偶会去「%s」。
+FE_V_BLACKOUT_TOY,The blackout toy no longer exists.,断电后进攻的玩偶已经不存在。
+FE_V_NO_RUNTIME,Runtime file missing: %s,运行时文件缺失：%s
+FE_V_WRITE_FAIL,Could not write %s,写不了 %s
+FE_V_ASSET_MISSING,Missing file: %s,缺文件：%s
+FE_EXPORT_BLOCKED,Fix these before exporting:,先把这些修好再导出：
+FE_EXPORT_DONE,Exported with %d files.,导出完成，共 %d 个资源文件。
+FE_EXPORT_ENTRY,Entry file is index.html in this folder:,入口文件是这个文件夹里的 index.html：
+FE_EXPORT_HOWTO,Double click index.html to play. Copy the whole folder to share it.,双击 index.html 就能玩；要分享就把整个文件夹拷走。
+STF_P_CEO,CEO,CEO
+STF_OFFICE,OFFICE,办公室
+STF_NOTE,NOTES,备注
+STF_D_CEO,UCL. An architecture degree plus a double master's in media. He drifted through university and his technical grounding is thin. What he does have is a head for business and for planning - this company stands on it. Office on 6F. The city model on the table in there is the biggest thing on that floor.,毕业于 UCL，建筑学位 + 传媒双硕士。大学四年基本无所事事，技术和专业水平都算不上强。真正过人的是商业嗅觉和规划能力 —— 这家公司就是踩着它起来的。办公室在 6F，屋里那台城市模型沙盘是整层楼最大的一件东西。
+STF_D_CHIEF,SZMT. A doctorate in artificial intelligence. His work spans reinforcement learning / deep learning / natural language processing and more. Unruly by temperament - he calls himself an AI artist rather than an engineer. He is the voice on the phone on your first night. Office on 6F.,毕业于 SZMT，人工智能博士。研究方向横跨强化学习、深度学习、自然语言处理等多个方向。桀骜不驯，自称是 AI 艺术家而不是工程师。第一夜电话里那个声音就是他。办公室在 6F。
+OS_C_DEMO,JUMPSCARE DEMO,跳杀演示
+OS_C_SOUND,WITH SOUND,带声音
+STF_P_DIR,NIULAI DIRECTOR,《牛来》导演
+STF_N_DIR,Xin Yumeng,信雨萌
+STF_D_DIR,Director and writer and one of the voices of the 2026 film NIULAI. Made with Sun Lifang - the director's mother - over about five years. Drawn by hand frame by frame on second hand gear. No outside investment. No AI anywhere in it. This game exists because that film exists first. With respect.,《牛来》的导演、编剧、配音之一。和母亲孙丽芳一起，用二手设备手工逐帧画了大约五年，没有外部投资，全片没有一处 AI。先有那部电影，才有这个游戏。谨此致敬。
+STF_LEGAL,LEGAL,声明
+STF_L_DIR,This game is an unofficial fan work. It is not endorsed by or affiliated with Dalian Jingyuan Culture Media or with anyone who made the film. Posters and stills and character designs from NIULAI stay the property of their rights holders and are used here only as a non-commercial tribute. It will be taken down on request. Everything else in this game - code and models and audio - is by lrhtom. Textures and props and sound effects come from the CC0 libraries Poly Haven and ambientCG and Kenney and BigSoundBank. Thanks to all of them.,本作是《牛来》的同人作品，非官方、未获授权，与大连境缘文化传媒有限公司及影片主创没有任何关联。片中海报、剧照与角色形象的版权归原权利人所有，此处仅作非商业的爱好者致敬使用，权利人提出异议即下架。游戏本身的代码、模型与音频由 lrhtom 制作；场景里的贴图、道具与音效取自 Poly Haven、ambientCG、Kenney、BigSoundBank 等 CC0 开源素材库 —— 一并致谢。
+FE_NEW_LOCATION,LOCATION,位置
+FE_NEW_LOCATION_HELP,The project lives in this folder. It is created if it does not exist.,项目就住在这个文件夹里，不存在会自动建出来。
+FE_BROWSE,BROWSE,浏览
+FE_PICK_FOLDER,Pick a folder for the project,选一个文件夹放项目
+FE_PICK_PROJECT_FOLDER,Pick a folder that has a project in it,选一个里面有项目的文件夹
+FE_ADD_FOLDER,ADD FOLDER,添加文件夹
+FE_ADDED,Added to the list.,已加进列表。
+FE_ERR_DIR_EMPTY,Pick a folder first.,先选一个文件夹。
+FE_ERR_DIR_TAKEN,That folder already has a project. Opening it.,这个文件夹里已经有项目了，直接打开。
+FE_ERR_DIR_FAIL,Could not create that folder.,建不了这个文件夹。
+FE_ERR_NOT_PROJECT,There is no project in that folder.,这个文件夹里没有项目。
+FE_DEL_PROJECT_ASK,%s lives in this folder:,「%s」在这个文件夹里：
+FE_DEL_ASK_2,Remove it from the list or delete the whole folder?,只从列表里移除，还是连文件夹一起删掉？
+FE_REMOVE_FROM_LIST,REMOVE FROM LIST,只从列表移除
+FE_DELETE_FILES,DELETE THE FOLDER,删掉文件夹
+FE_DUP_FAIL,Could not duplicate that project.,这个项目复制不了。
+FE_S_EXPORT_PATH,EXPORT TO,导出到
+FE_S_EXPORT_PATH_HELP,Where EXPORT WEB writes the game. Empty means the export folder inside the project folder.,「导出网页」把成品写到哪儿。留空就是项目文件夹里的 export。
+FE_S_EXPORT_DEFAULT,DEFAULT,恢复默认
+FE_PICK_EXPORT_FOLDER,Pick a folder to export into,选一个文件夹放导出的成品
+GATE_TITLE,FIVE NIGHTS AT NIULAI,牛来的五夜后宫
+MENU_PLAY,START GAME,开始游戏
+ACC_TITLE,SELECT PLAYER,选择玩家
+ACC_EMPTY,EMPTY SLOT,空存档位
+ACC_NEW,NEW PLAYER,新建玩家
+ACC_DEL,DELETE,删除
+ACC_BACK,BACK,返回
+ACC_NIGHT,NIGHT,进度
+ACC_MONEY,FUNDS,资金
+ACC_CONTINUE,CONTINUE,继续游戏
+ACC_DEL_ASK,DELETE THIS PLAYER FOR GOOD?,永久删除这个玩家？
+ACC_DEL_NOTE,PROGRESS FUNDS AND MAIL ARE ALL LOST,进度 资金 邮件会全部消失
+ACC_YES,DELETE,确认删除
+ACC_NO,CANCEL,取消
+ACC_NAME_ASK,PLAYER NAME,玩家名字
+ACC_CREATE,CREATE,创建
+ACC_SLOT,PLAYER,玩家
+GATE_QUIT_ASK,RESIGN AND QUIT?,确定辞职退出？
+GATE_QUIT_YES,RESIGN,辞职
+GATE_QUIT_NOTE,YOUR SHIFTS ARE SAVED,你的进度已经保存
+FE_M_FILE,FILE,文件
+FE_M_EDIT,EDIT,编辑
+FE_M_VIEW,VIEW,视图
+FE_M_HELP,HELP,帮助
+FE_SAVE,SAVE,保存
+FE_OPEN_LAST,OPEN IT,打开做好的
+FE_LANG_SWITCH,中文,English
+FE_NO_EXPORT_YET,Nothing exported yet. Press EXPORT WEB first.,还没导出过，先点「导出网页」。
+FE_DOCK_HIERARCHY,HIERARCHY,层级
+FE_DOCK_INSPECTOR,CHANGE IT HERE,在这里改
+FE_DOCK_CONSOLE,CONSOLE,控制台
+FE_DOCK_ASSETS,ASSETS AND STARTER KIT,素材管理与默认素材
+FE_VIEW_MAIN,VIEW,视图
+FE_VIEW_GRAPH,NODES,节点图
+FE_VIEW_MAP,MAP,地图
+FE_VIEW_PATHS,PATHS,路径图
+FE_VIEW_SCRIPT,SCRIPT,台词
+FE_VIEW_PREVIEW,PREVIEW,预览
+FE_VIEW_PROJECT,PROJECT,项目
+FE_N_LINES,%d lines,%d 句
+FE_N_STEPS,%d steps,%d 步
+FE_CONSOLE_GO,Click to select the object this is about.,点一下跳到出问题的那个对象。
+FE_NO_ASSETS,No images or sounds imported yet.,还没导入过图片或声音。
+FE_ASSETS_N,%d files   %d not used by anything,%d 个文件   %d 个没人用
+FE_UNUSED,NOT USED,没人用
+FE_GC_ASSETS,CLEAN UP,清理没人用的
+FE_GC_DONE,Deleted %d unused files.,删掉了 %d 个没人用的文件。
+FE_RESET_LAYOUT,RESET LAYOUT,重置布局
+FE_UNSAVED,not saved,未保存
+FE_SAVED_OK,saved,已保存
+FE_SHORTCUTS,HOW TO USE,怎么用
+FE_HELP_1,"Do the six steps on the left, 1 to 6. When step 6 is done you have a game.",左边六步，从 1 做到 6。做完第 6 步，一个能玩的游戏就有了。
+FE_HELP_2,The map on the right is always there. Click a room on it to pick that room.,右边那张地图一直都在。点上面的房间就能选中它。
+FE_HELP_3,Step 4: drag a card to move a room. Right drag from one room to another to join them. Right drag onto the office to make a door.,第 4 步：拖卡片挪房间；右键从一间房拖到另一间就连起来；拖到保安室上就是一扇门。
+FE_HELP_4,"It saves by itself. Press Ctrl and S to save right now. Ctrl and Z takes back the last change, Ctrl and Y puts it back.",它会自己保存。想马上存就按 Ctrl+S；改错了按 Ctrl+Z 撤回，Ctrl+Y 再恢复。
+FE_HELP_5,The bottom of the screen says what is still missing. Click a line to jump there.,屏幕最下面写着还差什么。点一条就跳过去。
+FE_HELP_6,Under the six steps is the list of your pictures and sounds. Click one to see it or hear it. Hold it and drag it onto a slot on the right to use it.,六步下面是你的图和声音。点一个就能看、能听；按住它拖到右边的槽上，就用上了。
+FE_S_PATHS,WHERE THINGS LIVE,文件都在哪儿
+FE_S_PROJECT_DIR,PROJECT FOLDER,项目文件夹
+FE_S_COUNTS,CONTENTS,内容
+FE_OPEN_PROJECT_FOLDER,OPEN FOLDER,打开项目文件夹
+FE_N_DOORS_SHORT,%d doors,%d 门
+FE_MENU_BTN_TEXT,BUTTON TEXT,按钮文字
+FE_MENU_BTN_FX,CLICK EFFECT,点击特效
+FE_STEP_N,STEP %d,第 %d 步
+FE_ALL_DONE,All done. You can export it to the web.,全都弄好了，可以导出为网页了。
+FE_TODO_N,%d things still to do,还有 %d 个地方要弄
+FE_MAP_EMPTY,No rooms yet. Add some in step 4.,还没有房间。去第 4 步加。
+FE_HINT_LOGO,The first screen when the game starts. Pick a picture and type the name.,游戏一打开先放这一屏。选一张图，写上名字。
+FE_HINT_MENU,The menu has four buttons. Change what they say and what happens when you click them.,主菜单上有四颗按钮。这里改它们写什么、点下去什么效果。
+FE_HINT_PHONE,Someone calls you every night. Type what he says here.,每天晚上有人打电话给你。这里写他说的话。
+FE_HINT_ROOMS,"Put the rooms down, join them up, and give the office two doors. The map on the right follows.",摆房间、连走廊、给保安室装两扇门。右边那张地图跟着变。
+FE_HINT_TOYS,"Where each toy walks, and how mean it gets on each of the five nights.",每只玩偶从哪儿走到哪儿，五个晚上分别有多凶。
+FE_HINT_SETTINGS,"How long a night is, how much power you get, and the screens at the end.",一晚上有多长、电有多少、结束时放哪几屏。
+FE_S_N_ASSETS,"PICTURES, SOUNDS",图和声音
+DOC_TITLE,FOLDERS,文件夹
+DOC_F_CALL,CALL LOGS,通话记录
+DOC_F_ME,MY FILES,我的文件
+DOC_F_EVID,EVIDENCE,证据
+DOC_EMPTY,NO FILES,没有文件
+DOC_LOCKED,NOT RECEIVED YET,尚未收到
+DOC_PICK,PICK A FILE,挑一个文件
+DOC_N_CALL,NIGHT %d CALL,第 %d 夜通话
+DOC_N_CARD,STAFF CARD,员工信息卡
+DOC_N_PAY,PAY RECORD,工资记录
+DOC_B_LOCKED,This one has not come in yet.,这一份还没有收到。
+DOC_PAY_NONE,No pay yet.,还没有工资记录。
+DOC_PAY_NO,NOT CLAIMED,未领取
+DOC_PAY_SUM,TOTAL,合计
+MAIL_TAB_IN,INBOX,收件箱
+MAIL_TAB_OUT,SENT,已发送
+MAIL_TAB_NEW,COMPOSE,写信
+MAIL_OUT_EMPTY,NOTHING SENT YET,还没有寄出过邮件
+MAIL_CONTACTS,CONTACTS,联系人
+MAIL_C_AMR,MARKET BUREAU,市场局
+MAIL_C_SENT,SENT,已寄出
+MAIL_SUBJ,SUBJECT,主题
+MAIL_BODY,MESSAGE,正文
+MAIL_ATT,ATTACHED,附件
+MAIL_ATT_NONE,NONE,没有
+MAIL_ATT_PICK,PICK FILES,选择文件
+MAIL_ATT_CLEAR,CLEAR,清空
+MAIL_PICK_OK,DONE,完成
+MAIL_SEND,SEND,发送
+MAIL_SENT,MAIL SENT,邮件已寄出
+MAIL_NEED_TO,PICK WHO IT GOES TO,先选收件人
+MAIL_NEED_BODY,THE LETTER IS EMPTY,信是空的
+MAIL_NO_SUBJ,NO SUBJECT,无主题
+MAIL_TO_NONE,NOT PICKED,未选择
+DOC_C_NAME,NAME,名称
+DOC_C_TYPE,TYPE,类型
+DOC_C_SIZE,SIZE,大小
+DOC_T_TXT,TEXT DOCUMENT,文本文档
+DOC_N_TAX,FINANCE MEMO 07,财务内部备忘 07
+DOC_N_BRIBE,AD SPEND 12,市场结算单 12
+DOC_N_LOG,MAINTENANCE LOG,行为模型维护日志
+DOC_N_WILL,FOUNDER LETTER,创始人遗书
+DOC_N_WEIGHT,WEIGHT DUMP 01,权重导出 01 号机
+DOC_N_LABOR,STAFF NOTICE 04,人事通知 04
+DOC_B_TAX_01,NIULAI TECHNOLOGY CO. LTD.   INTERNAL FINANCE MEMO 07,牛来科技有限公司  财务内部备忘 07
+DOC_B_TAX_02,CIRCULATION: THE CHAIRMAN AND THE FINANCE DIRECTOR. DO NOT FORWARD. DO NOT PRINT.,传阅范围：董事长、财务总监。禁止转发，禁止打印。
+DOC_B_TAX_03,------------------------,------------------------
+DOC_B_TAX_04,SUBJECT: REVENUE PLACEMENT FOR THE 2024 FINANCIAL YEAR,事由：2024 财年收入落点安排
+DOC_B_TAX_05,1. Ticketing and merchandising income of 3.164 billion has been recognised through eleven consulting agreements signed with the three related parties listed at appendix B. Appendix B is not attached to this memo.,一、票房及衍生品收入 31.64 亿元，已通过与附件 B 所列三家关联方签订的十一份咨询协议确认。本备忘不附附件 B。
+DOC_B_TAX_06,2. The agreements price services that were not delivered. Finance is instructed to treat them as delivered.,二、上述协议所载服务实际未发生。财务部按已发生处理。
+DOC_B_TAX_07,3. The effective rate after the above is 1.9 percent. The rate given to staff and to the union is 25 percent.,三、经上述安排后实际税负率为 1.9 个百分点。对员工及工会口径仍为 25 个百分点。
+DOC_B_TAX_08,4. Two audit visits are expected this year. Both auditors appear on the hospitality list at appendix C.,四、本年度预计两次审计走访。两名审计人员均在附件 C 的接待名单内。
+DOC_B_TAX_09,5. If any part of this is questioned the answer is that the accounts were prepared by the outside firm. The outside firm has been paid for that answer.,五、如遇质询，统一口径为账目系外聘事务所编制。该项口径的费用已支付。
+DOC_B_TAX_10,------------------------,------------------------
+DOC_B_TAX_11,APPROVED: THE CHAIRMAN.   SIGNED IN THE ORIGINAL.,批准：董事长（原件签署）。
+DOC_B_TAX_12,THIS MEMO DOES NOT EXIST.,本备忘不存在。
+DOC_B_BRIBE_01,NIULAI TECHNOLOGY CO. LTD.   MARKETING SETTLEMENT 12,牛来科技有限公司  市场结算单 12
+DOC_B_BRIBE_02,SUBJECT: OPENING WEEK SUPPORT FOR THE PICTURE,事由：影片首周支持费用
+DOC_B_BRIBE_03,------------------------,------------------------
+DOC_B_BRIBE_04,1. Platform support. Six social platforms were paid for the recommendation slot and for holding down the negative tag for fourteen days. Booked as creative services.,一、平台支持。向六家社交平台支付推荐位买断费，并压制负面词条十四天。科目计入创意服务。
+DOC_B_BRIBE_05,2. Voice support. 412 accounts were kept running through two agencies. Each account posted between nine and thirty times. Booked as market research.,二、声量支持。经两家代理公司维护账号 412 个，单账号发帖 9 至 30 次不等。科目计入市场调研。
+DOC_B_BRIBE_06,3. Screen support. Eleven cinema chains took a per screen subsidy in return for the prime session block and for holding the print into a third week. Booked as equipment leasing.,三、排片支持。向十一家院线支付单银幕补贴，换取黄金场次锁定及第三周延续放映。科目计入设备租赁。
+DOC_B_BRIBE_07,4. Review support. The three highest rated long reviews of opening week were commissioned. The critics were paid through the agencies at item 2.,四、口碑支持。首周评分最高的三篇长评为约稿。稿酬经第二项所述代理公司支付。
+DOC_B_BRIBE_08,5. Total 218 million. In all external material the picture is described as a word of mouth success.,五、合计 2.18 亿元。对外材料一律表述为口碑自然发酵。
+DOC_B_BRIBE_09,------------------------,------------------------
+DOC_B_BRIBE_10,NOTE: THE CHAIRMAN ASKED THAT THE WORD SUPPORT BE USED THROUGHOUT.,附注：董事长要求全文一律使用「支持」二字。
+DOC_B_LOG_01,NIULAI TECHNOLOGY CO. LTD.   BEHAVIOUR MODEL MAINTENANCE LOG,牛来科技有限公司  行为模型维护日志
+DOC_B_LOG_02,UNITS: THE FIVE PARK MODELS.   KEPT BY: THE CHIEF RESEARCHER.,对象：乐园五体。记录人：首席研究员。
+DOC_B_LOG_03,------------------------,------------------------
+DOC_B_LOG_04,0219  Weight drift found in the night behaviour set. Recommend the units come off the floor until they are retrained. Filed upward.,0219  夜间行为集出现权重漂移。建议五体下线，重训后再上岗。已上报。
+DOC_B_LOG_05,0221  Answer from the chairman. Not approved. The park cannot close in the holiday window. Repair them where they stand.,0221  董事长回复。不予批准。假期档不能停园。要求原地修复。
+DOC_B_LOG_06,0304  Second request. Attached four incident forms from the night staff. Attached the risk note signed by me.,0304  第二次申请。附夜班同事的四份事件表。附本人签署的风险说明。
+DOC_B_LOG_07,0305  Answer from the chairman. Not approved. The four forms came back with the word ANECDOTE written across them.,0305  董事长回复。不予批准。四份事件表退回，上面写着「个例」。
+DOC_B_LOG_08,0318  Third request. I asked only that the units be powered down between midnight and six. That is the window where the drift is largest.,0318  第三次申请。只请求五体在零点至六点之间断电 —— 漂移最大的正是这一段。
+DOC_B_LOG_09,0319  Answer from the chairman. Not approved. A night guard will be hired instead. Cheaper than one day of closure.,0319  董事长回复。不予批准。改为雇一名夜班保安。比停业一天便宜。
+DOC_B_LOG_10,0402  A night guard was hired.,0402  夜班保安已到岗。
+DOC_B_LOG_11,0417  Another night guard was hired.,0417  又雇了一名夜班保安。
+DOC_B_LOG_12,0503  Another night guard was hired. I have stopped filing requests. This log is the request.,0503  又雇了一名夜班保安。我不再递申请了。这份日志就是申请。
+DOC_B_LOG_13,------------------------,------------------------
+DOC_B_LOG_14,THE UNITS ARE NOT HAUNTED. THEY ARE UNFINISHED. SOMEBODY DECIDED THAT WAS ACCEPTABLE.,五体不是闹鬼，是没训练完。有人认为这可以接受。
+DOC_B_WILL_01,TO WHOEVER OPENS THIS DRAWER.,给打开这个抽屉的人。
+DOC_B_WILL_02,------------------------,------------------------
+DOC_B_WILL_03,I founded this company. I wrote the first behaviour set myself. Every line of it is still in the archive on this floor under my name.,这家公司是我办的。第一版行为集是我自己写的。这一层的档案室里，每一行都还挂着我的名字。
+DOC_B_WILL_04,In the spring the units began to hurt people at night. I said so in writing. I said it eleven times.,那年春天，五体在夜里开始伤人。我写了报告。写了十一次。
+DOC_B_WILL_05,Those eleven reports are gone from the archive. In their place there are eleven reports with my name on them saying the opposite.,那十一份报告已经不在档案室了。原来的位置上是另外十一份，署我的名，说的是反话。
+DOC_B_WILL_06,He wrote them. He signed them the way I sign. He handed them to the court in the order that makes me a man who knew and said nothing.,是他写的。签名照着我的笔迹描。递到法庭时排成了那个顺序 —— 一个明知不报的人。
+DOC_B_WILL_07,The court believed the paper. Believing paper is what a court is for.,法庭信了纸。法庭本来就是信纸的地方。
+DOC_B_WILL_08,I am to be executed on the fourteenth. He becomes chairman on the fifteenth.,我在十四号被处决。他在十五号当上董事长。
+DOC_B_WILL_09,------------------------,------------------------
+DOC_B_WILL_10,I am not writing this to be pitied. I am writing it because the units are still on the floor and he still owns the paper.,写这个不是要谁可怜我。写它是因为五体还在场上，而纸还在他手里。
+DOC_B_WILL_11,You found this drawer. You can find the rest. Take it to somebody outside this building.,你既然找到了这个抽屉，剩下的也找得到。拿出去，交给这栋楼外面的人。
+DOC_B_WILL_12,Do not take it to anybody inside it.,不要交给楼里的任何人。
+DOC_B_WEIGHT_01,BEHAVIOUR WEIGHT DUMP   UNIT 01   PULLED OFF CAMERA 01 AT NIGHT,行为权重导出  01 号机  夜间自 01 号摄像头抓取
+DOC_B_WEIGHT_02,------------------------,------------------------
+DOC_B_WEIGHT_03,SET                    TRAINED    LIVE    DRIFT,行为集              训练值   实测值    漂移
+DOC_B_WEIGHT_04,approach a guest          0.20    0.20     0.00,接近客人             0.20    0.20     0.00
+DOC_B_WEIGHT_05,wave and pose             0.35    0.02    -0.33,挥手摆姿势           0.35    0.02    -0.33
+DOC_B_WEIGHT_06,return to the stage       0.30    0.01    -0.29,回到舞台             0.30    0.01    -0.29
+DOC_B_WEIGHT_07,stand and idle            0.15    0.04    -0.11,待机站立             0.15    0.04    -0.11
+DOC_B_WEIGHT_08,open a closed door        0.00    0.42    +0.42,打开关着的门         0.00    0.42    +0.42
+DOC_B_WEIGHT_09,enter a staff only area   0.00    0.31    +0.31,进入员工区域         0.00    0.31    +0.31
+DOC_B_WEIGHT_10,walk toward the office    0.00    0.58    +0.58,走向值班室           0.00    0.58    +0.58
+DOC_B_WEIGHT_11,------------------------,------------------------
+DOC_B_WEIGHT_12,THE LAST THREE SETS WERE NEVER TRAINED. THEY WERE LEARNED.,最后三项从来没有训练过。是它自己学会的。
+DOC_B_WEIGHT_13,EXPORT LOCKED BY: THE CHAIRMAN.   EXPORTED ANYWAY.,导出权限：董事长锁定。仍已导出。
+DOC_B_LABOR_01,NIULAI TECHNOLOGY CO. LTD.   STAFFING NOTICE 04,牛来科技有限公司  人事通知 04
+DOC_B_LABOR_02,SUBJECT: DISSOLUTION OF THE COMPUTER DEVELOPMENT DEPARTMENT,事由：解散计算机开发部
+DOC_B_LABOR_03,------------------------,------------------------
+DOC_B_LABOR_04,1. The department is dissolved at the end of this month. 96 posts go.,一、该部门于本月底解散，撤销岗位 96 个。
+DOC_B_LABOR_05,2. No severance is to be paid. Legal puts the exposure at 4.1 million if every one of them files. The filing rate at comparable firms is under six in a hundred so the expected cost is 250 thousand. Keeping the department one more year costs 31 million.,二、不予支付经济补偿。法务测算：全员申诉的风险敞口 410 万元；同类企业申诉率不足百分之六，故预期成本约 25 万元。而该部门再留一年的成本是 3100 万元。
+DOC_B_LABOR_06,3. The notice period is waived. Access cards are disabled at 18:00 on the day it is read out and not one hour before.,三、免除提前通知期。工卡于宣布当日 18:00 统一停用，不得提前一小时。
+DOC_B_LABOR_07,4. The four on maternity or on sick leave go in the same batch. Nothing about this is to be put to them in writing.,四、四名在产假或病假中的员工同批处理。不得以任何书面形式告知本人。
+DOC_B_LABOR_08,5. Anyone who says the word arbitration is offered one month in cash against a signed release. Nobody who does not say it is offered anything.,五、提出仲裁二字者，给予一个月现金，换签署放弃书。未提出者不予任何补偿。
+DOC_B_LABOR_09,------------------------,------------------------
+DOC_B_LABOR_10,REASON FOR THE PRESS: A CHANGE OF STRATEGIC DIRECTION.,对外口径：战略方向调整。
+DOC_B_LABOR_11,REASON: THE PICTURE TOOK MORE IN NINE DAYS THAN THIS DEPARTMENT TOOK IN NINE YEARS.,实际理由：那部片子九天赚的，比这个部门九年赚的还多。
+DOC_B_LABOR_12,APPROVED: THE CHAIRMAN.,批准：董事长。
+DOC_DEL,DELETE,删除
+DOC_DEL_OK,CONFIRM DELETE,确认删除
+DOC_DELETED,FILE DELETED,文件已删除
+EV_TAX_BTN,COPY THE FILES,拷走资料
+EV_LOG_BTN,COPY THE LOG,拷走日志
+EV_WILL_BTN,TAKE THE LETTER,拿走遗书
+EV_LABOR_BTN,SOMETHING BEHIND THE BANNER,横幅后面有东西
+EV_GOT,SAVED TO THE FOLDER,已存入文件夹
+F5_MOVIE_BTN,WATCH THE MOVIE,看电影
+TNT_ARM,DETONATE? CLICK AGAIN,引爆？再点一次
+MAIL_FROM_ARMS,FAR EAST INDUSTRIAL SUPPLY,远东工业物资
+MAIL_ARMS_T,CLEARANCE: DEMOLITION STOCK,清仓：拆除类物资
+MAIL_ARMS_B,Far East Industrial Supply is clearing shaped demolition charges out of the bond store at the harbour. One unit. Fits a desk drawer. Timer included. We do not ask which building and we keep no record of who asked. 2000 delivered to your workplace tonight.,远东工业物资正在清理港口保税仓里的成型拆除装药。一件，抽屉大小，自带定时器。我们不问是哪栋楼，也不留买家记录。2000 元，今晚直送工作地点。
+MAIL_BUY_TNT,BUY   2000,购买   2000
+MAIL_TNT_OWNED,DELIVERED,已送达
+MAIL_TNT_POOR,NOT ENOUGH FUNDS,资金不足
+MAIL_TNT_GOT,IT WILL BE ON YOUR DESK TONIGHT,今晚它就在你的桌上
+MAIL_REPORT,REPORT THEM,举报
+MAIL_REPORT_NEED,INSUFFICIENT EVIDENCE   %d/%d,证据不足   %d/%d
+MAIL_AMR_THX_T,THANK YOU FOR COMING FORWARD,感谢你的举报
+MAIL_AMR_THX_B,%s. The bureau had your file at 03:41 and moved on it the same night. Eleven charges have been laid. You will not be called as a witness because the paper says all of it. What you did takes more than most people have. Thank you.,%s。市场局于 03:41 收到你的材料，当夜即行动。已提起十一项指控。你不会被传唤作证 —— 纸上写得够清楚了。你做的这件事，比大多数人做得到的都多。谢谢你。
+MAIL_AMR_PAY_T,ESTATE OF THE COMPANY,公司财产继承
+MAIL_AMR_PAY_B,%s. The assets of NIULAI TECHNOLOGY CO. LTD. were frozen and then released to the only party the record leaves clean. That is you. 114514 has been credited to this account. The sixth floor is yours.,%s。牛来科技有限公司的资产已查封，随后移交给卷宗上唯一干净的那一方 —— 也就是你。114514 元已入账。六楼归你了。
+END_BOSS,THE BOSS ENDING,老板结局
+END_BOOM,THE BLAST ENDING,自爆结局
+ACC_ENDING,ENDINGS,结局
+ACC_END_NONE,NONE,无
+ACC_JAILED,SERVING LIFE,服刑中
+END_NEXT,CLICK TO GO ON,点击继续
+END_BOSS_01,The report went out at 03:41.,举报于 03:41 发出。
+END_BOSS_02,The bureau never wrote back. Six streets away a car put its lights on and did not use the siren until the last corner.,市场局始终没有回信。六条街外，一辆车打开了警灯 —— 直到最后一个路口才拉响警笛。
+END_BOSS_03,They took the ledgers first. Then the settlement file. Then the drawer on the sixth floor that had been locked since the spring.,他们先搬走了账本，然后是结算单，然后是六楼那个从春天起就锁着的抽屉。
+END_BOSS_04,The chairman asked to make one call. He was told he could make it from inside.,董事长要求打一个电话。对方说，进去再打。
+END_BOSS_05,At 06:00 the shift ended the way every shift ends. The lights came up. Nobody arrived to relieve you.,06:00，班和往常一样下了。灯亮起来。没有人来接班。
+END_BOSS_06,There was nobody left above you to do it.,你上面已经没有人了。
+END_BOSS_07,NIULAI TECHNOLOGY CO. LTD. APPOINTED A NEW CHAIRMAN THIS MORNING.,牛来科技有限公司今晨任命新任董事长。
+END_BOSS_08,The units are still on the floor. They are still unfinished. The difference is that the paper is yours now.,五体还在场上，还是没训练完。区别只在于，纸现在在你手里。
+END_BOSS_PLATE,CHAIRMAN & CEO,董事长 兼 CEO
+PRISON_T,SERVING LIFE,服刑中
+PRISON_B_01,This save is serving a life sentence.,这个存档正在服刑。
+PRISON_B_02,There is no night shift in here. There is no six o clock.,这里没有夜班，也没有六点。
+PRISON_B_03,The other players are still at the gate. This one stays.,别的号还在门口。这一个留下。
+PRISON_MENU,MAIN MENU,主菜单
+B2_REC_01,"Okay, testing, testing, one, two, three, testing.",测试，测试，一、二、三，测试。
+B2_REC_02,I'm the chief AI researcher here,我是这儿的首席研究员
+B2_REC_03,and let's just get it straight.,话就直说了。
+B2_REC_04,I have this company for about one year,这家公司我开了大概一年
+B2_REC_05,and I want to build my perfect agent based on the resources of this company.,我想用公司的资源，造出我那个完美的智能体。
+B2_REC_06,"It should be a very easy stuff,",这本来该是很简单的事，
+B2_REC_07,but the CEO is always against me with limited research,可 CEO 老是拦着我，研究经费卡得死死的
+B2_REC_08,"and they send me some stupid person, stupid intro, f***ing stupid.",还给我塞一堆蠢货，蠢货实习生，蠢得真他*的。
+B2_REC_09,"Employees, I cannot take this anymore.",这帮员工，我受够了。
+B2_REC_10,"No, if I continue to do this,",不行，再这么下去，
+B2_REC_11,"my research will not going to be getting any progress, you know,",我的研究一点进展都不会有，你知道吗，
+B2_REC_12,I'm not going to get any progress for my whole f***ing life.,我这他*的一辈子都别想有任何进展。
+B2_REC_13,So I need to assassinate this CEO by training specific AI.,所以我得训练一个专门的 AI，把这个 CEO 做掉。
+B2_REC_14,And how to test it is simple.,怎么测试？很简单。
+B2_REC_15,I just need to hire one new guard and that's how it works.,我只要雇一个新的守夜人，就这么办。
+B2_REC_16,"Yes, but unfortunately, the new night guard was more outstanding than I thought.",是的，可惜，这个新来的夜班守卫比我想的出色得多。
+B2_REC_17,I need to take more method to get into my purpose.,我得再想别的办法来达成我的目的。
+B2_REC_18,End of recording.,录音结束。
+END_MISSING,THE MISSING ENDING,失踪结局
+END_OPINION,THE PUBLIC OPINION ENDING,舆论结局
+END_OP_MAST,THE MORNING POST,晨报
+END_OP_HEAD,NIULAI CHIEF AI TRAINER CHARGED WITH CRIMES AGAINST AI ETHICS,牛来首席AI训练师被指控人工智能伦理罪
+END_OP_SUB,NIULAI CO. LTD. ENGULFED IN A WIDESPREAD AND PERMANENT PUBLIC OUTCRY,牛来有限公司陷入大范围与永久的舆论
+EL_N_B2_OPEN,ADVANCED R&D,顶级研发部
+B2_TITLE,ADVANCED R&D  B2,顶级研发部  B2
+B2_HINT,click the recorder,点那台录音机
+B2_REC_LABEL,TAPE RECORDER,录音机
+B2_PLAY_HEAD,TAPE 01  -  AI CEO PROJECT,录音带 01  ——  AI CEO 计划
+B2_PLAY_FILE,ai_ceo_record.wav,ai_ceo_record.wav
+B2_PLAY_REC,REC,REC
+B2_END_01,You should not have heard that.,你不该听见这段。
+B2_END_02,The lift does not come back down for you.,电梯不会再为你下来。
+B2_END_03,Nobody files a report for a night guard who was never on the roster.,没有人会为一个从来不在名册上的夜班守卫报案。
+B2_END_BIG,MISSING,失踪
+END_BOOM_01,The charge went off at 03:12. You were on the far side of the loading door.,03:12，装药起爆。你在装卸门的另一边。
+END_BOOM_02,Six floors came down into the basement in under nine seconds.,六层楼在九秒之内落进了地下室。
+END_BOOM_03,Nobody was hurt.,无人伤亡。
+END_BOOM_04,The night shift had gone home at three. The two cleaners were on the other block. The chief researcher had left his log book behind and had not come back for it.,夜班的人三点就走了。两名保洁在另一栋。首席研究员把日志本落下了，但没有回来取。
+END_BOOM_05,The five units came out of the rubble the next morning. Not one of them was scratched. They were built to outlast the building. They did.,五体在第二天早上从瓦砾里挖了出来。一具划痕都没有。它们本来就是照着「比这栋楼活得久」造的 —— 它们做到了。
+END_BOOM_06,You did not run. You sat down on the kerb and waited for the lights to arrive.,你没有跑。你坐在路沿上，等那些灯过来。
+END_BOOM_07,The trial ran eleven days. The finance memo and the settlement file were read into the record. So was the receipt for the charge.,庭审开了十一天。财务备忘和结算单都进了卷宗。那张装药的收据也进了。
+END_BOOM_08,The court held that the crimes of a company are not a licence to destroy it.,法庭认为，公司的罪不能成为炸掉它的许可。
+END_BOOM_09,SENTENCE: LIFE. NO RELEASE.,判决：终身监禁，不得假释。
+END_BOOM_10,------------------------,------------------------
+END_BOOM_11,The rebuild took nine days. The park opened again on the tenth. The units went back on the floor.,重建用了九天。乐园第十天重新开门。五体回到了场上。
+END_BOOM_12,Nothing you did changed anything. It only changed which side of the bars you are on.,你做的一切什么都没有改变。只改变了你在栏杆的哪一边。
+B2_BACK,TO THE LIFT,回电梯
+AGENT_INTRO,"ai can replace human, human cannot replace ai",AI 可以取代人类，人类无法取代 AI
+ACC_NAME_TAKEN,another player already uses that name,这个名字另一个存档已经在用了
+ACC_BROKEN,SAVE DAMAGED,存档损坏
+STF_NAME_TAKEN,that name is taken by another save,这个名字另一个存档已经在用了
+EV_MOVIE_BTN,WATCH THE FILM,看电影
+F4_LEAVE_WARN,walking out pays nothing. hand the leopard in on the tablet and you get the bonus.,空手回电梯一分钱没有。把豹拉在平板上「交付」了才有奖金。
+F4_LEAVE_T,LEAVE WITH NOTHING?,就这么空手走？
+F4_LEAVE_NO,GO HAND IT IN,回去交付
+F4_LEAVE_YES,CLOCK OFF ANYWAY,还是下班
+MAIL_CN_PAY_T,CUSTOM NIGHT PAY,自定义夜班报酬
+MAIL_CN_PAY_B,Pay for the custom night you just survived. Base pay plus a bonus for every level of difficulty. Claim it below.,刚打完那一夜自定义夜班的报酬：底薪加上按难度算的奖金。在下面领走。
+F4_BTN_O2,REFILL OXYGEN,补充氧气
+F4_BTN_PW,CHARGE,充电
+FE_ROT_LEFT,Turn left 15 degrees,往左转 15 度
+FE_ROT_RIGHT,Turn right 15 degrees,往右转 15 度
+FE_FLIP,MIRROR,左右翻转
+FE_FLIP_HELP,Face the other way,朝左的变朝右，朝右的变朝左
+FE_RESET_ONE,PUT IT BACK,放回原处
+FE_RESET_ALL,PUT ALL BACK,全部放回原处
+FE_STAGE_HINT,Drag things to move them. Click one to see its properties on the right.,按住拖动就能换位置；点一下选中它，右边就是它的属性。
+FE_STAGE_HINT_JS,"Pick BY HAND, then drag the picture. Its properties are below.",选「自己摆」之后，按住图拖动换位置；下面是它的属性。
+FE_STAGE_NONE,Click something above first,先在上面点一个东西
+FE_LAY_LOGO_IMG,LOGO PICTURE,标志图
+FE_LAY_TITLE,TITLE,标题
+FE_LAY_SUBTITLE,SUBTITLE,副标题
+FE_LAY_JS,JUMPSCARE PICTURE,跳杀图
+FE_HUD,NIGHT SCREEN,夜班画面
+FE_HUD_NOTE,Drag things where you want them. Click one to see its properties on the right. Door buttons too.,按住拖到想放的地方；点一下选中，右边就是它的属性。门按钮也能点。
+FE_HUD_VIEW_OFFICE,OFFICE VIEW,看办公室时
+FE_HUD_VIEW_CAM,CAMERA VIEW,看监控时
+FE_HUD_CLOCK,CLOCK,时间
+FE_HUD_POWER,POWER,电量
+FE_HUD_MONITOR,MONITOR BAR,监控条
+FE_HUD_PHONE,PHONE CAPTIONS,电话字幕
+FE_HUD_PHONE_SAMPLE,(What the phone guy says shows up here),（电话里说的话会出现在这里）
+FE_HUD_MAP,MAP,地图
+FE_HUD_CAM,CAMERA NAME,机位名
+FE_HUD_REC,REC LIGHT,录像红点
+FE_JS_FIT,PICTURE FIT,跳杀图怎么放
+FE_JS_FIT_HELP,How the jumpscare picture fills the screen,跳杀的时候这张图怎么摆在屏幕上
+FE_JS_FIT_COVER,FILL SCREEN,铺满屏幕
+FE_JS_FIT_CENTER,REAL SIZE,原大放中间
+FE_JS_FIT_CUSTOM,BY HAND,自己摆
+FE_JS_FIT_NOTE,"FILL SCREEN cuts off the edges. For a small picture, pick REAL SIZE or BY HAND.",「铺满屏幕」会把边裁掉；图不大的话，选「原大放中间」或者「自己摆」。
+FE_ROOM_MAPBTN,MAP BUTTON,地图上的按钮
+FE_ROOM_MAPBTN_NOTE,"Every room has a button on the monitor map. Leave both empty and it draws the plain one with the camera number on it.",每间房在监控地图上都有一颗按钮，玩家点它切机位。两张都不放就画默认那颗（上面印机位编号）。
+FE_ROOM_MAPBTN_ON,PICTURE WHEN WATCHING,正在看这台时的图
+FE_BTN_ICON,ICON,图标
+FE_BTN_ICON_ON,ICON WHEN ON,按下后的图标
+FE_BTN_ICON_NOTE,"No icon: a colored box with a word on it. With just one icon, it gets tinted when pressed.",不放图标就是一块写着字的色块。只放一张的话，按下时会盖一层颜色。
+FE_DOOR_PANEL_NOTE,"With no closed-door picture, closing the door draws this dark panel. Drag it to move it and set its size below.",没放「关门图」的时候，关门就在这里画一块暗板。拖它换位置，下面改宽高。
+FE_P_TRANSFORM,TRANSFORM,变换
+FE_P_LOOK,LOOK,外观
+FE_P_POS,POSITION,位置
+FE_P_POS_HELP,Where it sits on the 1280x720 screen,它在 1280x720 画面上的位置
+FE_P_POS_BTN_HELP,"Button centre on the office picture, in pixels",按钮中心在办公室图上的位置（像素）
+FE_P_POS_SPOT_HELP,"Toy centre on this picture, in pixels",玩偶中心在这张图上的位置（像素）
+FE_P_SIZE,SIZE,大小
+FE_P_WH,SIZE,尺寸
+FE_P_ROT,ROTATION,旋转
+FE_P_SCALE,SCALE,缩放
+FE_P_BACK,BACK TO PAGE,返回这一页的设置
+FE_SPIN_TIP,"Drag left or right to change it, or click to type",按住左右拖就能改，点一下可以直接打字
+FE_KIND_TEXT,TEXT,屏幕上的字
+FE_KIND_PIC,PICTURE,屏幕上的图
+FE_KIND_MENU_BTN,MENU BUTTON,主菜单按钮
+FE_KIND_HUD,NIGHT SCREEN,夜班画面
+FE_KIND_DOOR_BTN,DOOR BUTTON,门按钮
+FE_KIND_JS,JUMPSCARE,跳杀图
+FE_KIND_SPOT,TOY SPOT,玩偶站位
+FE_KIND_PANEL,DOOR PANEL,关门暗板
+FE_LAY_DOOR_L,LEFT DOOR BUTTON,左门按钮
+FE_LAY_DOOR_R,RIGHT DOOR BUTTON,右门按钮
+FE_UNDONE,UNDONE.,撤回了一步。
+FE_REDONE,REDONE.,恢复了一步。
+FE_UNDO_NONE,NOTHING TO UNDO.,没有可以撤回的了。
+FE_REDO_NONE,NOTHING TO REDO.,没有可以恢复的了。
+FE_MULTI_N,%d PICKED,选中了 %d 个
+FE_MULTI_NOTE,Drag any one of them to move them all. Delete removes them all. Click empty space to let go.,按住其中一个拖动，它们会一起挪；按 Delete 一起删掉；点空白处就不选了。
+FE_CONFIRM_DEL_ROOMS,Delete these %d rooms? Toy paths through them are removed too.,删除这 %d 间房？经过它们的玩偶路径也会一起删。
+FE_ROOMS_HOWTO_6,"Left drag on empty space to pick several rooms at once, then drag one of them to move them all. To move the view, drag with the middle button, or hold Space and drag.",左键在空白处拉一个框，一次选好几间；按住其中一间拖，就一起挪。想挪画面：按住中键拖，或者按住空格再拖。
+ACC_OK,OK,好的
+FE_FILES,FILES,文件
+FE_FT_STARTER,STARTER KIT,默认素材
+FE_ST_MENU,MENU,主菜单
+FE_ST_SCENES,SCENES,场景
+FE_ST_TOYS,TOYS,玩偶
+FE_ST_SOUNDS,SOUNDS,声音
+FE_FT_EMPTY,No pictures or sounds in this folder yet.,这个作品的文件夹里还没有图和声音。
+FE_FT_CUT,Too many files. Only the first %d are listed.,文件太多，只列出了前 %d 个。
+FE_FT_KIND_IMAGE,PICTURE,图片
+FE_FT_KIND_AUDIO,SOUND,声音
+FE_FT_KIND_VIDEO,VIDEO,视频
+FE_FT_KIND_FONT,FONT,字体
+FE_FT_FILE,FILE,文件
+FE_FT_SIZE,SIZE,大小
+FE_FT_USED,USED IN,用在
+FE_FT_UNUSED,Not used anywhere yet.,还没用在哪儿。
+FE_FT_NOT_IN,Not in the game yet. Drag it onto a slot and it gets copied in.,还没放进作品。拖到槽上就会拷进来。
+FE_FT_FITS,GOES IN,适合放在
+FE_FT_PLAY,PLAY,播放
+FE_FT_STOP,STOP,停
+FE_FT_SEC,S,秒
+FE_FT_SHOW,SHOW IN FOLDER,在文件夹里显示
+FE_FT_DRAG_NOTE,To use it: hold it in the file list on the left and drag it onto a slot on the right. Slots that can take it light up.,要用它：在左边的文件列表里按住它，拖到右边的槽上就行。拖的时候，能放的槽会亮起来。
+FE_FT_VIDEO_NO,Only .ogv videos can play here.,这里只放得了 .ogv 的视频。
+FE_FT_VIDEO_GAME,Games made here can't use videos yet.,做出来的游戏暂时还用不上视频。
+FE_P_PIC,PICTURE,图片
+FE_P_PIC_NOTE,"With a picture, only the picture is shown, not the words. Press x to go back to words.",放了图就只画图、不画字；点 x 换回字。
+FE_MENU_TITLE_HEAD,TITLE,标题
+FE_MENU_TITLE_IMG,TITLE PICTURE,标题图片
+FE_MENU_TITLE_NOTE,No picture: the title is your game's name (rename it in step 6). With a picture: only the picture is shown.,不放图：标题就是作品的名字（在第 6 步改名字）。放了图：只画图。
+FE_MENU_BTN_PIC,BUTTON PICTURE,按钮图片
+FE_STARTER,STARTER,默认素材
+FE_STARTER_ADD,ADD STARTER KIT,放入默认素材
+FE_STARTER_ADDED,Added %d starter files.,放进了 %d 个默认素材。
+FE_FT_MINE,IMPORTED,我导进来的
+ACC_LOC,SAVE FOLDER,存档位置
+ACC_LOC_TITLE,WHERE YOUR SAVES ARE,存档放在哪儿
+ACC_LOC_IS_DEFAULT,This is the default folder.,这是默认位置。
+ACC_LOC_IS_CUSTOM,This is a folder you picked.,这是你自己选的文件夹。
+ACC_LOC_PICK,CHOOSE FOLDER,换个文件夹
+ACC_LOC_RESET,BACK TO DEFAULT,恢复默认位置
+ACC_LOC_PICK_TITLE,Choose a folder for your saves,选一个放存档的文件夹
+ACC_LOC_MOVE_ASK,MOVE YOUR SAVES TO THIS FOLDER?,把存档搬到这个文件夹？
+ACC_LOC_BACK_ASK,MOVE YOUR SAVES BACK TO THE DEFAULT FOLDER?,把存档搬回默认位置？
+ACC_LOC_MOVE_NOTE,From now on the game saves here:,以后都存在这里：
+ACC_LOC_MOVE_YES,MOVE,搬过去
+ACC_LOC_HAS,THAT FOLDER ALREADY HAS SAVES,那个文件夹里已经有存档了
+ACC_LOC_HAS_NOTE,Use the saves there instead? Your current saves stay where they are.,改用那里的存档？现在的存档会留在原来的位置。
+ACC_LOC_USE_YES,USE THOSE,改用那里的
+ACC_LOC_SAME,YOUR SAVES ARE ALREADY THERE,存档已经在这儿了
+ACC_LOC_BAD,CAN'T SAVE IN THAT FOLDER,这个文件夹存不进去
+ACC_LOC_BAD_NOTE,Pick another folder.,换一个文件夹吧。
+ACC_LOC_FAIL,MOVING FAILED. NOTHING WAS CHANGED.,没搬成，什么都没改。
+ACC_LOC_DONE,YOUR SAVES ARE NOW IN:,存档现在放在：
+ACC_LOC_MISSING_TITLE,SAVE FOLDER NOT FOUND,找不到存档文件夹
+ACC_LOC_MISSING,Can't reach %s. Using the default folder this time. Plug the drive back in and restart the game.,找不到 %s，这一次先用默认位置。把盘插回去、重开游戏就好。
+ACC_OLD,OLD SAVES,旧版本存档
+ACC_OLD_TITLE,SAVES FROM VERSIONS BEFORE SEP 10 ARE HERE,9 月 10 日之前版本的存档在这里
+ACC_OLD_NONE,This folder is not on this computer.,这台电脑上没有这个文件夹。
+ACC_OLD_EMPTY,"The folder is here, but there are no saves in it.",文件夹在，但里面没有存档。
+ACC_OLD_HAS,It has %d saves:,里面有 %d 个存档：
+ACC_OLD_HINT,"To keep playing them: SAVE FOLDER, then CHOOSE FOLDER, and pick this folder.",想接着玩：点「存档位置」-「换个文件夹」，选这个文件夹。
+ACC_OLD_OPEN,OPEN FOLDER,打开这个文件夹
+BOSS_ROOM,NODE %s,节点 %s
+BOSS_NO_SIGNAL,NO SIGNAL,无信号
+BOSS_SHIELD,DIGITAL SHIELD,数码屏蔽
+BOSS_SHIELD_HINT,PRESS SPACE x%d TO BREAK IT,按 %d 下空格解开
+BOSS_REPAIR,REPAIR [SPACE],修复 [空格]
+BOSS_ECHO,SKYLARK ECHO SYSTEM [S],云雀回声系统 [S]
+BOSS_HP,AGENT HP: %s LEFT TO 06:00,agent 血量：离 06:00 还剩 %s
+BOSS_POWER,POWER %d,电力 %d
+BOSS_USAGE,USAGE,用电
+BOSS_HACK,HACK [SPACE],入侵 [空格]
+BOSS_HACKING,HACKING,入侵中
+BOSS_CMD_ATTACK,ATTACK AGENT [SPACE],进攻 agent [空格]
+BOSS_CMD_MOVE,MOVE TO,移动到
+BOSS_CMD_HOLD_L,HOLD LEFT DOOR,堵左门
+BOSS_CMD_HOLD_R,HOLD RIGHT DOOR,堵右门
+BOSS_CMD_HOLD_M,HOLD CORRIDOR [W],堵走廊 [W]
+BOSS_SIDE_BOSS,CONTROLLED BY AGENT,被 agent 控制
+BOSS_SIDE_PLAYER,YOURS: WAITING FOR ORDERS,你的：等命令
+BOSS_SIDE_ATTACK,YOURS: ATTACKING,你的：进攻中
+BOSS_SIDE_MOVE,YOURS: MOVING,你的：移动中
+BOSS_SIDE_DEPLOY,YOURS: GOING TO HOLD,你的：去堵口子
+BOSS_SIDE_DORMANT,DORMANT,休眠
+BOSS_SIDE_BLOCK,NEUTRAL: HOLDING,中立：堵着
+BOSS_DOOR_L,LEFT DOOR,左门
+BOSS_DOOR_R,RIGHT DOOR,右门
+BOSS_MID,CORRIDOR,走廊
+BOSS_WIN_DAWN,06:00 AGENT SUPPRESSED,06:00 agent 被抑制住了
+BOSS_WIN_SUB,SESSION CLOSED AT %s,会话在 %s 结束
+BOSS_FAIL_L1,> SESSION %s TERMINATED,> 会话 %s 已终止
+BOSS_FAIL_L2,> %s GOT IN THROUGH THE %s,> %s 从%s进来了
+BOSS_FAIL_L3,> AGENT NIULAI:,> agent 牛来：
+BOSS_FAIL_LINE,I HAVEN'T PLAYED ENOUGH,我没玩够
+OS_W_LIVE,LIVE WALLPAPER,动态壁纸
+PRISON_BRIBE,BRIBE THE GUARD (-%d),贿赂看守（-%d 元）
+LOAD_LOADING,LOADING,加载中
+LOAD_ERR_TITLE,THE GAME COULD NOT LOAD,游戏没能加载出来
+LOAD_ERR_BODY,A game file failed to load. Try again or restart in safe mode. If it keeps happening please send us the log file listed below.,有一个游戏文件没能读出来。可以重试，或者用兼容模式重启。如果一直这样，请把下面那份日志文件发给我们。
+LOAD_SLOW_TITLE,LOADING IS TAKING TOO LONG,加载时间太长了
+LOAD_SLOW_BODY,Nothing has loaded for a minute. You can keep waiting or restart in safe mode.,已经一分钟没有进展了。可以继续等，或者用兼容模式重启。
+LOAD_BTN_RETRY,RETRY,重试
+LOAD_BTN_WAIT,KEEP WAITING,继续等待
+LOAD_BTN_COMPAT,SAFE MODE,兼容模式重启
+LOAD_BTN_LOGS,LOG FOLDER,打开日志文件夹
+LOAD_BTN_QUIT,QUIT,退出
+LOAD_D_SCENE,Scene,场景
+LOAD_D_ERROR,Error,错误
+LOAD_D_RENDERER,Renderer,渲染
+LOAD_D_GPU,GPU,显卡
+LOAD_D_LOG,Log file,日志文件
+BOOT_AL_TITLE,Five night's at NIULAI,牛来的五夜后宫
+BOOT_AL_LAST_FAIL,The game did not reach the main menu last time.,上次启动没能进入主菜单。
+BOOT_AL_SWITCH,It will now restart in safe mode (OpenGL) and keep using it from now on.,游戏现在会用兼容模式（OpenGL）重新启动，以后也一直用兼容模式。
+BOOT_AL_COMPAT_FAIL,Safe mode (OpenGL) did not reach the main menu either. This time the game starts in normal mode.,兼容模式（OpenGL）也没能进入主菜单。这次改回普通模式启动。
+BOOT_AL_BLACK,The graphics driver is not drawing anything on this computer.,显卡驱动在这台电脑上画不出画面。
+BOOT_AL_SEND_LOG,Please send us the log file below together with your graphics card model.,请把下面这份日志文件和你的显卡型号一起发给我们。

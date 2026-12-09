@@ -1,0 +1,153 @@
+{
+ "size": [
+  2880,
+  1800
+ ],
+ "floors": [
+  {
+   "name": "1F",
+   "kind": "lobby",
+   "rect": [
+    496,
+    1070,
+    2383,
+    545
+   ],
+   "win": [
+    505,
+    1282,
+    2375,
+    285
+   ],
+   "dark": "dark_1F.png",
+   "fire": "fire_1F.png"
+  },
+  {
+   "name": "2F",
+   "kind": "ribbon",
+   "rect": [
+    532,
+    850,
+    2348,
+    340
+   ],
+   "win": [
+    542,
+    901,
+    2337,
+    231
+   ],
+   "dark": "dark_2F.png",
+   "fire": "fire_2F.png"
+  },
+  {
+   "name": "3F",
+   "kind": "ribbon",
+   "rect": [
+    547,
+    641,
+    2333,
+    398
+   ],
+   "win": [
+    557,
+    690,
+    2322,
+    292
+   ],
+   "dark": "dark_3F.png",
+   "fire": "fire_3F.png"
+  },
+  {
+   "name": "4F",
+   "kind": "hall",
+   "rect": [
+    562,
+    404,
+    2318,
+    488
+   ],
+   "win": [
+    573,
+    454,
+    2307,
+    376
+   ],
+   "dark": "dark_4F.png",
+   "fire": "fire_4F.png"
+  },
+  {
+   "name": "5F",
+   "kind": "dorm",
+   "rect": [
+    579,
+    224,
+    2301,
+    499
+   ],
+   "win": [
+    589,
+    269,
+    2291,
+    400
+   ],
+   "dark": "dark_5F.png",
+   "fire": "fire_5F.png"
+  },
+  {
+   "name": "6F",
+   "kind": "exec",
+   "rect": [
+    592,
+    26,
+    2288,
+    567
+   ],
+   "win": [
+    601,
+    72,
+    2278,
+    470
+   ],
+   "dark": "dark_6F.png",
+   "fire": "fire_6F.png"
+  },
+  {
+   "name": "roof",
+   "kind": "roof",
+   "rect": [
+    606,
+    0,
+    2274,
+    449
+   ],
+   "win": [
+    616,
+    0,
+    2264,
+    397
+   ],
+   "dark": "dark_roof.png",
+   "fire": "fire_roof.png"
+  }
+ ],
+ "door": [
+  1732.9,
+  1480.2
+ ],
+ "sign": [
+  1576,
+  1161,
+  299,
+  102
+ ],
+ "ground": {
+  "rect": [
+   0,
+   1486,
+   2880,
+   314
+  ],
+  "fire": "fire_ground.png"
+ }
+}

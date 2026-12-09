@@ -1,0 +1,1123 @@
+{
+ "project": "Midnight at Marlow's",
+ "note": "3D 场景由 art/script/build_cam.py + build_office.py 生成并用 Blender 渲染；UI/噪点仍由 texture/_gen_horror_assets.py 程序化生成。风格见 memory/art-style-night-campus.md。",
+ "screen": [
+  1280,
+  720
+ ],
+ "office": [
+  2048,
+  720
+ ],
+ "office_layout": {
+  "door_left": {
+   "x": 190,
+   "w": 340,
+   "top": 140,
+   "bot": 610
+  },
+  "door_right": {
+   "x": 1518,
+   "w": 340,
+   "top": 140,
+   "bot": 610
+  },
+  "panel_left": [
+   566,
+   250
+  ],
+  "panel_right": [
+   1482,
+   250
+  ],
+  "overlays": {
+   "base": "office/room.png",
+   "blackout": "office/blackout.png",
+   "door_left_closed": "office/door/left_closed.png",
+   "door_right_closed": "office/door/right_closed.png",
+   "light_left": "office/light/left.png",
+   "light_right": "office/light/right.png"
+  },
+  "hint": "六张图同为 2048x720，直接叠在同一坐标即可；角色在门口时用 char/<key>_door.png 居中贴到 door_* 的 x+w/2、y=bot。"
+ },
+ "cameras": [
+  {
+   "id": "cam01_stage",
+   "cn": "CAM 01 · 表演舞台",
+   "file": "cam/cam01_stage.png",
+   "slots": [
+    {
+     "x": 457.8,
+     "y": 409.5,
+     "scale": 0.319
+    },
+    {
+     "x": 597.4,
+     "y": 384.3,
+     "scale": 0.283
+    },
+    {
+     "x": 694.3,
+     "y": 365.3,
+     "scale": 0.256
+    },
+    {
+     "x": 811.5,
+     "y": 412.1,
+     "scale": 0.519
+    }
+   ],
+   "button": "ui/button/cam/cam01_normal.png",
+   "button_states": [
+    "ui/button/cam/cam01_normal.png",
+    "ui/button/cam/cam01_hover.png",
+    "ui/button/cam/cam01_active.png",
+    "ui/button/cam/cam01_off.png"
+   ],
+   "label_en": "STAGE"
+  },
+  {
+   "id": "cam02_dining",
+   "cn": "CAM 02 · 用餐区",
+   "file": "cam/cam02_dining.png",
+   "slots": [
+    {
+     "x": 328.2,
+     "y": 659.6,
+     "scale": 0.708
+    },
+    {
+     "x": 558.5,
+     "y": 482.4,
+     "scale": 0.426
+    },
+    {
+     "x": 839.7,
+     "y": 460.7,
+     "scale": 0.391
+    },
+    {
+     "x": 737.0,
+     "y": 385.9,
+     "scale": 0.265
+    }
+   ],
+   "button": "ui/button/cam/cam02_normal.png",
+   "button_states": [
+    "ui/button/cam/cam02_normal.png",
+    "ui/button/cam/cam02_hover.png",
+    "ui/button/cam/cam02_active.png",
+    "ui/button/cam/cam02_off.png"
+   ],
+   "label_en": "DINING"
+  },
+  {
+   "id": "cam03_party",
+   "cn": "CAM 03 · 派对角",
+   "file": "cam/cam03_party.png",
+   "slots": [
+    {
+     "x": 649.3,
+     "y": 421.0,
+     "scale": 0.395
+    },
+    {
+     "x": 709.2,
+     "y": 551.8,
+     "scale": 0.626
+    },
+    {
+     "x": 1064.6,
+     "y": 534.1,
+     "scale": 0.596
+    }
+   ],
+   "button": "ui/button/cam/cam03_normal.png",
+   "button_states": [
+    "ui/button/cam/cam03_normal.png",
+    "ui/button/cam/cam03_hover.png",
+    "ui/button/cam/cam03_active.png",
+    "ui/button/cam/cam03_off.png"
+   ],
+   "label_en": "PARTY"
+  },
+  {
+   "id": "cam04_backstage",
+   "cn": "CAM 04 · 后台",
+   "file": "cam/cam04_backstage.png",
+   "slots": [
+    {
+     "x": 616.3,
+     "y": 574.6,
+     "scale": 0.732
+    },
+    {
+     "x": 326.6,
+     "y": 697.9,
+     "scale": 0.917
+    },
+    {
+     "x": 916.3,
+     "y": 527.3,
+     "scale": 0.658
+    }
+   ],
+   "button": "ui/button/cam/cam04_normal.png",
+   "button_states": [
+    "ui/button/cam/cam04_normal.png",
+    "ui/button/cam/cam04_hover.png",
+    "ui/button/cam/cam04_active.png",
+    "ui/button/cam/cam04_off.png"
+   ],
+   "label_en": "BACKSTAGE"
+  },
+  {
+   "id": "cam05_kitchen",
+   "cn": "CAM 05 · 厨房",
+   "file": "cam/cam05_kitchen.png",
+   "slots": [
+    {
+     "x": 610.1,
+     "y": 475.4,
+     "scale": 0.554
+    },
+    {
+     "x": 832.1,
+     "y": 567.3,
+     "scale": 0.709
+    }
+   ],
+   "button": "ui/button/cam/cam05_normal.png",
+   "button_states": [
+    "ui/button/cam/cam05_normal.png",
+    "ui/button/cam/cam05_hover.png",
+    "ui/button/cam/cam05_active.png",
+    "ui/button/cam/cam05_off.png"
+   ],
+   "label_en": "KITCHEN"
+  },
+  {
+   "id": "cam06_west_hall",
+   "cn": "CAM 06 · 西走廊",
+   "file": "cam/cam06_west_hall.png",
+   "slots": [
+    {
+     "x": 682.2,
+     "y": 504.5,
+     "scale": 0.511
+    },
+    {
+     "x": 611.9,
+     "y": 392.5,
+     "scale": 0.297
+    },
+    {
+     "x": 632.9,
+     "y": 352.6,
+     "scale": 0.219
+    },
+    {
+     "x": 614.9,
+     "y": 329.0,
+     "scale": 0.173
+    }
+   ],
+   "button": "ui/button/cam/cam06_normal.png",
+   "button_states": [
+    "ui/button/cam/cam06_normal.png",
+    "ui/button/cam/cam06_hover.png",
+    "ui/button/cam/cam06_active.png",
+    "ui/button/cam/cam06_off.png"
+   ],
+   "label_en": "WEST HALL"
+  },
+  {
+   "id": "cam08_east_hall",
+   "cn": "CAM 08 · 东走廊",
+   "file": "cam/cam08_east_hall.png",
+   "slots": [
+    {
+     "x": 597.8,
+     "y": 504.5,
+     "scale": 0.511
+    },
+    {
+     "x": 668.1,
+     "y": 392.5,
+     "scale": 0.297
+    },
+    {
+     "x": 647.1,
+     "y": 352.6,
+     "scale": 0.219
+    },
+    {
+     "x": 665.1,
+     "y": 329.0,
+     "scale": 0.173
+    }
+   ],
+   "button": "ui/button/cam/cam08_normal.png",
+   "button_states": [
+    "ui/button/cam/cam08_normal.png",
+    "ui/button/cam/cam08_hover.png",
+    "ui/button/cam/cam08_active.png",
+    "ui/button/cam/cam08_off.png"
+   ],
+   "label_en": "EAST HALL"
+  },
+  {
+   "id": "cam07_west_corner",
+   "cn": "CAM 07 · 西走廊尽头",
+   "file": "cam/cam07_west_corner.png",
+   "slots": [
+    {
+     "x": 561.9,
+     "y": 670.9,
+     "scale": 0.64
+    },
+    {
+     "x": 416.6,
+     "y": 504.8,
+     "scale": 0.523
+    },
+    {
+     "x": 907.2,
+     "y": 574.2,
+     "scale": 0.561
+    }
+   ],
+   "button": "ui/button/cam/cam07_normal.png",
+   "button_states": [
+    "ui/button/cam/cam07_normal.png",
+    "ui/button/cam/cam07_hover.png",
+    "ui/button/cam/cam07_active.png",
+    "ui/button/cam/cam07_off.png"
+   ],
+   "label_en": "WEST CORNER"
+  },
+  {
+   "id": "cam09_east_corner",
+   "cn": "CAM 09 · 东走廊尽头",
+   "file": "cam/cam09_east_corner.png",
+   "slots": [
+    {
+     "x": 718.1,
+     "y": 670.9,
+     "scale": 0.64
+    },
+    {
+     "x": 863.4,
+     "y": 504.8,
+     "scale": 0.523
+    },
+    {
+     "x": 372.8,
+     "y": 574.2,
+     "scale": 0.561
+    }
+   ],
+   "button": "ui/button/cam/cam09_normal.png",
+   "button_states": [
+    "ui/button/cam/cam09_normal.png",
+    "ui/button/cam/cam09_hover.png",
+    "ui/button/cam/cam09_active.png",
+    "ui/button/cam/cam09_off.png"
+   ],
+   "label_en": "EAST CORNER"
+  },
+  {
+   "id": "cam10_storage",
+   "cn": "CAM 10 · 储藏室",
+   "file": "cam/cam10_storage.png",
+   "slots": [
+    {
+     "x": 551.9,
+     "y": 578.8,
+     "scale": 0.662
+    },
+    {
+     "x": 753.7,
+     "y": 498.3,
+     "scale": 0.53
+    },
+    {
+     "x": 525.5,
+     "y": 437.0,
+     "scale": 0.426
+    }
+   ],
+   "button": "ui/button/cam/cam10_normal.png",
+   "button_states": [
+    "ui/button/cam/cam10_normal.png",
+    "ui/button/cam/cam10_hover.png",
+    "ui/button/cam/cam10_active.png",
+    "ui/button/cam/cam10_off.png"
+   ],
+   "label_en": "STORAGE"
+  },
+  {
+   "id": "cam11_arcade",
+   "cn": "CAM 11 · 游戏机厅",
+   "file": "cam/cam11_arcade.png",
+   "slots": [
+    {
+     "x": 454.7,
+     "y": 581.1,
+     "scale": 0.661
+    },
+    {
+     "x": 705.4,
+     "y": 479.7,
+     "scale": 0.48
+    },
+    {
+     "x": 952.7,
+     "y": 467.8,
+     "scale": 0.459
+    }
+   ],
+   "button": "ui/button/cam/cam11_normal.png",
+   "button_states": [
+    "ui/button/cam/cam11_normal.png",
+    "ui/button/cam/cam11_hover.png",
+    "ui/button/cam/cam11_active.png",
+    "ui/button/cam/cam11_off.png"
+   ],
+   "label_en": "ARCADE"
+  }
+ ],
+ "characters": [
+  {
+   "key": "marlow",
+   "cn": "玛洛熊",
+   "species": "bear",
+   "sprites": [
+    "char/marlow/stand.png",
+    "char/marlow/walk.png",
+    "char/marlow/lean.png",
+    "char/marlow/slump.png",
+    "char/marlow/raise.png",
+    "char/marlow/door.png",
+    "char/marlow/peek.png",
+    "char/marlow/head.png",
+    "char/marlow/icon.png"
+   ],
+   "jumpscare": [
+    "jumpscare/marlow/1.png",
+    "jumpscare/marlow/2.png",
+    "jumpscare/marlow/3.png"
+   ],
+   "anchors": {
+    "stand": [
+     180,
+     366
+    ],
+    "walk": [
+     180,
+     366
+    ],
+    "lean": [
+     180,
+     366
+    ],
+    "slump": [
+     180,
+     366
+    ],
+    "raise_": [
+     180,
+     366
+    ],
+    "door": [
+     280,
+     624
+    ],
+    "peek": [
+     210,
+     240
+    ],
+    "head": [
+     128,
+     150
+    ],
+    "icon": [
+     64,
+     64
+    ]
+   },
+   "figure_height": 310
+  },
+  {
+   "key": "cinder",
+   "cn": "烬猫",
+   "species": "cat",
+   "sprites": [
+    "char/cinder/stand.png",
+    "char/cinder/walk.png",
+    "char/cinder/lean.png",
+    "char/cinder/slump.png",
+    "char/cinder/raise.png",
+    "char/cinder/door.png",
+    "char/cinder/peek.png",
+    "char/cinder/head.png",
+    "char/cinder/icon.png"
+   ],
+   "jumpscare": [
+    "jumpscare/cinder/1.png",
+    "jumpscare/cinder/2.png",
+    "jumpscare/cinder/3.png"
+   ],
+   "anchors": {
+    "stand": [
+     180,
+     366
+    ],
+    "walk": [
+     180,
+     366
+    ],
+    "lean": [
+     180,
+     366
+    ],
+    "slump": [
+     180,
+     366
+    ],
+    "raise_": [
+     180,
+     366
+    ],
+    "door": [
+     280,
+     624
+    ],
+    "peek": [
+     210,
+     240
+    ],
+    "head": [
+     128,
+     150
+    ],
+    "icon": [
+     64,
+     64
+    ]
+   },
+   "figure_height": 310
+  },
+  {
+   "key": "puddle",
+   "cn": "噗哒蛙",
+   "species": "frog",
+   "sprites": [
+    "char/puddle/stand.png",
+    "char/puddle/walk.png",
+    "char/puddle/lean.png",
+    "char/puddle/slump.png",
+    "char/puddle/raise.png",
+    "char/puddle/door.png",
+    "char/puddle/peek.png",
+    "char/puddle/head.png",
+    "char/puddle/icon.png"
+   ],
+   "jumpscare": [
+    "jumpscare/puddle/1.png",
+    "jumpscare/puddle/2.png",
+    "jumpscare/puddle/3.png"
+   ],
+   "anchors": {
+    "stand": [
+     180,
+     366
+    ],
+    "walk": [
+     180,
+     366
+    ],
+    "lean": [
+     180,
+     366
+    ],
+    "slump": [
+     180,
+     366
+    ],
+    "raise_": [
+     180,
+     366
+    ],
+    "door": [
+     280,
+     624
+    ],
+    "peek": [
+     210,
+     240
+    ],
+    "head": [
+     128,
+     150
+    ],
+    "icon": [
+     64,
+     64
+    ]
+   },
+   "figure_height": 310
+  },
+  {
+   "key": "ollie",
+   "cn": "奥利鸮",
+   "species": "owl",
+   "sprites": [
+    "char/ollie/stand.png",
+    "char/ollie/walk.png",
+    "char/ollie/lean.png",
+    "char/ollie/slump.png",
+    "char/ollie/raise.png",
+    "char/ollie/door.png",
+    "char/ollie/peek.png",
+    "char/ollie/head.png",
+    "char/ollie/icon.png"
+   ],
+   "jumpscare": [
+    "jumpscare/ollie/1.png",
+    "jumpscare/ollie/2.png",
+    "jumpscare/ollie/3.png"
+   ],
+   "anchors": {
+    "stand": [
+     180,
+     366
+    ],
+    "walk": [
+     180,
+     366
+    ],
+    "lean": [
+     180,
+     366
+    ],
+    "slump": [
+     180,
+     366
+    ],
+    "raise_": [
+     180,
+     366
+    ],
+    "door": [
+     280,
+     624
+    ],
+    "peek": [
+     210,
+     240
+    ],
+    "head": [
+     128,
+     150
+    ],
+    "icon": [
+     64,
+     64
+    ]
+   },
+   "figure_height": 310
+  },
+  {
+   "key": "hollow",
+   "cn": "空壳玛洛",
+   "species": "bear",
+   "sprites": [
+    "char/hollow/stand.png",
+    "char/hollow/walk.png",
+    "char/hollow/lean.png",
+    "char/hollow/slump.png",
+    "char/hollow/raise.png",
+    "char/hollow/door.png",
+    "char/hollow/peek.png",
+    "char/hollow/head.png",
+    "char/hollow/icon.png"
+   ],
+   "jumpscare": [
+    "jumpscare/hollow/1.png",
+    "jumpscare/hollow/2.png",
+    "jumpscare/hollow/3.png"
+   ],
+   "anchors": {
+    "stand": [
+     180,
+     366
+    ],
+    "walk": [
+     180,
+     366
+    ],
+    "lean": [
+     180,
+     366
+    ],
+    "slump": [
+     180,
+     366
+    ],
+    "raise_": [
+     180,
+     366
+    ],
+    "door": [
+     280,
+     624
+    ],
+    "peek": [
+     210,
+     240
+    ],
+    "head": [
+     128,
+     150
+    ],
+    "icon": [
+     64,
+     64
+    ]
+   },
+   "figure_height": 310
+  }
+ ],
+ "map": {
+  "file": "ui/monitor/map.png",
+  "size": [
+   460,
+   560
+  ],
+  "boxes": [
+   {
+    "id": "cam01_stage",
+    "num": "01",
+    "x": 40,
+    "y": 40,
+    "w": 170,
+    "h": 90
+   },
+   {
+    "id": "cam02_dining",
+    "num": "02",
+    "x": 40,
+    "y": 140,
+    "w": 260,
+    "h": 110
+   },
+   {
+    "id": "cam03_party",
+    "num": "03",
+    "x": 230,
+    "y": 40,
+    "w": 190,
+    "h": 90
+   },
+   {
+    "id": "cam04_backstage",
+    "num": "04",
+    "x": 320,
+    "y": 140,
+    "w": 100,
+    "h": 110
+   },
+   {
+    "id": "cam05_kitchen",
+    "num": "05",
+    "x": 40,
+    "y": 262,
+    "w": 110,
+    "h": 96
+   },
+   {
+    "id": "cam11_arcade",
+    "num": "11",
+    "x": 168,
+    "y": 262,
+    "w": 132,
+    "h": 96
+   },
+   {
+    "id": "cam10_storage",
+    "num": "10",
+    "x": 318,
+    "y": 262,
+    "w": 102,
+    "h": 96
+   },
+   {
+    "id": "cam06_west_hall",
+    "num": "06",
+    "x": 78,
+    "y": 372,
+    "w": 96,
+    "h": 66
+   },
+   {
+    "id": "cam08_east_hall",
+    "num": "08",
+    "x": 286,
+    "y": 372,
+    "w": 96,
+    "h": 66
+   },
+   {
+    "id": "cam07_west_corner",
+    "num": "07",
+    "x": 78,
+    "y": 450,
+    "w": 96,
+    "h": 60
+   },
+   {
+    "id": "cam09_east_corner",
+    "num": "09",
+    "x": 286,
+    "y": 450,
+    "w": 96,
+    "h": 60
+   }
+  ]
+ },
+ "cam_buttons": {
+  "folder": "ui/cambtn",
+  "size": [
+   240,
+   76
+  ],
+  "states": [
+   "normal",
+   "hover",
+   "active",
+   "off"
+  ],
+  "naming": "ui/button/cam/<camID>_<state>.png"
+ },
+ "files": [
+  {
+   "path": "ui/button/door_off.png",
+   "w": 160,
+   "h": 160,
+   "src": "ui/button/door_off.svg"
+  },
+  {
+   "path": "ui/button/door_on.png",
+   "w": 160,
+   "h": 160,
+   "src": "ui/button/door_on.svg"
+  },
+  {
+   "path": "ui/button/light_off.png",
+   "w": 160,
+   "h": 160,
+   "src": "ui/button/light_off.svg"
+  },
+  {
+   "path": "ui/button/light_on.png",
+   "w": 160,
+   "h": 160,
+   "src": "ui/button/light_on.svg"
+  },
+  {
+   "path": "ui/button/generic_normal.png",
+   "w": 160,
+   "h": 56,
+   "src": "ui/button/generic_normal.svg"
+  },
+  {
+   "path": "ui/button/generic_active.png",
+   "w": 160,
+   "h": 56,
+   "src": "ui/button/generic_active.svg"
+  },
+  {
+   "path": "ui/button/generic_hover.png",
+   "w": 160,
+   "h": 56,
+   "src": "ui/button/generic_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam01_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam01_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam01_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam01_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam01_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam01_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam01_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam01_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam02_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam02_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam02_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam02_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam02_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam02_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam02_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam02_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam03_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam03_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam03_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam03_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam03_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam03_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam03_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam03_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam04_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam04_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam04_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam04_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam04_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam04_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam04_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam04_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam05_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam05_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam05_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam05_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam05_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam05_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam05_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam05_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam06_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam06_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam06_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam06_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam06_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam06_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam06_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam06_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam07_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam07_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam07_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam07_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam07_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam07_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam07_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam07_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam08_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam08_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam08_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam08_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam08_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam08_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam08_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam08_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam09_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam09_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam09_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam09_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam09_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam09_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam09_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam09_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam10_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam10_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam10_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam10_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam10_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam10_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam10_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam10_off.svg"
+  },
+  {
+   "path": "ui/button/cam/cam11_active.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam11_active.svg"
+  },
+  {
+   "path": "ui/button/cam/cam11_hover.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam11_hover.svg"
+  },
+  {
+   "path": "ui/button/cam/cam11_normal.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam11_normal.svg"
+  },
+  {
+   "path": "ui/button/cam/cam11_off.png",
+   "w": 240,
+   "h": 76,
+   "src": "ui/button/cam/cam11_off.svg"
+  },
+  {
+   "path": "ui/button/tab_off.png",
+   "w": 420,
+   "h": 90,
+   "src": "ui/button/tab_off.svg"
+  },
+  {
+   "path": "ui/button/tab_on.png",
+   "w": 420,
+   "h": 90,
+   "src": "ui/button/tab_on.svg"
+  }
+ ]
+}

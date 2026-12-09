@@ -1,0 +1,983 @@
+[gd_scene format=3 uid="uid://dy4jm4kfquc6e"]
+
+[ext_resource type="Script" uid="uid://8fx50xomnlej" path="res://code/player.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://cjr6stoci60jr" path="res://code/global.gd" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://dtr4oe6i6h6xh" path="res://2d/office/room.png" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://b0agkbdxafkh3" path="res://code/cam.gd" id="2_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://chqg2dfrd3u8r" path="res://2d/char/cow/look_back.png" id="2_41lik"]
+[ext_resource type="Texture2D" uid="uid://c8e6p1gx12s68" path="res://2d/char/cow_father/look_back.png" id="2_cfwin"]
+[ext_resource type="Texture2D" uid="uid://cdt8xx3mk8j2o" path="res://2d/office/look_back.png" id="2_pjuso"]
+[ext_resource type="Script" uid="uid://chrmchk6qvj" path="res://code/cam_doors_and_light_contorl.gd" id="3_34ol3"]
+[ext_resource type="Texture2D" uid="uid://dlcf2gwwxk50m" path="res://2d/char/snack/look_back.png" id="3_53bls"]
+[ext_resource type="Script" uid="uid://d3u6lu7fn3kky" path="res://code/snack.gd" id="3_h6isl"]
+[ext_resource type="Texture2D" uid="uid://qg5bv2ud31qp" path="res://2d/fx/light/torch_off.png" id="3_jbvwl"]
+[ext_resource type="Texture2D" uid="uid://dvu8uerautxkl" path="res://2d/ui/monitor/frame.png" id="4_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://c1jebe0d5mjv2" path="res://2d/office/door/left_shut.png" id="4_kkkcx"]
+[ext_resource type="Texture2D" uid="uid://y7r42evcd84p" path="res://2d/office/door/right_shut.png" id="5_34ol3"]
+[ext_resource type="Texture2D" uid="uid://ctow7v4x7se1e" path="res://2d/cam/cam01_stage.png" id="5_lquwl"]
+[ext_resource type="Texture2D" uid="uid://bvv6jeuwpbbvl" path="res://2d/ui/monitor/sub_screen.png" id="6_4w656"]
+[ext_resource type="Texture2D" uid="uid://gst5w3wwgvge" path="res://2d/ui/button/tab_lower_hover.png" id="6_tblh"]
+[ext_resource type="Texture2D" uid="uid://dnpldbc1x6xro" path="res://2d/ui/button/tab_lower_normal.png" id="6_tbln"]
+[ext_resource type="Texture2D" uid="uid://ddrk11i2b74jh" path="res://2d/ui/button/tab_raise_hover.png" id="6_tbrh"]
+[ext_resource type="Texture2D" uid="uid://c2ej36dox6d3h" path="res://2d/ui/button/tab_raise_normal.png" id="6_tbrn"]
+[ext_resource type="Texture2D" uid="uid://tyj74825wr5o" path="res://2d/ui/button/tab_turn_hover.png" id="6_tbth"]
+[ext_resource type="Texture2D" uid="uid://cen4dhb531pa4" path="res://2d/ui/button/tab_turn_normal.png" id="6_tbtn"]
+[ext_resource type="Texture2D" uid="uid://dx7o8yr44xluk" path="res://2d/ui/monitor/map.png" id="7_kek77"]
+[ext_resource type="Texture2D" uid="uid://bxah48n2vplxr" path="res://2d/ui/icon/warning.png" id="20_lwnsi"]
+[ext_resource type="Script" uid="uid://gjie622qrg6t" path="res://code/cam_map.gd" id="29_cmap0"]
+[ext_resource type="Texture2D" uid="uid://dso673a3opvx8" path="res://2d/ui/button/cam/cam01_off.png" id="30_01d"]
+[ext_resource type="Texture2D" uid="uid://dtmhrwo7ayy7o" path="res://2d/ui/button/cam/cam01_hover.png" id="30_01h"]
+[ext_resource type="Texture2D" uid="uid://byy6dmgralst8" path="res://2d/ui/button/cam/cam01_normal.png" id="30_01n"]
+[ext_resource type="Texture2D" uid="uid://v7uo88gbh2tv" path="res://2d/ui/button/cam/cam01_active.png" id="30_01p"]
+[ext_resource type="Texture2D" uid="uid://7l1n4am50rfq" path="res://2d/ui/button/cam/cam02_off.png" id="31_02d"]
+[ext_resource type="Texture2D" uid="uid://b7p4cu32uwo0e" path="res://2d/ui/button/cam/cam02_hover.png" id="31_02h"]
+[ext_resource type="Texture2D" uid="uid://dvljg3olnxm44" path="res://2d/ui/button/cam/cam02_normal.png" id="31_02n"]
+[ext_resource type="Texture2D" uid="uid://1vyi6py64ju2" path="res://2d/ui/button/cam/cam02_active.png" id="31_02p"]
+[ext_resource type="Texture2D" uid="uid://b1mbnt6dr8sju" path="res://2d/ui/button/cam/cam03_off.png" id="32_03d"]
+[ext_resource type="Texture2D" uid="uid://dnbyem57rlnji" path="res://2d/ui/button/cam/cam03_hover.png" id="32_03h"]
+[ext_resource type="Texture2D" uid="uid://b4y4e37xivtqv" path="res://2d/ui/button/cam/cam03_normal.png" id="32_03n"]
+[ext_resource type="Texture2D" uid="uid://dao0hovrykiof" path="res://2d/ui/button/cam/cam03_active.png" id="32_03p"]
+[ext_resource type="Texture2D" uid="uid://1gcr2e8ue1l1" path="res://2d/ui/button/cam/cam04_off.png" id="33_04d"]
+[ext_resource type="Texture2D" uid="uid://6jev80ueir1c" path="res://2d/ui/button/cam/cam04_hover.png" id="33_04h"]
+[ext_resource type="Texture2D" uid="uid://b5xuxh6gnf823" path="res://2d/ui/button/cam/cam04_normal.png" id="33_04n"]
+[ext_resource type="Texture2D" uid="uid://dwaygyyflfri8" path="res://2d/ui/button/cam/cam04_active.png" id="33_04p"]
+[ext_resource type="Script" uid="uid://dox228xoqtv1o" path="res://code/cats.gd" id="33_5yh34"]
+[ext_resource type="Texture2D" uid="uid://dl65m7s31ream" path="res://2d/ui/button/cam/cam05_off.png" id="34_05d"]
+[ext_resource type="Texture2D" uid="uid://dtmbyt5c5wxtm" path="res://2d/ui/button/cam/cam05_hover.png" id="34_05h"]
+[ext_resource type="Texture2D" uid="uid://bkqnlatwbon3a" path="res://2d/ui/button/cam/cam05_normal.png" id="34_05n"]
+[ext_resource type="Texture2D" uid="uid://cbxalmslqpsml" path="res://2d/ui/button/cam/cam05_active.png" id="34_05p"]
+[ext_resource type="Script" uid="uid://buta675kiq2ax" path="res://code/wolf.gd" id="34_pjuso"]
+[ext_resource type="Texture2D" uid="uid://dbgeg7t1odxly" path="res://2d/ui/button/cam/cam11_off.png" id="35_11d"]
+[ext_resource type="Texture2D" uid="uid://b1hc3oulwcwdw" path="res://2d/ui/button/cam/cam11_hover.png" id="35_11h"]
+[ext_resource type="Texture2D" uid="uid://cynmpnrr4dyis" path="res://2d/ui/button/cam/cam11_normal.png" id="35_11n"]
+[ext_resource type="Texture2D" uid="uid://bkmyauipacibb" path="res://2d/ui/button/cam/cam11_active.png" id="35_11p"]
+[ext_resource type="Script" uid="uid://bdwas7yytfkn7" path="res://code/cow_father.gd" id="35_ywjan"]
+[ext_resource type="Texture2D" uid="uid://hvh8y5rh76g2" path="res://2d/ui/button/cam/cam10_off.png" id="36_10d"]
+[ext_resource type="Texture2D" uid="uid://bhaeye7g22lbl" path="res://2d/ui/button/cam/cam10_hover.png" id="36_10h"]
+[ext_resource type="Texture2D" uid="uid://b3kpe2aqtqnjq" path="res://2d/ui/button/cam/cam10_normal.png" id="36_10n"]
+[ext_resource type="Texture2D" uid="uid://d4b73q40emfwb" path="res://2d/ui/button/cam/cam10_active.png" id="36_10p"]
+[ext_resource type="Texture2D" uid="uid://x1qml2vfe31e" path="res://2d/ui/button/cam/cam06_off.png" id="37_06d"]
+[ext_resource type="Texture2D" uid="uid://bg3h1vc13o0tk" path="res://2d/ui/button/cam/cam06_hover.png" id="37_06h"]
+[ext_resource type="Texture2D" uid="uid://bfjmtrua2veut" path="res://2d/ui/button/cam/cam06_normal.png" id="37_06n"]
+[ext_resource type="Texture2D" uid="uid://faobi2rtmvpe" path="res://2d/ui/button/cam/cam06_active.png" id="37_06p"]
+[ext_resource type="Texture2D" uid="uid://cbkjutdkvbhr8" path="res://2d/ui/button/cam/cam08_off.png" id="38_08d"]
+[ext_resource type="Texture2D" uid="uid://2ogb6xwjogn4" path="res://2d/ui/button/cam/cam08_hover.png" id="38_08h"]
+[ext_resource type="Texture2D" uid="uid://u516dyguhrn5" path="res://2d/ui/button/cam/cam08_normal.png" id="38_08n"]
+[ext_resource type="Texture2D" uid="uid://4kqt80v8pn6p" path="res://2d/ui/button/cam/cam08_active.png" id="38_08p"]
+[ext_resource type="Texture2D" uid="uid://diwwia1avjr0b" path="res://2d/ui/button/cam/cam07_off.png" id="39_07d"]
+[ext_resource type="Texture2D" uid="uid://c0vllutfw8eqb" path="res://2d/ui/button/cam/cam07_hover.png" id="39_07h"]
+[ext_resource type="Texture2D" uid="uid://dywoyefr6an3n" path="res://2d/ui/button/cam/cam07_normal.png" id="39_07n"]
+[ext_resource type="Texture2D" uid="uid://hnrj5kxmhrxe" path="res://2d/ui/button/cam/cam07_active.png" id="39_07p"]
+[ext_resource type="Texture2D" uid="uid://bysrmk85n1xbk" path="res://2d/ui/button/cam/cam09_off.png" id="40_09d"]
+[ext_resource type="Texture2D" uid="uid://qjwxcvt411yq" path="res://2d/ui/button/cam/cam09_hover.png" id="40_09h"]
+[ext_resource type="Texture2D" uid="uid://d1c2066qgtop8" path="res://2d/ui/button/cam/cam09_normal.png" id="40_09n"]
+[ext_resource type="Texture2D" uid="uid://dn770vqesd20v" path="res://2d/ui/button/cam/cam09_active.png" id="40_09p"]
+[ext_resource type="Script" uid="uid://cmk7s2pvv1qen" path="res://code/mama_caw.gd" id="41_sn1fb"]
+[ext_resource type="Script" uid="uid://d0mj2htb4las0" path="res://code/left_screen_display.gd" id="49_ddscr"]
+[ext_resource type="Texture2D" uid="uid://cv6qyn6qajq38" path="res://2d/ui/icon/clock.png" id="50_ddclk"]
+[ext_resource type="Texture2D" uid="uid://u7anb2fm7qgu" path="res://2d/ui/hud/seg_am.png" id="53_ddam"]
+[ext_resource type="Texture2D" uid="uid://bvl4fd3fptimk" path="res://2d/ui/hud/night_1.png" id="54_ddnit"]
+[ext_resource type="Texture2D" uid="uid://30mm2cxptmi" path="res://2d/ui/hud/power_frame.png" id="55_ddpwf"]
+[ext_resource type="Texture2D" uid="uid://bjjop2lssfbsr" path="res://2d/ui/hud/usage_frame.png" id="57_ddusg"]
+[ext_resource type="Texture2D" uid="uid://dd1bfkkwqargy" path="res://2d/ui/hud/num_strip.png" id="58_ddnum"]
+[ext_resource type="Texture2D" uid="uid://lunsm2ql1bm2" path="res://2d/ui/hud/seg_strip.png" id="60_ckstrip"]
+[ext_resource type="Texture2D" uid="uid://daorugxn4w7xv" path="res://2d/ui/hud/seg_colon.png" id="61_ckcolon"]
+[ext_resource type="Script" uid="uid://ds3kehtoicaq6" path="res://code/toy1.gd" id="65_rqtf5"]
+[ext_resource type="Texture2D" uid="uid://d17wo8q5hta04" path="res://2d/char/niulai/cam01_stage.png" id="76_4obbf"]
+[ext_resource type="Texture2D" uid="uid://b0daqryirym7c" path="res://2d/fx/static/heavy_00.png" id="78_phcyf"]
+[ext_resource type="Texture2D" uid="uid://ck44ky41l8onu" path="res://2d/fx/light/torch_on.png" id="84_yysqy"]
+[ext_resource type="Script" uid="uid://cv1heuxjps8hs" path="res://code/look_back.gd" id="85_n5t1e"]
+[ext_resource type="Texture2D" uid="uid://dxj1knxjb5u8" path="res://2d/f2/sonar.png" id="86_vieuh"]
+[ext_resource type="Texture2D" uid="uid://be1it56l4oh2g" path="res://2d/f2/sonar_hover.png" id="87_yjja3"]
+[ext_resource type="Script" uid="uid://bmqb0xm4ob0wo" path="res://code/yunque_detect.gd" id="88_echo"]
+[ext_resource type="Texture2D" uid="uid://dmoseef0ioehl" path="res://2d/ui/hud/ctl_footer.png" id="90_ctl_footer"]
+[ext_resource type="Texture2D" uid="uid://b1ck6sor2ud33" path="res://2d/ui/button/ctl_l_door_off_hover.png" id="90_ctl_ld_hov"]
+[ext_resource type="Texture2D" uid="uid://cxyog48d1bvrc" path="res://2d/ui/button/ctl_l_door_off.png" id="90_ctl_ld_off"]
+[ext_resource type="Texture2D" uid="uid://blb805js5j0dt" path="res://2d/ui/button/ctl_r_door_off_hover.png" id="90_ctl_rd_hov"]
+[ext_resource type="Texture2D" uid="uid://dpwkicodvfok0" path="res://2d/ui/button/ctl_r_door_off.png" id="90_ctl_rd_off"]
+[ext_resource type="Texture2D" uid="uid://ccs00uek8hgbr" path="res://2d/ui/hud/ctl_title.png" id="90_ctl_title"]
+[ext_resource type="Texture2D" uid="uid://d2i45evde3ppa" path="res://2d/office/fan_spin.png" id="90_fan"]
+[ext_resource type="Texture2D" uid="uid://b2akko2k5vu7q" path="res://2d/fx/prop/dust.png" id="91_dust"]
+[ext_resource type="Texture2D" uid="uid://cnim0pjmngfig" path="res://2d/char/niulai_adult/office_left.png" id="91_nl_dl"]
+[ext_resource type="Texture2D" uid="uid://cm2g4ye0xovnf" path="res://2d/ui/hud/screen_tabbar.png" id="91_pg_bar"]
+[ext_resource type="Texture2D" uid="uid://wa7ts3r77hpi" path="res://2d/char/niulai_adult/office_right.png" id="92_nl_dr"]
+[ext_resource type="Texture2D" uid="uid://2wbn8j15tbu6" path="res://2d/ui/button/cam/cam12_normal.png" id="92_v12"]
+[ext_resource type="Texture2D" uid="uid://bgxoxib6olrl8" path="res://2d/office/door/left_black.png" id="93_dbl"]
+[ext_resource type="Texture2D" uid="uid://c24dp3e4agm2i" path="res://2d/ui/button/cam/cam13_normal.png" id="93_v13"]
+[ext_resource type="Texture2D" uid="uid://cxpnrohfuf0kh" path="res://2d/office/door/right_black.png" id="94_dbr"]
+[ext_resource type="Texture2D" uid="uid://dvwmufsbp2284" path="res://2d/ui/button/cam/cam14_normal.png" id="94_v14"]
+[ext_resource type="Texture2D" uid="uid://dok8m47b1tic7" path="res://2d/ui/button/cam/cam15_normal.png" id="95_v15"]
+[ext_resource type="Texture2D" uid="uid://5kjw34xa6gce" path="res://2d/ui/button/map_mode_room_normal.png" id="96_mm"]
+[ext_resource type="Script" uid="uid://dchxgcwmjkh8h" path="res://code/black_in_out.gd" id="bio_script"]
+[ext_resource type="FontFile" uid="uid://rxvdxdcvp7s4" path="res://2d/ui/font/term5x7.fnt" id="ft_radar"]
+[ext_resource type="Shader" uid="uid://dlkdh0wy38rch" path="res://2d/fx/perspective_pan.gdshader" id="sh_perspective"]
+[ext_resource type="Script" uid="uid://dio2n46xfqpwi" path="res://code/note.gd" id="s_note"]
+[ext_resource type="Script" uid="uid://b6fde66ao6lqi" path="res://code/perspective_pan_fx.gd" id="s_perspective"]
+[ext_resource type="Script" uid="uid://g5sha1lhuc0s" path="res://code/phone_caption.gd" id="s_phcap"]
+[ext_resource type="Script" uid="uid://3tg516y85xgc" path="res://code/toy_radar.gd" id="s_radar"]
+[ext_resource type="Script" path="res://code/evidence/cam_niulai.gd" id="998_camniu"]
+[ext_resource type="Script" path="res://code/evidence/desk_tnt.gd" id="999_desktnt"]
+
+[sub_resource type="StyleBoxFlat" id="SB_track"]
+bg_color = Color(0.058824, 0.078431, 0.105882, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="SB_power_fill"]
+bg_color = Color(0.47, 0.77, 0.42, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="SB_usage_fill"]
+bg_color = Color(0.47, 0.77, 0.42, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="SB_note_btn"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.086275, 0.12549, 0.137255, 0.878431)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.290196, 0.407843, 0.431373, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_note_btn_press"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.180392, 0.239216, 0.254902, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.847059, 0.588235, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_note_btn_hover"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.12549, 0.172549, 0.184314, 0.941176)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.909804, 0.658824, 0.360784, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_off_screen"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.062745, 0.086275, 0.094118, 0.878431)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.180392, 0.239216, 0.254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="SB_pg"]
+content_margin_left = 8.0
+content_margin_top = 3.0
+content_margin_right = 8.0
+content_margin_bottom = 3.0
+bg_color = Color(0.086275, 0.12549, 0.137255, 0.941176)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.290196, 0.407843, 0.431373, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="SB_pg_on"]
+content_margin_left = 8.0
+content_margin_top = 3.0
+content_margin_right = 8.0
+content_margin_bottom = 3.0
+bg_color = Color(0.176471, 0.109804, 0.054902, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.909804, 0.658824, 0.360784, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="SB_pg_hover"]
+content_margin_left = 8.0
+content_margin_top = 3.0
+content_margin_right = 8.0
+content_margin_bottom = 3.0
+bg_color = Color(0.12549, 0.172549, 0.184314, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.588235, 0.803922, 0.823529, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="SB_note_btn_pri"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.109804, 0.152941, 0.164706, 0.878431)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.909804, 0.658824, 0.360784, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_perspective"]
+shader = ExtResource("sh_perspective")
+shader_parameter/fov_deg = 72.0
+shader_parameter/warp = 0.75
+shader_parameter/vertical_perspective = 0.35
+
+[node name="global" type="Node2D" unique_id=75075418]
+script = ExtResource("1_h2yge")
+
+[node name="background_look_back" type="Sprite2D" parent="." unique_id=2049687777]
+position = Vector2(0, 2076)
+scale = Vector2(2.405, 2.405)
+
+[node name="bg2" type="Sprite2D" parent="background_look_back" unique_id=722805426]
+position = Vector2(-3.7422037, 118.08734)
+texture = ExtResource("3_jbvwl")
+
+[node name="mama_cow_in_window" type="Sprite2D" parent="background_look_back" unique_id=1991700903]
+visible = false
+modulate = Color(2.5698645, 2.5698645, 2.5698645, 1)
+position = Vector2(245.73805, 60.70691)
+scale = Vector2(0.684, 0.684)
+texture = ExtResource("2_41lik")
+hframes = 5
+vframes = 4
+
+[node name="cow_father_in_window" type="Sprite2D" parent="background_look_back" unique_id=1991700904]
+visible = false
+modulate = Color(2.5698645, 2.5698645, 2.5698645, 1)
+position = Vector2(-198, 63)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_cfwin")
+hframes = 5
+vframes = 4
+
+[node name="bg" type="Sprite2D" parent="background_look_back" unique_id=403526750]
+texture = ExtResource("2_pjuso")
+
+[node name="snack" type="Sprite2D" parent="background_look_back" unique_id=864348443]
+modulate = Color(2.5698645, 2.5698645, 2.5698645, 1)
+position = Vector2(229.10603, 185.8628)
+scale = Vector2(0.595, 0.595)
+texture = ExtResource("3_53bls")
+hframes = 5
+vframes = 4
+script = ExtResource("3_h6isl")
+
+[node name="background_front" type="Sprite2D" parent="." unique_id=148728106]
+scale = Vector2(2.405, 2.405)
+texture = ExtResource("1_ig7tw")
+script = ExtResource("3_34ol3")
+
+[node name="fan" type="Sprite2D" parent="background_front" unique_id=1877986889]
+position = Vector2(520, 91)
+texture = ExtResource("90_fan")
+vframes = 6
+
+[node name="niulai_at_left" type="Sprite2D" parent="background_front" unique_id=586743932]
+visible = false
+position = Vector2(-943, -131)
+texture = ExtResource("91_nl_dl")
+centered = false
+
+[node name="niulai_at_right" type="Sprite2D" parent="background_front" unique_id=622015793]
+visible = false
+position = Vector2(813, -130)
+texture = ExtResource("92_nl_dr")
+centered = false
+
+[node name="door_black_left" type="Sprite2D" parent="background_front" unique_id=66705108]
+visible = false
+modulate = Color(1, 1, 1, 0)
+texture = ExtResource("93_dbl")
+
+[node name="door_black_right" type="Sprite2D" parent="background_front" unique_id=162701711]
+visible = false
+modulate = Color(1, 1, 1, 0)
+texture = ExtResource("94_dbr")
+
+[node name="left_door" type="Sprite2D" parent="background_front" unique_id=430565256]
+position = Vector2(-972, -252)
+texture = ExtResource("4_kkkcx")
+centered = false
+hframes = 9
+
+[node name="right_door" type="Sprite2D" parent="background_front" unique_id=1163773215]
+position = Vector2(613, -252)
+texture = ExtResource("5_34ol3")
+centered = false
+hframes = 9
+
+[node name="left_screen_display" type="Sprite2D" parent="background_front" unique_id=212371817]
+self_modulate = Color(0.36598134, 0.34141284, 0.38563615, 1)
+position = Vector2(-290.64453, 69.85447)
+scale = Vector2(0.432, 0.43300003)
+texture = ExtResource("6_4w656")
+script = ExtResource("49_ddscr")
+
+[node name="data_display" type="Sprite2D" parent="background_front/left_screen_display" unique_id=818223445]
+position = Vector2(0, 13.76)
+scale = Vector2(0.91, 0.91)
+
+[node name="clock_icon" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=980153299]
+position = Vector2(-218, -80)
+scale = Vector2(0.58, 0.58)
+texture = ExtResource("50_ddclk")
+
+[node name="h10" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=1130873843]
+position = Vector2(-156, -80)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("60_ckstrip")
+hframes = 10
+
+[node name="h01" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=414616001]
+position = Vector2(-96, -80)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("60_ckstrip")
+hframes = 10
+
+[node name="colon" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=928002032]
+position = Vector2(-44, -80)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("61_ckcolon")
+
+[node name="m10" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=743906797]
+position = Vector2(8, -80)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("60_ckstrip")
+hframes = 10
+
+[node name="m01" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=244720003]
+position = Vector2(68, -80)
+scale = Vector2(0.84, 0.84)
+texture = ExtResource("60_ckstrip")
+hframes = 10
+
+[node name="am" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=692035742]
+position = Vector2(146, -80)
+scale = Vector2(0.76, 0.76)
+texture = ExtResource("53_ddam")
+
+[node name="night" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=1654732505]
+position = Vector2(146, 100)
+scale = Vector2(0.58, 0.58)
+texture = ExtResource("54_ddnit")
+
+[node name="power" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=1054212272]
+position = Vector2(0, 14)
+scale = Vector2(0.88, 0.88)
+texture = ExtResource("55_ddpwf")
+
+[node name="power_bar" type="ProgressBar" parent="background_front/left_screen_display/data_display/power" unique_id=466605101]
+offset_left = -193.0
+offset_top = -1.0
+offset_right = 193.0
+offset_bottom = 31.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("SB_track")
+theme_override_styles/fill = SubResource("SB_power_fill")
+step = 0.001
+value = 100.0
+show_percentage = false
+
+[node name="d100" type="Sprite2D" parent="background_front/left_screen_display/data_display/power" unique_id=1372193027]
+position = Vector2(102, -23)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("58_ddnum")
+hframes = 11
+frame = 1
+
+[node name="d10" type="Sprite2D" parent="background_front/left_screen_display/data_display/power" unique_id=1297181966]
+position = Vector2(128, -23)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("58_ddnum")
+hframes = 11
+
+[node name="d1" type="Sprite2D" parent="background_front/left_screen_display/data_display/power" unique_id=250802276]
+position = Vector2(154, -23)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("58_ddnum")
+hframes = 11
+
+[node name="pct" type="Sprite2D" parent="background_front/left_screen_display/data_display/power" unique_id=989575552]
+position = Vector2(180, -23)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("58_ddnum")
+hframes = 11
+frame = 10
+
+[node name="usage" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=1869764742]
+position = Vector2(-146, 100)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("57_ddusg")
+
+[node name="usage_ubar" type="ProgressBar" parent="background_front/left_screen_display/data_display/usage" unique_id=225600449]
+offset_left = -103.0
+offset_top = -1.0
+offset_right = 103.0
+offset_bottom = 27.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("SB_track")
+theme_override_styles/fill = SubResource("SB_usage_fill")
+max_value = 1.0
+step = 0.001
+value = 0.2
+show_percentage = false
+
+[node name="warning" type="Sprite2D" parent="background_front/left_screen_display/data_display" unique_id=119707148]
+position = Vector2(220.00029, 12.315641)
+texture = ExtResource("20_lwnsi")
+
+[node name="gear_display" type="Node2D" parent="background_front/left_screen_display" unique_id=246813581]
+visible = false
+position = Vector2(0, 17)
+scale = Vector2(0.9625, 0.9625)
+
+[node name="txt" type="Label" parent="background_front/left_screen_display/gear_display" unique_id=246813582]
+offset_left = -252.0
+offset_top = -118.0
+offset_right = 252.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+
+[node name="use_batt" type="Button" parent="background_front/left_screen_display/gear_display" unique_id=246813583]
+offset_left = -150.0
+offset_top = 62.0
+offset_right = 150.0
+offset_bottom = 118.0
+theme_override_colors/font_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_focus_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.847, 0.5882, 1)
+theme_override_colors/font_hover_color = Color(1, 0.847, 0.5882, 1)
+theme_override_colors/font_disabled_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_styles/normal = SubResource("SB_note_btn")
+theme_override_styles/pressed = SubResource("SB_note_btn_press")
+theme_override_styles/hover = SubResource("SB_note_btn_hover")
+theme_override_styles/disabled = SubResource("SB_off_screen")
+theme_override_styles/focus = SubResource("SB_note_btn")
+
+[node name="tab_bar" type="Sprite2D" parent="background_front/left_screen_display" unique_id=967221199]
+position = Vector2(0, -118)
+texture = ExtResource("91_pg_bar")
+
+[node name="btn_data" type="Button" parent="background_front/left_screen_display/tab_bar" unique_id=1449376354]
+offset_left = -251.0
+offset_top = -17.0
+offset_right = -3.0
+offset_bottom = 17.0
+theme_override_colors/font_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_focus_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.847, 0.5882, 1)
+theme_override_colors/font_hover_color = Color(1, 0.847, 0.5882, 1)
+theme_override_styles/normal = SubResource("SB_pg")
+theme_override_styles/pressed = SubResource("SB_pg_on")
+theme_override_styles/hover = SubResource("SB_pg_hover")
+theme_override_styles/focus = SubResource("SB_pg")
+
+[node name="btn_gear" type="Button" parent="background_front/left_screen_display/tab_bar" unique_id=377325018]
+offset_left = 3.0
+offset_top = -17.0
+offset_right = 251.0
+offset_bottom = 17.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_focus_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.847, 0.5882, 1)
+theme_override_colors/font_hover_color = Color(1, 0.847, 0.5882, 1)
+theme_override_styles/normal = SubResource("SB_pg")
+theme_override_styles/pressed = SubResource("SB_pg_on")
+theme_override_styles/hover = SubResource("SB_pg_hover")
+theme_override_styles/focus = SubResource("SB_pg")
+
+[node name="control_display" type="Sprite2D" parent="background_front" unique_id=1053363217]
+position = Vector2(210, 72)
+scale = Vector2(0.45, 0.456)
+texture = ExtResource("6_4w656")
+
+[node name="ctl_title" type="Sprite2D" parent="background_front/control_display" unique_id=1606110257]
+position = Vector2(0, -118)
+texture = ExtResource("90_ctl_title")
+
+[node name="ctl_footer" type="Sprite2D" parent="background_front/control_display" unique_id=1453427061]
+position = Vector2(0, 124)
+texture = ExtResource("90_ctl_footer")
+
+[node name="left_door_button" type="TextureButton" parent="background_front/control_display" unique_id=853986241]
+offset_left = -228.0
+offset_top = -44.0
+offset_right = -12.0
+offset_bottom = 44.0
+texture_normal = ExtResource("90_ctl_ld_off")
+texture_pressed = ExtResource("90_ctl_ld_hov")
+texture_hover = ExtResource("90_ctl_ld_hov")
+
+[node name="right_door_button" type="TextureButton" parent="background_front/control_display" unique_id=1702006425]
+offset_left = 12.0
+offset_top = -44.0
+offset_right = 228.0
+offset_bottom = 44.0
+texture_normal = ExtResource("90_ctl_rd_off")
+texture_pressed = ExtResource("90_ctl_rd_hov")
+texture_hover = ExtResource("90_ctl_rd_hov")
+
+[node name="note" type="Node2D" parent="background_front" unique_id=245223112]
+position = Vector2(310.1871, -10.395011)
+scale = Vector2(0.4158004, 0.4158004)
+script = ExtResource("s_note")
+
+[node name="Label" type="Label" parent="background_front/note" unique_id=541911329]
+offset_left = 8.0
+offset_right = 528.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.909804, 0.658824, 0.360784, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.784314)
+text = "1 NEW MESSAGE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ignore_button" type="Button" parent="background_front/note" unique_id=8336522]
+offset_left = 8.0
+offset_top = 80.0
+offset_right = 260.0
+offset_bottom = 168.0
+theme_override_colors/font_color = Color(0.588235, 0.803922, 0.823529, 1)
+theme_override_colors/font_focus_color = Color(0.588235, 0.803922, 0.823529, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.847059, 0.588235, 1)
+theme_override_colors/font_hover_color = Color(0.909804, 0.658824, 0.360784, 1)
+theme_override_styles/normal = SubResource("SB_note_btn")
+theme_override_styles/pressed = SubResource("SB_note_btn_press")
+theme_override_styles/hover = SubResource("SB_note_btn_hover")
+theme_override_styles/focus = SubResource("SB_note_btn")
+text = "IGNORE"
+
+[node name="read_button" type="Button" parent="background_front/note" unique_id=955741304]
+offset_left = 276.0
+offset_top = 80.0
+offset_right = 528.0
+offset_bottom = 168.0
+theme_override_colors/font_color = Color(0.909804, 0.658824, 0.360784, 1)
+theme_override_colors/font_focus_color = Color(0.909804, 0.658824, 0.360784, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.847059, 0.588235, 1)
+theme_override_colors/font_hover_color = Color(1, 0.847059, 0.588235, 1)
+theme_override_styles/normal = SubResource("SB_note_btn_pri")
+theme_override_styles/pressed = SubResource("SB_note_btn_press")
+theme_override_styles/hover = SubResource("SB_note_btn_hover")
+theme_override_styles/focus = SubResource("SB_note_btn_pri")
+text = "READ"
+
+[node name="dust" type="Sprite2D" parent="background_front" unique_id=2010138216]
+texture_repeat = 2
+texture = ExtResource("91_dust")
+region_enabled = true
+
+[node name="player" type="Camera2D" parent="." unique_id=111489237]
+position = Vector2(-1086, 0)
+script = ExtResource("1_0xm2m")
+
+[node name="perspective_fx" type="ColorRect" parent="player" unique_id=987004054]
+material = SubResource("ShaderMaterial_perspective")
+offset_left = -1280.0
+offset_top = -800.0
+offset_right = 1280.0
+offset_bottom = 800.0
+mouse_filter = 2
+script = ExtResource("s_perspective")
+
+[node name="cam" type="Sprite2D" parent="player" unique_id=440301042]
+position = Vector2(-1, 67)
+scale = Vector2(1.885, 1.885)
+texture = ExtResource("4_1bvp3")
+script = ExtResource("2_0xm2m")
+
+[node name="input_block" type="Control" parent="player/cam" unique_id=736559056]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -2000.0
+offset_top = -2000.0
+offset_right = 2000.0
+offset_bottom = 2000.0
+
+[node name="display_screen" type="Sprite2D" parent="player/cam" unique_id=543037120]
+position = Vector2(1.5914917, -11.671089)
+scale = Vector2(0.935, 0.84)
+
+[node name="display_room" type="Sprite2D" parent="player/cam/display_screen" unique_id=1636384491]
+scale = Vector2(0.99999994, 0.9999999)
+texture = ExtResource("5_lquwl")
+
+[node name="cow_father" type="Sprite2D" parent="player/cam/display_screen" unique_id=138380125]
+scale = Vector2(0.99999994, 0.9999999)
+script = ExtResource("35_ywjan")
+
+[node name="cats" type="Sprite2D" parent="player/cam/display_screen" unique_id=2093316280]
+position = Vector2(-1128.6306, 271.63712)
+scale = Vector2(0.2965852, 0.45528033)
+texture = ExtResource("76_4obbf")
+script = ExtResource("33_5yh34")
+
+[node name="wolf" type="Sprite2D" parent="player/cam/display_screen" unique_id=1977962181]
+position = Vector2(-730.6962, 162.19617)
+scale = Vector2(0.5445964, 0.67474467)
+texture = ExtResource("76_4obbf")
+script = ExtResource("34_pjuso")
+
+[node name="mama_caw" type="Sprite2D" parent="player/cam/display_screen" unique_id=509094917]
+position = Vector2(-730.6962, 162.19617)
+scale = Vector2(0.5445964, 0.67474467)
+texture = ExtResource("76_4obbf")
+script = ExtResource("41_sn1fb")
+
+[node name="toy1" type="Sprite2D" parent="player/cam/display_screen" unique_id=1309071640]
+position = Vector2(-420.43146, 89.04889)
+scale = Vector2(0.7379678, 0.8214285)
+texture = ExtResource("76_4obbf")
+script = ExtResource("65_rqtf5")
+
+[node name="cam_map" type="Sprite2D" parent="player/cam/display_screen" unique_id=1413641507]
+modulate = Color(1.952, 1.952, 1.952, 1)
+position = Vector2(410.78595, 126.31047)
+scale = Vector2(0.4545454, 0.42023808)
+texture = ExtResource("7_kek77")
+script = ExtResource("29_cmap0")
+
+[node name="cam01" type="TextureButton" parent="player/cam/display_screen" unique_id=220278965]
+offset_left = 276.4183
+offset_top = -42.0527
+offset_right = 516.4183
+offset_bottom = 33.9473
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("30_01n")
+texture_pressed = ExtResource("30_01p")
+texture_hover = ExtResource("30_01h")
+texture_disabled = ExtResource("30_01d")
+
+[node name="cam02" type="TextureButton" parent="player/cam/display_screen" unique_id=2069611265]
+offset_left = 316.4183
+offset_top = 47.8783
+offset_right = 556.4183
+offset_bottom = 123.8783
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("31_02n")
+texture_pressed = ExtResource("31_02p")
+texture_hover = ExtResource("31_02h")
+texture_disabled = ExtResource("31_02d")
+
+[node name="cam03" type="TextureButton" parent="player/cam/display_screen" unique_id=204696841]
+offset_left = 460.0547
+offset_top = -42.0527
+offset_right = 700.0547
+offset_bottom = 33.9473
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("32_03n")
+texture_pressed = ExtResource("32_03p")
+texture_hover = ExtResource("32_03h")
+texture_disabled = ExtResource("32_03d")
+
+[node name="cam04" type="TextureButton" parent="player/cam/display_screen" unique_id=1647421088]
+offset_left = 500.0547
+offset_top = 47.8783
+offset_right = 740.0547
+offset_bottom = 123.8783
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("33_04n")
+texture_pressed = ExtResource("33_04p")
+texture_hover = ExtResource("33_04h")
+texture_disabled = ExtResource("33_04d")
+
+[node name="cam05" type="TextureButton" parent="player/cam/display_screen" unique_id=913454827]
+offset_left = 248.2365
+offset_top = 142.8521
+offset_right = 488.2365
+offset_bottom = 218.8521
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("34_05n")
+texture_pressed = ExtResource("34_05p")
+texture_hover = ExtResource("34_05h")
+texture_disabled = ExtResource("34_05d")
+
+[node name="cam11" type="TextureButton" parent="player/cam/display_screen" unique_id=1518593984]
+offset_left = 375.5092
+offset_top = 142.8521
+offset_right = 615.5092
+offset_bottom = 218.8521
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("35_11n")
+texture_pressed = ExtResource("35_11p")
+texture_hover = ExtResource("35_11h")
+texture_disabled = ExtResource("35_11d")
+
+[node name="cam10" type="TextureButton" parent="player/cam/display_screen" unique_id=2103864599]
+offset_left = 500.9638
+offset_top = 142.8521
+offset_right = 740.9638
+offset_bottom = 218.8521
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("36_10n")
+texture_pressed = ExtResource("36_10p")
+texture_hover = ExtResource("36_10h")
+texture_disabled = ExtResource("36_10d")
+
+[node name="cam06" type="TextureButton" parent="player/cam/display_screen" unique_id=2037490802]
+offset_left = 278.2365
+offset_top = 220.1759
+offset_right = 518.2365
+offset_bottom = 296.1759
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("37_06n")
+texture_pressed = ExtResource("37_06p")
+texture_hover = ExtResource("37_06h")
+texture_disabled = ExtResource("37_06d")
+
+[node name="cam08" type="TextureButton" parent="player/cam/display_screen" unique_id=1370196722]
+offset_left = 467.3274
+offset_top = 220.1759
+offset_right = 707.3274
+offset_bottom = 296.1759
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("38_08n")
+texture_pressed = ExtResource("38_08p")
+texture_hover = ExtResource("38_08h")
+texture_disabled = ExtResource("38_08d")
+
+[node name="cam07" type="TextureButton" parent="player/cam/display_screen" unique_id=180686361]
+offset_left = 278.2365
+offset_top = 279.8497
+offset_right = 518.2365
+offset_bottom = 355.8497
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("39_07n")
+texture_pressed = ExtResource("39_07p")
+texture_hover = ExtResource("39_07h")
+texture_disabled = ExtResource("39_07d")
+
+[node name="cam09" type="TextureButton" parent="player/cam/display_screen" unique_id=1107239101]
+offset_left = 467.3274
+offset_top = 279.8497
+offset_right = 707.3274
+offset_bottom = 355.8497
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("40_09n")
+texture_pressed = ExtResource("40_09p")
+texture_hover = ExtResource("40_09h")
+texture_disabled = ExtResource("40_09d")
+
+[node name="cam12" type="TextureButton" parent="player/cam/display_screen" unique_id=977896175]
+visible = false
+offset_left = 312.782
+offset_top = -85.7575
+offset_right = 552.782
+offset_bottom = -9.7575
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("92_v12")
+
+[node name="cam13" type="TextureButton" parent="player/cam/display_screen" unique_id=1268280178]
+visible = false
+offset_left = 432.7819
+offset_top = -85.7575
+offset_right = 672.7819
+offset_bottom = -9.7575
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("93_v13")
+
+[node name="cam14" type="TextureButton" parent="player/cam/display_screen" unique_id=645788539]
+visible = false
+offset_left = 248.2365
+offset_top = 184.0354
+offset_right = 488.2365
+offset_bottom = 260.0354
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("94_v14")
+
+[node name="cam15" type="TextureButton" parent="player/cam/display_screen" unique_id=1525712989]
+visible = false
+offset_left = 500.0547
+offset_top = 184.0354
+offset_right = 740.0547
+offset_bottom = 260.0354
+scale = Vector2(0.3167, 0.3167)
+texture_normal = ExtResource("95_v15")
+
+[node name="map_mode" type="TextureButton" parent="player/cam/display_screen" unique_id=1334377821]
+offset_left = 516.0
+offset_top = -102.0
+offset_right = 648.0
+offset_bottom = -62.0
+scale = Vector2(0.553, 0.553)
+texture_normal = ExtResource("96_mm")
+
+[node name="yunque_detect_button" type="TextureButton" parent="player/cam/display_screen" unique_id=543898792]
+visible = false
+offset_left = 360.8562
+offset_top = 73.260056
+offset_right = 582.8562
+offset_bottom = 295.26007
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("86_vieuh")
+texture_hover = ExtResource("87_yjja3")
+script = ExtResource("88_echo")
+
+[node name="hint" type="Label" parent="player/cam/display_screen/yunque_detect_button" unique_id=2119721792]
+layout_mode = 0
+offset_left = -349.0
+offset_top = -80.0
+offset_right = 111.0
+offset_bottom = -46.0
+scale = Vector2(2, 2)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bar" type="ProgressBar" parent="player/cam/display_screen/yunque_detect_button" unique_id=991185078]
+layout_mode = 0
+offset_top = -30.0
+offset_right = 111.0
+offset_bottom = -20.0
+scale = Vector2(2, 2)
+max_value = 1.0
+step = 0.0
+value = 1.0
+show_percentage = false
+
+[node name="warning" type="Sprite2D" parent="player/cam/display_screen" unique_id=1083231539]
+visible = false
+position = Vector2(360.8562, 73.260056)
+scale = Vector2(0.49999997, 0.49999994)
+texture = ExtResource("20_lwnsi")
+
+[node name="screen_vibe_turn" type="Sprite2D" parent="player/cam/display_screen" unique_id=1294649947]
+visible = false
+modulate = Color(1, 1, 1, 0.47843137)
+scale = Vector2(0.9999991, 0.9999987)
+texture = ExtResource("78_phcyf")
+
+[node name="screen_vibe_toy_move" type="Sprite2D" parent="player/cam/display_screen" unique_id=1009191071]
+visible = false
+scale = Vector2(0.9999982, 0.99999744)
+texture = ExtResource("78_phcyf")
+
+[node name="screen_vibe" type="Sprite2D" parent="player/cam/display_screen" unique_id=1425608365]
+visible = false
+modulate = Color(1, 1, 1, 0.47843137)
+scale = Vector2(0.9999996, 0.9999994)
+texture = ExtResource("78_phcyf")
+
+[node name="touch" type="Sprite2D" parent="player" unique_id=350331377]
+visible = false
+scale = Vector2(4, 4)
+texture = ExtResource("84_yysqy")
+script = ExtResource("85_n5t1e")
+
+[node name="tab_raise" type="TextureButton" parent="player" unique_id=447107683]
+offset_left = -1252.775
+offset_top = 611.0
+offset_right = -228.77502
+offset_bottom = 709.0
+scale = Vector2(1.2, 1.2)
+texture_normal = ExtResource("6_tbrn")
+texture_pressed = ExtResource("6_tbrh")
+texture_hover = ExtResource("6_tbrh")
+
+[node name="tab_lower" type="TextureButton" parent="player" unique_id=149052967]
+visible = false
+offset_left = -1197.03
+offset_top = 611.0
+offset_right = 850.97
+offset_bottom = 709.0
+scale = Vector2(1.2, 1.2)
+texture_normal = ExtResource("6_tbln")
+texture_pressed = ExtResource("6_tblh")
+texture_hover = ExtResource("6_tblh")
+
+[node name="tab_turn" type="TextureButton" parent="player" unique_id=610233851]
+offset_left = 30.0
+offset_top = 611.0
+offset_right = 1054.0
+offset_bottom = 709.0
+scale = Vector2(1.2, 1.2)
+texture_normal = ExtResource("6_tbtn")
+texture_pressed = ExtResource("6_tbth")
+texture_hover = ExtResource("6_tbth")
+
+[node name="jumpscare" type="Sprite2D" parent="player" unique_id=1884317325]
+
+[node name="black_in_out" type="Sprite2D" parent="player" unique_id=1686567408]
+visible = false
+scale = Vector2(2.48, 2.48)
+texture = ExtResource("3_jbvwl")
+script = ExtResource("bio_script")
+
+[node name="phone_caption" type="Node2D" parent="player" unique_id=870853289]
+script = ExtResource("s_phcap")
+
+[node name="caption_ProgressBar" type="ProgressBar" parent="player/phone_caption" unique_id=507029950]
+offset_left = -1033.0
+offset_top = 421.0
+offset_right = 3967.0
+offset_bottom = 448.0
+scale = Vector2(0.4, 0.4)
+value = 2.91
+
+[node name="caption" type="Label" parent="player/phone_caption" unique_id=797770462]
+offset_left = -1039.0
+offset_top = 450.0
+offset_right = 961.0
+offset_bottom = 600.0
+theme_override_font_sizes/font_size = 30
+text = "电话字幕"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="radar" type="CanvasLayer" parent="." unique_id=501785234]
+
+[node name="list" type="Label" parent="radar" unique_id=239438948]
+visible = false
+offset_left = 60.0
+offset_top = 24.0
+offset_right = 1200.0
+offset_bottom = 504.0
+theme_override_colors/font_color = Color(1, 0.72, 0.35, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.025, 0.035, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("ft_radar")
+theme_override_font_sizes/font_size = 56
+script = ExtResource("s_radar")
+
+; ---- 2026-09-09 加的两件（用户令）：监控里双击牛来 / 桌上那捆炸药
+
+[node name="niulai_pick" type="Control" parent="player/cam/display_screen"]
+layout_mode = 0
+mouse_filter = 2
+script = ExtResource("998_camniu")
+
+[node name="desk_tnt" type="TextureButton" parent="background_front"]
+layout_mode = 0
+script = ExtResource("999_desktnt")

@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="1080" viewBox="0 0 720 1080">
+<!--
+  首席 AI 训练师 / CHIEF AI TRAINER  (v2: 长发 + 全身暗色)
+  风格: 参考图的平面剪纸叠层 (无描边、纯色块、尖角发梢、小脸大眼、领结+马甲+条纹靴)
+        + logo/logo_new.png 的 TG STUDIO 青色霓虹线条 (黑底 #000 / 青 #19c3ff)
+  暗色身体怎么从黑底里出来: 每段肢体 = 青色胶囊(宽+4, 半透明) 垫在炭黑胶囊下面 = 霓虹镶边
+  分层: L0 背景 → L1 后长发 → L2 腿+靴 → L3 躯干 → L4 垂臂+平板 → L5 举臂+AI核
+        → L6 颈+领结 → L7 脸 → L8 刘海+前绺+耳机+天线+芯片 → L9 霓虹光晕+标题
+-->
+<defs>
+  <!-- TG STUDIO logo 的线稿复刻: 三段 270° 同心弧 + T 字, 200x200 盒, 只描边 -->
+  <g id="tg" fill="none" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M 100 10 A 90 90 0 1 0 190 100"/>
+    <path d="M 100 40 A 60 60 0 1 0 160 100"/>
+    <path d="M 100 70 A 30 30 0 1 0 130 100"/>
+    <path d="M 100 10 H 190 V 40 H 100"/>
+    <path d="M 100 10 V 100"/>
+    <path d="M 130 40 V 100 M 160 40 V 100"/>
+    <path d="M 100 100 H 130 M 160 100 H 190"/>
+  </g>
+  <radialGradient id="orb" cx="40%" cy="35%" r="65%">
+    <stop offset="0" stop-color="#e8fbff"/>
+    <stop offset="0.35" stop-color="#7fe3ff"/>
+    <stop offset="1" stop-color="#0b7fb0"/>
+  </radialGradient>
+  <radialGradient id="headglow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#19c3ff" stop-opacity="0.30"/>
+    <stop offset="1" stop-color="#19c3ff" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur6" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="blur14" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+
+<!-- ===================== L0 背景: 黑底 + 淡青 TG 幽灵 logo + 头后光晕 + 地面光环 ===================== -->
+<g id="L0">
+  <rect x="0" y="0" width="720" height="1080" fill="#000000"/>
+  <use xlink:href="#tg" transform="translate(150,150) scale(3.6)" stroke="#19c3ff" stroke-width="2.8" opacity="0.13"/>
+  <circle cx="330" cy="300" r="300" fill="url(#headglow)"/>
+  <ellipse cx="330" cy="942" rx="200" ry="24" fill="none" stroke="#19c3ff" stroke-width="3" opacity="0.35"/>
+  <ellipse cx="330" cy="942" rx="200" ry="24" fill="none" stroke="#19c3ff" stroke-width="8" opacity="0.25" filter="url(#blur6)"/>
+</g>
+
+<!-- ===================== L1 后长发: 深藏黑一整片垂到腰, 发顶三根小翘, 发梢尖角, 青色细边 + 几缕高光 ===================== -->
+<g id="L1" transform="translate(310,258)">
+  <polygon fill="#141c28" stroke="#19c3ff" stroke-width="1.5" stroke-opacity="0.45" stroke-linejoin="round"
+    points="-100,-45 -96,-100 -62,-128 -45,-152 -30,-132 -10,-160 5,-135 30,-154 45,-132 62,-128 96,-100 104,-45 112,20 128,90 132,170 140,250 150,335 128,290 118,340 100,280 90,330 70,260 40,300 -40,300 -60,260 -80,330 -95,280 -112,345 -128,290 -150,330 -140,250 -135,170 -128,90 -112,20"/>
+  <!-- 内层稍亮, 让发量有厚度 -->
+  <polygon fill="#1e2c3d"
+    points="-90,-40 -86,-92 -56,-118 -20,-128 20,-128 56,-118 86,-92 94,-40 100,20 112,90 116,170 122,250 126,300 112,262 104,310 90,250 80,290 62,230 40,260 -40,260 -60,230 -78,290 -88,250 -100,312 -114,262 -126,300 -124,250 -120,170 -114,90 -102,20"/>
+  <!-- 发丝高光 -->
+  <g fill="none" stroke="#3f8fbf" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <path d="M 108 30 Q 122 150 132 300"/>
+    <path d="M 118 60 Q 128 170 140 280"/>
+    <path d="M -108 30 Q -122 150 -130 300"/>
+    <path d="M -118 70 Q -126 170 -140 270"/>
+  </g>
+</g>
+
+<!-- ===================== L2 腿: 炭黑裤 + 墨黑靴, 青色胶囊镶边 + 青条纹 ===================== -->
+<g id="L2" stroke-linecap="round">
+  <!-- 镶边 (先画, 宽 +4) -->
+  <g fill="none" stroke="#19c3ff" opacity="0.6">
+    <path d="M 305 598 L 270 772" stroke-width="68"/>
+    <path d="M 268 770 L 258 900" stroke-width="62"/>
+    <path d="M 355 598 L 376 774" stroke-width="68"/>
+    <path d="M 376 772 L 386 902" stroke-width="62"/>
+  </g>
+  <!-- 观众左腿 (弯膝) -->
+  <path d="M 305 598 L 270 772" stroke="#1d2028" stroke-width="64" fill="none"/>
+  <path d="M 268 770 L 258 900" stroke="#14171d" stroke-width="58" fill="none"/>
+  <g transform="rotate(-10 258 905)">
+    <rect x="212" y="881" width="82" height="52" rx="24" fill="#14171d" stroke="#19c3ff" stroke-width="2" stroke-opacity="0.7"/>
+    <rect x="212" y="919" width="82" height="16" rx="8" fill="#0b0d11"/>
+  </g>
+  <path d="M 241 782 L 297 785 M 240 796 L 296 799 M 231 866 L 285 869" stroke="#19c3ff" stroke-width="5" fill="none"/>
+  <!-- 观众右腿 (直) -->
+  <path d="M 355 598 L 376 774" stroke="#1d2028" stroke-width="64" fill="none"/>
+  <path d="M 376 772 L 386 902" stroke="#14171d" stroke-width="58" fill="none"/>
+  <g transform="rotate(8 386 907)">
+    <rect x="348" y="883" width="84" height="52" rx="24" fill="#14171d" stroke="#19c3ff" stroke-width="2" stroke-opacity="0.7"/>
+    <rect x="348" y="921" width="84" height="16" rx="8" fill="#0b0d11"/>
+  </g>
+  <path d="M 349 786 L 405 783 M 350 800 L 406 797 M 358 870 L 412 867" stroke="#19c3ff" stroke-width="5" fill="none"/>
+</g>
+
+<!-- ===================== L3 躯干: 炭黑外套 + 墨蓝马甲 + 青纽扣/青滚边 + TG 胸徽 + 暗色工牌 ===================== -->
+<g id="L3">
+  <path d="M 248 400 Q 250 380 275 378 L 345 378 Q 402 380 404 400 L 396 600 L 256 600 Z" fill="#1b1f28" stroke="#19c3ff" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M 268 392 L 300 370 L 327 418 L 354 370 L 386 392 L 386 600 L 354 614 L 327 604 L 300 614 L 268 600 Z" fill="#0d1320"/>
+  <rect x="317" y="420" width="20" height="184" fill="#121a2c"/>
+  <path d="M 268 392 L 300 370 L 327 418 L 354 370 L 386 392" stroke="#19c3ff" stroke-width="3" fill="none"/>
+  <path d="M 268 600 L 300 614 L 327 604 L 354 614 L 386 600" stroke="#19c3ff" stroke-width="2.5" fill="none" opacity="0.8"/>
+  <circle cx="327" cy="448" r="5" fill="#19c3ff"/>
+  <circle cx="327" cy="488" r="5" fill="#19c3ff"/>
+  <circle cx="327" cy="528" r="5" fill="#19c3ff"/>
+  <circle cx="327" cy="568" r="5" fill="#19c3ff"/>
+  <!-- 胸徽: 小号 TG logo -->
+  <use xlink:href="#tg" transform="translate(272,432) scale(0.2)" stroke="#19c3ff" stroke-width="22"/>
+  <!-- 工牌 + 挂绳 -->
+  <path d="M 334 392 L 366 522 M 346 388 L 378 522" stroke="#19c3ff" stroke-width="3" fill="none"/>
+  <g transform="translate(372,548) rotate(6)">
+    <rect x="-22" y="-28" width="44" height="56" rx="4" fill="#0f141c" stroke="#19c3ff" stroke-width="2"/>
+    <rect x="-22" y="-28" width="44" height="12" rx="4" fill="#19c3ff"/>
+    <rect x="-16" y="-10" width="16" height="16" rx="2" fill="#58bfe6"/>
+    <rect x="4" y="-8" width="14" height="4" rx="1" fill="#9fe6ff"/>
+    <rect x="4" y="0" width="14" height="4" rx="1" fill="#9fe6ff"/>
+    <rect x="-16" y="12" width="34" height="4" rx="1" fill="#9fe6ff"/>
+    <rect x="-16" y="20" width="24" height="3" rx="1" fill="#5c7f93"/>
+    <rect x="-6" y="-32" width="12" height="6" rx="2" fill="#19c3ff"/>
+  </g>
+</g>
+
+<!-- ===================== L4 垂臂 (观众左): 炭黑袖 + 青镶边 + 青缆绳缠绕 + 手 + 训练平板 ===================== -->
+<g id="L4" stroke-linecap="round">
+  <g fill="none" stroke="#19c3ff" opacity="0.6">
+    <path d="M 255 398 L 238 500" stroke-width="50"/>
+    <path d="M 238 500 L 222 612" stroke-width="44"/>
+  </g>
+  <path d="M 255 398 L 238 500" stroke="#1b1f28" stroke-width="46" fill="none"/>
+  <path d="M 238 500 L 222 612" stroke="#1b1f28" stroke-width="40" fill="none"/>
+  <!-- 袖口条纹 -->
+  <path d="M 203 596 L 243 602 M 202 608 L 242 614" stroke="#19c3ff" stroke-width="4" fill="none"/>
+  <!-- 缆绳缠绕 (替代参考图的藤蔓) -->
+  <g fill="none" stroke="#19c3ff" stroke-width="4">
+    <ellipse cx="233" cy="546" rx="25" ry="6" transform="rotate(-8 233 546)"/>
+    <ellipse cx="230" cy="564" rx="25" ry="6" transform="rotate(-8 230 564)"/>
+    <ellipse cx="227" cy="582" rx="25" ry="6" transform="rotate(-8 227 582)"/>
+    <path d="M 251 585 L 262 604"/>
+  </g>
+  <rect x="256" y="600" width="14" height="10" rx="2" fill="#0e1620" stroke="#19c3ff" stroke-width="2"/>
+  <!-- 手 -->
+  <circle cx="222" cy="636" r="18" fill="#f2cdb0"/>
+  <!-- 平板: 屏幕上是一条往下走的 loss 曲线 -->
+  <g transform="translate(215,668) rotate(-12)">
+    <rect x="-44" y="-30" width="88" height="60" rx="7" fill="#0e1620" stroke="#19c3ff" stroke-width="2" stroke-opacity="0.8"/>
+    <rect x="-38" y="-24" width="76" height="48" rx="4" fill="#08303f"/>
+    <path d="M -30 -16 L -22 -8 L -14 2 L -4 8 L 8 12 L 20 14 L 30 15" stroke="#19c3ff" stroke-width="3.5" fill="none"/>
+    <path d="M -30 18 H 30 M -30 -18 V 18" stroke="#19c3ff" stroke-width="1.5" opacity="0.5"/>
+    <circle cx="30" cy="15" r="3" fill="#7fe3ff"/>
+  </g>
+  <circle cx="230" cy="648" r="9" fill="#f2cdb0"/>
+</g>
+
+<!-- ===================== L5 举臂 (观众右): 弯肘抬手, 托一颗发光的 AI 核 (里面是 TG) ===================== -->
+<g id="L5" stroke-linecap="round">
+  <g fill="none" stroke="#19c3ff" opacity="0.6">
+    <path d="M 398 402 L 468 442" stroke-width="50"/>
+    <path d="M 468 442 L 548 392" stroke-width="44"/>
+  </g>
+  <path d="M 398 402 L 468 442" stroke="#1b1f28" stroke-width="46" fill="none"/>
+  <path d="M 468 442 L 548 392" stroke="#1b1f28" stroke-width="40" fill="none"/>
+  <path d="M 525 382 L 547 416 M 517 387 L 539 421" stroke="#19c3ff" stroke-width="4" fill="none"/>
+  <circle cx="558" cy="384" r="18" fill="#f2cdb0"/>
+  <circle cx="592" cy="348" r="46" fill="#19c3ff" opacity="0.45" filter="url(#blur14)"/>
+  <circle cx="592" cy="348" r="34" fill="url(#orb)"/>
+  <use xlink:href="#tg" transform="translate(572,328) scale(0.2)" stroke="#ffffff" stroke-width="16" opacity="0.95"/>
+  <circle cx="571" cy="368" r="8" fill="#f2cdb0"/>
+  <circle cx="583" cy="378" r="7" fill="#f2cdb0"/>
+</g>
+
+<!-- ===================== L6 颈 + 衬衫领 + 深蓝领结 ===================== -->
+<g id="L6">
+  <rect x="296" y="318" width="30" height="60" fill="#f2cdb0"/>
+  <rect x="296" y="318" width="30" height="26" fill="#d9ac8c"/>
+  <polygon points="284,350 310,382 336,350 346,362 310,400 274,362" fill="#262b36" stroke="#19c3ff" stroke-width="1.5" stroke-opacity="0.6"/>
+  <path d="M 310 373 L 272 356 Q 266 372 272 390 Z" fill="#1f3f9a"/>
+  <path d="M 310 373 L 348 356 Q 354 372 348 390 Z" fill="#1f3f9a"/>
+  <circle cx="310" cy="373" r="9" fill="#19c3ff"/>
+  <circle cx="310" cy="373" r="4" fill="#0e1620"/>
+</g>
+
+<!-- ===================== L7 脸: 桃色脸 + 青瞳大眼 + 笑 + 腮红 ===================== -->
+<g id="L7" transform="translate(310,258) rotate(-6)">
+  <path d="M -88 -10 C -88 -70 -50 -100 0 -100 C 50 -100 88 -70 88 -10 C 88 50 50 92 0 92 C -50 92 -88 50 -88 -10 Z" fill="#f2cdb0"/>
+  <ellipse cx="-58" cy="30" rx="16" ry="9" fill="#f0a39a" opacity="0.6"/>
+  <ellipse cx="54" cy="30" rx="16" ry="9" fill="#f0a39a" opacity="0.6"/>
+  <!-- 左眼 -->
+  <ellipse cx="-36" cy="8" rx="20" ry="23" fill="#fbf7f0"/>
+  <circle cx="-34" cy="12" r="12" fill="#19c3ff"/>
+  <circle cx="-34" cy="12" r="6" fill="#0d1117"/>
+  <circle cx="-40" cy="4" r="4.5" fill="#ffffff"/>
+  <circle cx="-28" cy="18" r="2" fill="#ffffff"/>
+  <path d="M -56 -6 Q -36 -24 -16 -6" stroke="#141c28" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- 右眼 -->
+  <ellipse cx="32" cy="8" rx="20" ry="23" fill="#fbf7f0"/>
+  <circle cx="34" cy="12" r="12" fill="#19c3ff"/>
+  <circle cx="34" cy="12" r="6" fill="#0d1117"/>
+  <circle cx="28" cy="4" r="4.5" fill="#ffffff"/>
+  <circle cx="40" cy="18" r="2" fill="#ffffff"/>
+  <path d="M 12 -6 Q 32 -24 52 -6" stroke="#141c28" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- 嘴 -->
+  <path d="M -10 46 Q 4 58 18 44" stroke="#8a3f33" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+
+<!-- ===================== L8 刘海 (随头微倾) + 前面两绺长发 (垂直下垂) + 耳机 + 天线 + AI 芯片 ===================== -->
+<g id="L8">
+  <!-- 前面两绺: 从鬓角垂到胸口, 搭在肩上 -->
+  <g transform="translate(310,258)">
+    <polygon fill="#1e2c3d" stroke="#19c3ff" stroke-width="1.5" stroke-opacity="0.45" stroke-linejoin="round"
+      points="-102,-30 -78,-14 -70,60 -76,140 -70,222 -92,160 -108,100 -106,30"/>
+    <polygon fill="#1e2c3d" stroke="#19c3ff" stroke-width="1.5" stroke-opacity="0.45" stroke-linejoin="round"
+      points="102,-30 80,-14 74,60 80,140 76,222 96,160 110,100 106,30"/>
+    <path d="M -90 20 Q -84 100 -80 190 M 90 20 Q 86 100 84 190" fill="none" stroke="#3f8fbf" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <g transform="translate(310,258) rotate(-6)">
+    <!-- 刘海: 盖到眼睛上沿, 尖角朝下 -->
+    <polygon fill="#2a3d55" points="-96,-20 -98,-80 -70,-108 -35,-118 0,-120 35,-118 70,-108 96,-85 98,-20 100,55 82,-10 70,-40 52,-2 38,-45 24,-10 10,-52 -4,-14 -18,-52 -34,-8 -50,-48 -64,-15 -78,-40 -82,-8 -102,62"/>
+    <path d="M -62 -96 Q -30 -112 12 -108" fill="none" stroke="#3f8fbf" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+    <path d="M 30 -104 Q 60 -98 78 -80" fill="none" stroke="#3f8fbf" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <!-- 耳机 (观众右侧) + 麦克风 -->
+    <rect x="75" y="-4" width="22" height="32" rx="8" fill="#0f1522" stroke="#19c3ff" stroke-width="1.5"/>
+    <circle cx="86" cy="4" r="4" fill="#19c3ff"/>
+    <path d="M 84 26 Q 70 62 30 58" stroke="#2f8fbf" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="28" cy="58" r="5" fill="#19c3ff"/>
+    <!-- 天线 (替代参考图头顶的叶子) -->
+    <path d="M -22 -140 L -14 -208" stroke="#2f8fbf" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-13" cy="-217" r="8" fill="#19c3ff"/>
+    <path d="M -27 -230 A 14 14 0 0 1 1 -230 M -37 -240 A 24 24 0 0 1 11 -240" stroke="#19c3ff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <!-- AI 芯片 (替代参考图发上的橙子) -->
+    <polygon points="78,-140 97,-129 97,-107 78,-96 59,-107 59,-129" fill="#0e1620" stroke="#19c3ff" stroke-width="3"/>
+    <text x="78" y="-112" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#19c3ff" text-anchor="middle">AI</text>
+  </g>
+</g>
+
+<!-- ===================== L9 霓虹: 光晕 + 双语标题 (logo 的字体气质) ===================== -->
+<g id="L9">
+  <g transform="translate(310,258) rotate(-6)">
+    <circle cx="-13" cy="-217" r="16" fill="#19c3ff" opacity="0.55" filter="url(#blur6)"/>
+    <circle cx="86" cy="4" r="9" fill="#19c3ff" opacity="0.5" filter="url(#blur6)"/>
+  </g>
+  <circle cx="592" cy="348" r="30" fill="#7fe3ff" opacity="0.35" filter="url(#blur14)"/>
+  <text x="360" y="1012" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="46" font-weight="bold" fill="#19c3ff" text-anchor="middle">首席 AI 训练师</text>
+  <text x="360" y="1050" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="4" fill="#19c3ff" opacity="0.85" text-anchor="middle">CHIEF AI TRAINER · TG STUDIO</text>
+</g>
+</svg>

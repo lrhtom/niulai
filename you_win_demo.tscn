@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://dvnxq115wu6ej"]
+
+[ext_resource type="Script" uid="uid://ds8wkr5w8xi3x" path="res://code/you_win_demo.gd" id="1_ywgd"]
+[ext_resource type="Texture2D" uid="uid://chiknld8aipwa" path="res://2d/screen/you_win.png" id="2_ywbg"]
+[ext_resource type="Texture2D" uid="uid://lunsm2ql1bm2" path="res://2d/ui/hud/seg_strip.png" id="4_goseg"]
+[ext_resource type="Texture2D" uid="uid://daorugxn4w7xv" path="res://2d/ui/hud/seg_colon.png" id="5_gocol"]
+[ext_resource type="Texture2D" uid="uid://u7anb2fm7qgu" path="res://2d/ui/hud/seg_am.png" id="6_goam"]
+[ext_resource type="Texture2D" uid="uid://5tpi5x800o01" path="res://2d/ui/button/go_menu_normal.png" id="7_gorn"]
+[ext_resource type="Texture2D" uid="uid://b85h877h054dx" path="res://2d/ui/button/go_menu_hover.png" id="8_gorh"]
+
+[node name="YouWinDemo" type="Node2D" unique_id=908173661]
+position = Vector2(128, 0)
+scale = Vector2(0.9, 0.9)
+script = ExtResource("1_ywgd")
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1367506834]
+texture = ExtResource("2_ywbg")
+centered = false
+
+[node name="h10" type="Sprite2D" parent="." unique_id=1910668644]
+position = Vector2(928, 712)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("4_goseg")
+hframes = 10
+
+[node name="h01" type="Sprite2D" parent="." unique_id=2115067557]
+position = Vector2(1046, 712)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("4_goseg")
+hframes = 10
+
+[node name="colon" type="Sprite2D" parent="." unique_id=86945856]
+position = Vector2(1152, 712)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("5_gocol")
+
+[node name="m10" type="Sprite2D" parent="." unique_id=1194808211]
+position = Vector2(1258, 712)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("4_goseg")
+hframes = 10
+
+[node name="m01" type="Sprite2D" parent="." unique_id=1884427597]
+position = Vector2(1376, 712)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("4_goseg")
+hframes = 10
+
+[node name="am" type="Sprite2D" parent="." unique_id=316211013]
+position = Vector2(1528, 712)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("6_goam")
+
+[node name="menu" type="TextureButton" parent="." unique_id=965731010]
+offset_left = 1000.0
+offset_top = 1244.0
+offset_right = 1560.0
+offset_bottom = 1374.0
+texture_normal = ExtResource("7_gorn")
+texture_pressed = ExtResource("8_gorh")
+texture_hover = ExtResource("8_gorh")
+
+[node name="fill_169" type="ColorRect" parent="."]
+z_index = -10
+offset_left = -142.22
+offset_right = 2702.22
+offset_bottom = 1600.0
+mouse_filter = 2
+color = Color(0.0216, 0.0282, 0.0353, 1)

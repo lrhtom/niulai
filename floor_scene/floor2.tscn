@@ -1,0 +1,856 @@
+[gd_scene format=3 uid="uid://c6ybiefm16ovs"]
+
+[ext_resource type="Texture2D" uid="uid://b4d483rv7tj4p" path="res://2d/f2/lobby.png" id="1_hirbi"]
+[ext_resource type="Script" uid="uid://dixp4bbs6xff1" path="res://code/floor2/floor2_player.gd" id="1_ufwbv"]
+[ext_resource type="Texture2D" uid="uid://fd2eosx7rkr4" path="res://2d/f2/phone.png" id="3_8hqfs"]
+[ext_resource type="Texture2D" uid="uid://c3ifafmko6qix" path="res://2d/ui/monitor/map_2f.png" id="4_7xuy2"]
+[ext_resource type="Script" uid="uid://bcciaeam7v7ow" path="res://code/floor2/player_marker.gd" id="9_mark"]
+[ext_resource type="Script" uid="uid://cwqfga4ac023q" path="res://code/floor2/phone.gd" id="10_phone"]
+[ext_resource type="Texture2D" uid="uid://ck3iw6fx45i6n" path="res://2d/f2/arrow.png" id="20_arrow"]
+[ext_resource type="Texture2D" uid="uid://bvnlc4yi5gcim" path="res://2d/f2/arrow_hover.png" id="21_arrowh"]
+[ext_resource type="Script" uid="uid://kyspjgavhmoe" path="res://code/floor2/walk.gd" id="22_walk"]
+[ext_resource type="Script" uid="uid://wc54snc6hkmm" path="res://code/floor2/map_labels.gd" id="23_mlbl"]
+[ext_resource type="FontFile" uid="uid://ct482k7rujhl2" path="res://2d/ui/font/cjk.ttf" id="24_cjk"]
+[ext_resource type="FontFile" uid="uid://rxvdxdcvp7s4" path="res://2d/ui/font/term5x7.fnt" id="25_term"]
+[ext_resource type="Script" uid="uid://c0tsy2n0nt3xp" path="res://code/floor2/room_gate.gd" id="26_gate"]
+[ext_resource type="Texture2D" uid="uid://bk2me4nbof84n" path="res://2d/ui/panel/dialog_panel.png" id="27_dlg"]
+[ext_resource type="Texture2D" uid="uid://dgyb6jvqu1qf6" path="res://2d/ui/button/dlg_normal.png" id="28_gnorm"]
+[ext_resource type="Texture2D" uid="uid://6hx3433fj818" path="res://2d/ui/button/dlg_hover.png" id="29_ghov"]
+[ext_resource type="Shader" uid="uid://dlkdh0wy38rch" path="res://2d/fx/perspective_pan.gdshader" id="sh_perspective"]
+[ext_resource type="Script" uid="uid://b6fde66ao6lqi" path="res://code/perspective_pan_fx.gd" id="s_perspective"]
+[ext_resource type="Script" path="res://code/evidence/pickups.gd" id="999_pickups"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_perspective"]
+shader = ExtResource("sh_perspective")
+shader_parameter/fov_deg = 72.0
+shader_parameter/warp = 0.75
+shader_parameter/vertical_perspective = 0.35
+
+[node name="Floor2" type="Node2D" unique_id=2102478534]
+script = ExtResource("22_walk")
+
+[node name="bg" type="Sprite2D" parent="." unique_id=800255607]
+position = Vector2(1185, 0)
+scale = Vector2(2, 2)
+texture = ExtResource("1_hirbi")
+
+[node name="arrow_group" type="Node2D" parent="bg" unique_id=783000053]
+
+[node name="lobby_01" type="Node2D" parent="bg/arrow_group" unique_id=783000101]
+visible = false
+
+[node name="go_to_elvt" type="TextureButton" parent="bg/arrow_group/lobby_01" unique_id=783000102]
+offset_left = 1076.8
+offset_top = 17.2
+offset_right = 1172.8
+offset_bottom = 113.2
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/lobby_01/go_to_elvt" unique_id=783000103]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_02" type="TextureButton" parent="bg/arrow_group/lobby_01" unique_id=783000104]
+offset_left = 299.1
+offset_top = 38.1
+offset_right = 395.1
+offset_bottom = 134.1
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/lobby_01/go_02" unique_id=783000105]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="hub_02" type="Node2D" parent="bg/arrow_group" unique_id=783000106]
+visible = false
+
+[node name="go_01" type="TextureButton" parent="bg/arrow_group/hub_02" unique_id=783000107]
+offset_left = -879.8
+offset_top = 7.3
+offset_right = -783.8
+offset_bottom = 103.3
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/hub_02/go_01" unique_id=783000108]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_06" type="TextureButton" parent="bg/arrow_group/hub_02" unique_id=783000109]
+offset_left = 772.8
+offset_top = 18.3
+offset_right = 868.8
+offset_bottom = 114.3
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/hub_02/go_06" unique_id=783000110]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_10" type="TextureButton" parent="bg/arrow_group/hub_02" unique_id=783000111]
+offset_left = 347.7
+offset_top = 18.3
+offset_right = 443.7
+offset_bottom = 114.3
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/hub_02/go_10" unique_id=783000112]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_03" type="TextureButton" parent="bg/arrow_group/hub_02" unique_id=783000113]
+offset_left = 560.2
+offset_top = 7.3
+offset_right = 656.2
+offset_bottom = 103.3
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/hub_02/go_03" unique_id=783000114]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="rest_03" type="Node2D" parent="bg/arrow_group" unique_id=783000115]
+visible = false
+
+[node name="go_02" type="TextureButton" parent="bg/arrow_group/rest_03" unique_id=783000116]
+offset_left = -48.0
+offset_top = 54.8
+offset_right = 48.0
+offset_bottom = 150.8
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/rest_03/go_02" unique_id=783000117]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="offw_04" type="Node2D" parent="bg/arrow_group" unique_id=783000118]
+visible = false
+
+[node name="go_06" type="TextureButton" parent="bg/arrow_group/offw_04" unique_id=783000119]
+offset_left = -720.8
+offset_top = 17.9
+offset_right = -624.8
+offset_bottom = 113.9
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/offw_04/go_06" unique_id=783000120]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_05" type="TextureButton" parent="bg/arrow_group/offw_04" unique_id=783000121]
+offset_left = -1223.0
+offset_top = -1.5
+offset_right = -1127.0
+offset_bottom = 94.5
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/offw_04/go_05" unique_id=783000122]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="mgr_05" type="Node2D" parent="bg/arrow_group" unique_id=783000123]
+visible = false
+
+[node name="go_06" type="TextureButton" parent="bg/arrow_group/mgr_05" unique_id=783000124]
+offset_left = 331.2
+offset_top = 26.0
+offset_right = 427.2
+offset_bottom = 122.0
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/mgr_05/go_06" unique_id=783000125]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_04" type="TextureButton" parent="bg/arrow_group/mgr_05" unique_id=783000126]
+offset_left = 1051.2
+offset_top = 65.7
+offset_right = 1147.2
+offset_bottom = 161.7
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/mgr_05/go_04" unique_id=783000127]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="corw_06" type="Node2D" parent="bg/arrow_group" unique_id=783000128]
+visible = false
+
+[node name="go_02" type="TextureButton" parent="bg/arrow_group/corw_06" unique_id=783000129]
+offset_left = 683.1
+offset_top = -4.9
+offset_right = 779.1
+offset_bottom = 91.1
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/corw_06/go_02" unique_id=783000130]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_04" type="TextureButton" parent="bg/arrow_group/corw_06" unique_id=783000131]
+offset_left = -532.3
+offset_top = 52.8
+offset_right = -436.3
+offset_bottom = 148.8
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/corw_06/go_04" unique_id=783000132]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_05" type="TextureButton" parent="bg/arrow_group/corw_06" unique_id=783000133]
+offset_left = 542.9
+offset_top = 17.1
+offset_right = 638.9
+offset_bottom = 113.1
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/corw_06/go_05" unique_id=783000134]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_07" type="TextureButton" parent="bg/arrow_group/corw_06" unique_id=783000135]
+offset_left = -756.9
+offset_top = -4.9
+offset_right = -660.9
+offset_bottom = 91.1
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/corw_06/go_07" unique_id=783000136]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="stw_07" type="Node2D" parent="bg/arrow_group" unique_id=783000137]
+visible = false
+
+[node name="go_06" type="TextureButton" parent="bg/arrow_group/stw_07" unique_id=783000138]
+offset_left = 889.1
+offset_top = 73.0
+offset_right = 985.1
+offset_bottom = 169.0
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/stw_07/go_06" unique_id=783000139]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="fix_08" type="Node2D" parent="bg/arrow_group" unique_id=783000140]
+visible = false
+
+[node name="go_10" type="TextureButton" parent="bg/arrow_group/fix_08" unique_id=783000141]
+offset_left = -423.4
+offset_top = 26.0
+offset_right = -327.4
+offset_bottom = 122.0
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/fix_08/go_10" unique_id=783000142]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_09" type="TextureButton" parent="bg/arrow_group/fix_08" unique_id=783000143]
+offset_left = -1143.4
+offset_top = 58.9
+offset_right = -1047.4
+offset_bottom = 154.9
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/fix_08/go_09" unique_id=783000144]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="offe_09" type="Node2D" parent="bg/arrow_group" unique_id=783000145]
+visible = false
+
+[node name="go_10" type="TextureButton" parent="bg/arrow_group/offe_09" unique_id=783000146]
+offset_left = 305.6
+offset_top = 26.0
+offset_right = 401.6
+offset_bottom = 122.0
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/offe_09/go_10" unique_id=783000147]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_08" type="TextureButton" parent="bg/arrow_group/offe_09" unique_id=783000148]
+offset_left = 1025.6
+offset_top = 20.2
+offset_right = 1121.6
+offset_bottom = 116.2
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/offe_09/go_08" unique_id=783000149]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="core_10" type="Node2D" parent="bg/arrow_group" unique_id=783000150]
+visible = false
+
+[node name="go_02" type="TextureButton" parent="bg/arrow_group/core_10" unique_id=783000151]
+offset_left = -778.8
+offset_top = -6.0
+offset_right = -682.8
+offset_bottom = 90.0
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/core_10/go_02" unique_id=783000152]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_08" type="TextureButton" parent="bg/arrow_group/core_10" unique_id=783000153]
+offset_left = -638.6
+offset_top = 17.1
+offset_right = -542.6
+offset_bottom = 113.1
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/core_10/go_08" unique_id=783000154]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_09" type="TextureButton" parent="bg/arrow_group/core_10" unique_id=783000155]
+offset_left = 448.7
+offset_top = 47.9
+offset_right = 544.7
+offset_bottom = 143.9
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/core_10/go_09" unique_id=783000156]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="go_11" type="TextureButton" parent="bg/arrow_group/core_10" unique_id=783000157]
+offset_left = 661.2
+offset_top = -6.0
+offset_right = 757.2
+offset_bottom = 90.0
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/core_10/go_11" unique_id=783000158]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="ste_11" type="Node2D" parent="bg/arrow_group" unique_id=783000159]
+visible = false
+
+[node name="go_10" type="TextureButton" parent="bg/arrow_group/ste_11" unique_id=783000160]
+offset_left = -985.1
+offset_top = 73.0
+offset_right = -889.1
+offset_bottom = 169.0
+texture_normal = ExtResource("20_arrow")
+texture_pressed = ExtResource("21_arrowh")
+texture_hover = ExtResource("21_arrowh")
+
+[node name="Label" type="Label" parent="bg/arrow_group/ste_11/go_10" unique_id=783000161]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 96.0
+offset_bottom = 86.0
+
+[node name="f2_player" type="Camera2D" parent="." unique_id=1422555509]
+script = ExtResource("1_ufwbv")
+metadata/players_location = 0
+
+[node name="perspective_fx" type="ColorRect" parent="f2_player" unique_id=1353760772]
+material = SubResource("ShaderMaterial_perspective")
+offset_left = -1280.0
+offset_top = -800.0
+offset_right = 1280.0
+offset_bottom = 800.0
+mouse_filter = 2
+script = ExtResource("s_perspective")
+
+[node name="phone" type="Sprite2D" parent="f2_player" unique_id=778201720]
+position = Vector2(-818, 0)
+texture = ExtResource("3_8hqfs")
+script = ExtResource("10_phone")
+
+[node name="map" type="Sprite2D" parent="f2_player/phone" unique_id=704544774]
+position = Vector2(6, -401)
+scale = Vector2(0.805, 0.805)
+texture = ExtResource("4_7xuy2")
+script = ExtResource("23_mlbl")
+
+[node name="lbl_ele" type="Label" parent="f2_player/phone/map" unique_id=784000101]
+auto_translate_mode = 2
+offset_left = -166.5
+offset_top = -193.3
+offset_right = -110.95
+offset_bottom = -140.5
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.816, 0.376, 0.29, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "电梯"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_lobby" type="Label" parent="f2_player/phone/map" unique_id=784000102]
+auto_translate_mode = 2
+offset_left = -97.55
+offset_top = -181.8
+offset_right = 48.72
+offset_bottom = -129.0
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "前台"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_hub" type="Label" parent="f2_player/phone/map" unique_id=784000103]
+auto_translate_mode = 2
+offset_left = -46.95
+offset_top = -4.7
+offset_right = 17.85
+offset_bottom = 48.1
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "中央路口"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_rest" type="Label" parent="f2_player/phone/map" unique_id=784000104]
+auto_translate_mode = 2
+offset_left = -110.2
+offset_top = 160.9
+offset_right = 56.44
+offset_bottom = 213.7
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "休息室"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_offw" type="Label" parent="f2_player/phone/map" unique_id=784000105]
+auto_translate_mode = 2
+offset_left = -408.0
+offset_top = -32.3
+offset_right = -200.63
+offset_bottom = 20.5
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "办公室 西"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_mgr" type="Label" parent="f2_player/phone/map" unique_id=784000106]
+auto_translate_mode = 2
+offset_left = -150.45
+offset_top = -32.3
+offset_right = -67.13
+offset_bottom = 20.5
+scale = Vector2(1.24224, 1.24224)
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.91, 0.659, 0.361, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "经理室"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_corw" type="Label" parent="f2_player/phone/map" unique_id=784000107]
+auto_translate_mode = 2
+offset_left = -325.15
+offset_top = 75.8
+offset_right = -101.12
+offset_bottom = 128.6
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "走廊 西"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_stw" type="Label" parent="f2_player/phone/map" unique_id=784000108]
+auto_translate_mode = 2
+offset_left = -408.0
+offset_top = 101.1
+offset_right = -341.35
+offset_bottom = 153.9
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "西楼梯"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_fix" type="Label" parent="f2_player/phone/map" unique_id=784000109]
+auto_translate_mode = 2
+offset_left = 33.6
+offset_top = -32.3
+offset_right = 122.47
+offset_bottom = 20.5
+scale = Vector2(1.24224, 1.24224)
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.91, 0.659, 0.361, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "维修室"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_offe" type="Label" parent="f2_player/phone/map" unique_id=784000110]
+auto_translate_mode = 2
+offset_left = 144.0
+offset_top = -32.3
+offset_right = 284.71
+offset_bottom = 20.5
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "办公室 东"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_core" type="Label" parent="f2_player/phone/map" unique_id=784000111]
+auto_translate_mode = 2
+offset_left = 33.6
+offset_top = 75.8
+offset_right = 263.19
+offset_bottom = 128.6
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "走廊 东"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="lbl_ste" type="Label" parent="f2_player/phone/map" unique_id=784000112]
+auto_translate_mode = 2
+offset_left = 318.8
+offset_top = 101.1
+offset_right = 385.45
+offset_bottom = 153.9
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "东楼梯"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="here_cap" type="Label" parent="f2_player/phone/map" unique_id=784000113]
+auto_translate_mode = 2
+offset_left = -460.0
+offset_top = 298.0
+offset_right = 280.6
+offset_bottom = 329.2
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.29, 0.408, 0.431, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "当前位置"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="here_name" type="Label" parent="f2_player/phone/map" unique_id=784000114]
+auto_translate_mode = 2
+offset_left = -460.0
+offset_top = 336.76
+offset_right = 280.6
+offset_bottom = 399.16
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.91, 0.659, 0.361, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 48
+text = "前台"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="note_name" type="Label" parent="f2_player/phone/map" unique_id=784000115]
+auto_translate_mode = 2
+offset_left = -460.0
+offset_top = 452.0
+offset_right = 280.6
+offset_bottom = 502.0
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.91, 0.659, 0.361, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 36
+text = "维修室"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="note_body" type="Label" parent="f2_player/phone/map" unique_id=784000116]
+auto_translate_mode = 2
+offset_left = -460.0
+offset_top = 522.0
+offset_right = 280.6
+offset_bottom = 722.0
+scale = Vector2(1.24224, 1.24224)
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("24_cjk")
+theme_override_font_sizes/font_size = 24
+text = "里面有修复面板。器具坏了在这儿修。"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="players_location" type="Sprite2D" parent="f2_player/phone/map" unique_id=1918430271]
+position = Vector2(-8.695679, -151.5528)
+script = ExtResource("9_mark")
+
+[node name="phone_hint" type="Label" parent="f2_player" unique_id=310022403]
+auto_translate_mode = 2
+offset_left = -1280.0
+offset_top = 620.0
+offset_right = 1280.0
+offset_bottom = 700.0
+theme_override_colors/font_color = Color(0.494, 0.769, 0.784, 1)
+theme_override_fonts/font = ExtResource("25_term")
+theme_override_font_sizes/font_size = 56
+text = "[SPACE]  RAISE PHONE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="gate" type="Control" parent="f2_player" unique_id=785000101]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -1280.0
+offset_top = -800.0
+offset_right = 1280.0
+offset_bottom = 800.0
+mouse_filter = 2
+script = ExtResource("26_gate")
+
+[node name="toast" type="Label" parent="f2_player/gate" unique_id=785000102]
+auto_translate_mode = 2
+layout_mode = 0
+offset_top = 1230.0
+offset_right = 2560.0
+offset_bottom = 1360.0
+theme_override_colors/font_color = Color(0.85, 0.28, 0.26, 1)
+theme_override_fonts/font = ExtResource("25_term")
+theme_override_font_sizes/font_size = 56
+text = "ACCESS DENIED - MANAGER CLEARANCE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="box" type="Control" parent="f2_player/gate" unique_id=785000103]
+anchors_preset = 0
+offset_right = 2560.0
+offset_bottom = 1600.0
+
+[node name="dim" type="ColorRect" parent="f2_player/gate/box" unique_id=785000104]
+layout_mode = 0
+offset_right = 2560.0
+offset_bottom = 1600.0
+color = Color(0, 0, 0, 0.62)
+
+[node name="panel" type="TextureRect" parent="f2_player/gate/box" unique_id=785000105]
+layout_mode = 0
+offset_left = 542.0
+offset_top = 530.0
+offset_right = 2018.0
+offset_bottom = 1070.0
+mouse_filter = 2
+texture = ExtResource("27_dlg")
+
+[node name="title" type="Label" parent="f2_player/gate/box/panel" unique_id=785000106]
+auto_translate_mode = 2
+layout_mode = 0
+offset_left = 38.0
+offset_top = 65.0
+offset_right = 1438.0
+offset_bottom = 195.0
+theme_override_colors/font_color = Color(0.91, 0.659, 0.361, 1)
+theme_override_fonts/font = ExtResource("25_term")
+theme_override_font_sizes/font_size = 56
+text = "ROUTINE MAINTENANCE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="body" type="Label" parent="f2_player/gate/box/panel" unique_id=785000107]
+auto_translate_mode = 2
+layout_mode = 0
+offset_left = 38.0
+offset_top = 215.0
+offset_right = 1438.0
+offset_bottom = 335.0
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("25_term")
+theme_override_font_sizes/font_size = 56
+text = "RUN ROUTINE MAINTENANCE NOW?"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="yes" type="TextureButton" parent="f2_player/gate/box/panel" unique_id=785000108]
+layout_mode = 0
+offset_left = 312.0
+offset_top = 355.0
+offset_right = 683.0
+offset_bottom = 485.0
+texture_normal = ExtResource("28_gnorm")
+texture_pressed = ExtResource("29_ghov")
+texture_hover = ExtResource("29_ghov")
+ignore_texture_size = true
+
+[node name="Label" type="Label" parent="f2_player/gate/box/panel/yes" unique_id=785000109]
+auto_translate_mode = 2
+layout_mode = 0
+offset_right = 371.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("25_term")
+theme_override_font_sizes/font_size = 56
+text = "START"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="no" type="TextureButton" parent="f2_player/gate/box/panel" unique_id=785000110]
+layout_mode = 0
+offset_left = 793.0
+offset_top = 355.0
+offset_right = 1164.0
+offset_bottom = 485.0
+texture_normal = ExtResource("28_gnorm")
+texture_pressed = ExtResource("29_ghov")
+texture_hover = ExtResource("29_ghov")
+ignore_texture_size = true
+
+[node name="Label" type="Label" parent="f2_player/gate/box/panel/no" unique_id=785000111]
+auto_translate_mode = 2
+layout_mode = 0
+offset_right = 371.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(0.588, 0.804, 0.824, 1)
+theme_override_fonts/font = ExtResource("25_term")
+theme_override_font_sizes/font_size = 56
+text = "LATER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pickup_layer" type="CanvasLayer" parent="."]
+layer = 1
+
+[node name="pickups" type="Control" parent="pickup_layer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("999_pickups")
+floor_key = "f2"

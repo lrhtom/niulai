@@ -1,0 +1,1660 @@
+{
+ "maps": [
+  {
+   "f": "res://2d/dream/map_b1.png",
+   "n": "DREAM / MAP B1",
+   "w": 920,
+   "h": 1120,
+   "spots": [
+    {
+     "x": 160.0,
+     "y": 140.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM01 STAGE",
+     "r": "res://2d/dream/room/cam01_stage.png",
+     "k": "DRM_N01"
+    },
+    {
+     "x": 248.0,
+     "y": 354.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM02 DINING",
+     "r": "res://2d/dream/room/cam02_dining.png",
+     "k": "DRM_N02"
+    },
+    {
+     "x": 564.0,
+     "y": 140.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM03 PARTY",
+     "r": "res://2d/dream/room/cam03_party.png",
+     "k": "DRM_N03"
+    },
+    {
+     "x": 652.0,
+     "y": 354.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM04 BACKSTAGE",
+     "r": "res://2d/dream/room/cam04_backstage.png",
+     "k": "DRM_N04"
+    },
+    {
+     "x": 98.0,
+     "y": 580.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM05 KITCHEN",
+     "r": "res://2d/dream/room/cam05_kitchen.png",
+     "k": "DRM_N05"
+    },
+    {
+     "x": 164.0,
+     "y": 764.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM06 WEST HALL",
+     "r": "res://2d/dream/room/cam06_west_hall.png",
+     "k": "DRM_N06"
+    },
+    {
+     "x": 164.0,
+     "y": 906.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM07 WEST CORNER",
+     "r": "res://2d/dream/room/cam07_west_corner.png",
+     "k": "DRM_N07"
+    },
+    {
+     "x": 580.0,
+     "y": 764.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM08 EAST HALL",
+     "r": "res://2d/dream/room/cam08_east_hall.png",
+     "k": "DRM_N08"
+    },
+    {
+     "x": 580.0,
+     "y": 906.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM09 EAST CORNER",
+     "r": "res://2d/dream/room/cam09_east_corner.png",
+     "k": "DRM_N09"
+    },
+    {
+     "x": 654.0,
+     "y": 580.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM10 STORAGE",
+     "r": "res://2d/dream/room/cam10_storage.png",
+     "k": "DRM_N10"
+    },
+    {
+     "x": 378.0,
+     "y": 580.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM11 ARCADE",
+     "r": "res://2d/dream/room/cam11_arcade.png",
+     "k": "DRM_N11"
+    },
+    {
+     "x": 98.0,
+     "y": 488.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM12 VENT NW",
+     "r": "res://2d/dream/room/cam12_vent_nw.png",
+     "k": "DRM_N12"
+    },
+    {
+     "x": 652.0,
+     "y": 488.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM13 VENT NE",
+     "r": "res://2d/dream/room/cam13_vent_ne.png",
+     "k": "DRM_N13"
+    },
+    {
+     "x": 98.0,
+     "y": 678.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM14 VENT SW",
+     "r": "res://2d/dream/room/cam14_vent_sw.png",
+     "k": "DRM_N14"
+    },
+    {
+     "x": 652.0,
+     "y": 678.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM15 VENT SE",
+     "r": "res://2d/dream/room/cam15_vent_se.png",
+     "k": "DRM_N15"
+    },
+    {
+     "x": 160.0,
+     "y": 36.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM16 VENT N STAGE",
+     "r": "res://2d/dream/room/cam16_vent_n_stage.png",
+     "k": "DRM_N16"
+    },
+    {
+     "x": 564.0,
+     "y": 36.0,
+     "w": 176.0,
+     "h": 96.0,
+     "n": "DREAM / CAM17 VENT N PARTY",
+     "r": "res://2d/dream/room/cam17_vent_n_party.png",
+     "k": "DRM_N17"
+    }
+   ]
+  },
+  {
+   "f": "res://2d/ui/monitor/map.png",
+   "n": "B1 / MAP",
+   "w": 920,
+   "h": 1120,
+   "spots": [
+    {
+     "x": 80.0,
+     "y": 80.0,
+     "w": 340.0,
+     "h": 180.0,
+     "n": "B1 CAM / CAM01 STAGE",
+     "r": "res://2d/cam/cam01_stage.png"
+    },
+    {
+     "x": 80.0,
+     "y": 280.0,
+     "w": 520.0,
+     "h": 220.0,
+     "n": "B1 CAM / CAM02 DINING",
+     "r": "res://2d/cam/cam02_dining.png"
+    },
+    {
+     "x": 460.0,
+     "y": 80.0,
+     "w": 380.0,
+     "h": 180.0,
+     "n": "B1 CAM / CAM03 PARTY",
+     "r": "res://2d/cam/cam03_party.png"
+    },
+    {
+     "x": 640.0,
+     "y": 280.0,
+     "w": 200.0,
+     "h": 220.0,
+     "n": "B1 CAM / CAM04 BACKSTAGE",
+     "r": "res://2d/cam/cam04_backstage.png"
+    },
+    {
+     "x": 80.0,
+     "y": 524.0,
+     "w": 220.0,
+     "h": 192.0,
+     "n": "B1 CAM / CAM05 KITCHEN",
+     "r": "res://2d/cam/cam05_kitchen.png"
+    },
+    {
+     "x": 336.0,
+     "y": 524.0,
+     "w": 264.0,
+     "h": 192.0,
+     "n": "B1 CAM / CAM11 ARCADE",
+     "r": "res://2d/cam/cam11_arcade.png"
+    },
+    {
+     "x": 636.0,
+     "y": 524.0,
+     "w": 204.0,
+     "h": 192.0,
+     "n": "B1 CAM / CAM10 STORAGE",
+     "r": "res://2d/cam/cam10_storage.png"
+    },
+    {
+     "x": 156.0,
+     "y": 744.0,
+     "w": 192.0,
+     "h": 132.0,
+     "n": "B1 CAM / CAM06 WEST HALL",
+     "r": "res://2d/cam/cam06_west_hall.png"
+    },
+    {
+     "x": 572.0,
+     "y": 744.0,
+     "w": 192.0,
+     "h": 132.0,
+     "n": "B1 CAM / CAM08 EAST HALL",
+     "r": "res://2d/cam/cam08_east_hall.png"
+    },
+    {
+     "x": 156.0,
+     "y": 900.0,
+     "w": 192.0,
+     "h": 120.0,
+     "n": "B1 CAM / CAM07 WEST CORNER",
+     "r": "res://2d/cam/cam07_west_corner.png"
+    },
+    {
+     "x": 572.0,
+     "y": 900.0,
+     "w": 192.0,
+     "h": 120.0,
+     "n": "B1 CAM / CAM09 EAST CORNER",
+     "r": "res://2d/cam/cam09_east_corner.png"
+    }
+   ]
+  },
+  {
+   "f": "res://2d/ui/monitor/map_2f.png",
+   "n": "2F / MAP 2F",
+   "w": 920,
+   "h": 560,
+   "spots": [
+    {
+     "x": 293.5,
+     "y": 82.7,
+     "w": 69.0,
+     "h": 73.6,
+     "n": "2F / ELE",
+     "r": "",
+     "k": "F2_N01"
+    },
+    {
+     "x": 362.4,
+     "y": 62.0,
+     "w": 181.7,
+     "h": 138.0,
+     "n": "2F / LOBBY",
+     "r": "res://2d/f2/lobby.png",
+     "k": "F2_N02"
+    },
+    {
+     "x": 413.1,
+     "y": 200.0,
+     "w": 80.5,
+     "h": 216.2,
+     "n": "2F / HUB",
+     "r": "res://2d/f2/hub.png",
+     "k": "F2_N03"
+    },
+    {
+     "x": 349.8,
+     "y": 416.2,
+     "w": 207.0,
+     "h": 115.0,
+     "n": "2F / REST",
+     "r": "res://2d/f2/rest.png",
+     "k": "F2_N04"
+    },
+    {
+     "x": 52.0,
+     "y": 200.0,
+     "w": 257.6,
+     "h": 161.0,
+     "n": "2F / OFFW",
+     "r": "res://2d/f2/offw.png",
+     "k": "F2_N05"
+    },
+    {
+     "x": 309.6,
+     "y": 200.0,
+     "w": 103.5,
+     "h": 161.0,
+     "n": "2F / MGR",
+     "r": "res://2d/f2/mgr.png",
+     "k": "F2_N06"
+    },
+    {
+     "x": 134.8,
+     "y": 361.0,
+     "w": 278.3,
+     "h": 55.2,
+     "n": "2F / CORW",
+     "r": "res://2d/f2/corw.png",
+     "k": "F2_N07"
+    },
+    {
+     "x": 52.0,
+     "y": 361.0,
+     "w": 82.8,
+     "h": 105.8,
+     "n": "2F / STW",
+     "r": "res://2d/f2/stw.png",
+     "k": "F2_N08"
+    },
+    {
+     "x": 493.6,
+     "y": 200.0,
+     "w": 110.4,
+     "h": 161.0,
+     "n": "2F / FIX",
+     "r": "res://2d/f2/fix.png",
+     "k": "F2_N09"
+    },
+    {
+     "x": 604.0,
+     "y": 200.0,
+     "w": 174.8,
+     "h": 161.0,
+     "n": "2F / OFFE",
+     "r": "res://2d/f2/offe.png",
+     "k": "F2_N10"
+    },
+    {
+     "x": 493.6,
+     "y": 361.0,
+     "w": 285.2,
+     "h": 55.2,
+     "n": "2F / CORE",
+     "r": "res://2d/f2/core.png",
+     "k": "F2_N11"
+    },
+    {
+     "x": 778.8,
+     "y": 361.0,
+     "w": 82.8,
+     "h": 105.8,
+     "n": "2F / STE",
+     "r": "res://2d/f2/ste.png",
+     "k": "F2_N12"
+    }
+   ]
+  },
+  {
+   "f": "res://2d/ui/monitor/map_3f.png",
+   "n": "3F / MAP 3F",
+   "w": 1910,
+   "h": 1200,
+   "spots": [
+    {
+     "x": 293.5,
+     "y": 82.7,
+     "w": 69.0,
+     "h": 73.6,
+     "n": "3F / ELE",
+     "r": "",
+     "k": "F3_N01"
+    },
+    {
+     "x": 134.8,
+     "y": 62.0,
+     "w": 158.7,
+     "h": 138.0,
+     "n": "3F / DRAW",
+     "r": "",
+     "k": "F3_N02"
+    },
+    {
+     "x": 362.5,
+     "y": 62.0,
+     "w": 181.7,
+     "h": 138.0,
+     "n": "3F / LOBBY",
+     "r": "",
+     "k": "F3_N03"
+    },
+    {
+     "x": 544.2,
+     "y": 62.0,
+     "w": 138.0,
+     "h": 138.0,
+     "n": "3F / SCREEN",
+     "r": "",
+     "k": "F3_N04"
+    },
+    {
+     "x": 682.2,
+     "y": 62.0,
+     "w": 96.6,
+     "h": 138.0,
+     "n": "3F / ARCH",
+     "r": "",
+     "k": "F3_N05"
+    },
+    {
+     "x": 778.8,
+     "y": 62.0,
+     "w": 82.8,
+     "h": 138.0,
+     "n": "3F / PANTRY",
+     "r": "",
+     "k": "F3_N06"
+    },
+    {
+     "x": 52.0,
+     "y": 200.0,
+     "w": 310.5,
+     "h": 220.8,
+     "n": "3F / MODEL",
+     "r": "",
+     "k": "F3_N07"
+    },
+    {
+     "x": 362.5,
+     "y": 200.0,
+     "w": 181.7,
+     "h": 280.6,
+     "n": "3F / HUB",
+     "r": "",
+     "k": "F3_N08"
+    },
+    {
+     "x": 544.2,
+     "y": 200.0,
+     "w": 234.6,
+     "h": 220.8,
+     "n": "3F / CGI",
+     "r": "",
+     "k": "F3_N09"
+    },
+    {
+     "x": 778.8,
+     "y": 200.0,
+     "w": 82.8,
+     "h": 220.8,
+     "n": "3F / COOL",
+     "r": "",
+     "k": "F3_N10"
+    },
+    {
+     "x": 134.8,
+     "y": 420.8,
+     "w": 227.7,
+     "h": 59.8,
+     "n": "3F / CORW",
+     "r": "",
+     "k": "F3_N11"
+    },
+    {
+     "x": 544.2,
+     "y": 420.8,
+     "w": 234.6,
+     "h": 59.8,
+     "n": "3F / CORE",
+     "r": "",
+     "k": "F3_N12"
+    },
+    {
+     "x": 52.0,
+     "y": 420.8,
+     "w": 82.8,
+     "h": 105.8,
+     "n": "3F / STW",
+     "r": "",
+     "k": "F3_N13"
+    },
+    {
+     "x": 778.8,
+     "y": 420.8,
+     "w": 82.8,
+     "h": 105.8,
+     "n": "3F / STE",
+     "r": "",
+     "k": "F3_N14"
+    },
+    {
+     "x": 134.8,
+     "y": 480.6,
+     "w": 227.7,
+     "h": 133.4,
+     "n": "3F / CTRL",
+     "r": "",
+     "k": "F3_N15"
+    },
+    {
+     "x": 362.5,
+     "y": 480.6,
+     "w": 181.7,
+     "h": 133.4,
+     "n": "3F / EDIT",
+     "r": "",
+     "k": "F3_N16"
+    },
+    {
+     "x": 544.2,
+     "y": 480.6,
+     "w": 234.6,
+     "h": 133.4,
+     "n": "3F / STORE",
+     "r": "",
+     "k": "F3_N17"
+    },
+    {
+     "x": 134.8,
+     "y": 614.0,
+     "w": 227.7,
+     "h": 133.4,
+     "n": "3F / BOOTH",
+     "r": "",
+     "k": "F3_N18"
+    },
+    {
+     "x": 362.5,
+     "y": 614.0,
+     "w": 181.7,
+     "h": 133.4,
+     "n": "3F / MIX",
+     "r": "",
+     "k": "F3_N19"
+    },
+    {
+     "x": 544.2,
+     "y": 614.0,
+     "w": 234.6,
+     "h": 133.4,
+     "n": "3F / SEED",
+     "r": "",
+     "k": "F3_N20"
+    },
+    {
+     "x": 861.6,
+     "y": 62.0,
+     "w": 133.4,
+     "h": 418.6,
+     "n": "3F / ATRIUM",
+     "r": "",
+     "k": "F3_N21"
+    },
+    {
+     "x": 995.0,
+     "y": 62.0,
+     "w": 851.0,
+     "h": 138.0,
+     "n": "3F / DOCK",
+     "r": "",
+     "k": "F3_N22"
+    },
+    {
+     "x": 995.0,
+     "y": 200.0,
+     "w": 80.5,
+     "h": 782.0,
+     "n": "3F / PASS",
+     "r": "",
+     "k": "F3_N23"
+    },
+    {
+     "x": 1075.5,
+     "y": 200.0,
+     "w": 356.5,
+     "h": 368.0,
+     "n": "3F / FARM",
+     "r": "",
+     "k": "F3_N24"
+    },
+    {
+     "x": 1432.0,
+     "y": 200.0,
+     "w": 414.0,
+     "h": 184.0,
+     "n": "3F / UPS",
+     "r": "",
+     "k": "F3_N25"
+    },
+    {
+     "x": 1432.0,
+     "y": 384.0,
+     "w": 414.0,
+     "h": 184.0,
+     "n": "3F / CHILL",
+     "r": "",
+     "k": "F3_N26"
+    },
+    {
+     "x": 1075.5,
+     "y": 568.0,
+     "w": 540.5,
+     "h": 414.0,
+     "n": "3F / MOCAP",
+     "r": "",
+     "k": "F3_N27"
+    },
+    {
+     "x": 1616.0,
+     "y": 568.0,
+     "w": 230.0,
+     "h": 207.0,
+     "n": "3F / MOCAPC",
+     "r": "",
+     "k": "F3_N28"
+    },
+    {
+     "x": 1616.0,
+     "y": 775.0,
+     "w": 230.0,
+     "h": 207.0,
+     "n": "3F / PROP",
+     "r": "",
+     "k": "F3_N29"
+    },
+    {
+     "x": 995.0,
+     "y": 982.0,
+     "w": 138.0,
+     "h": 138.0,
+     "n": "3F / WFIX",
+     "r": "res://2d/f3/wolf_fix.png",
+     "k": "F3_N30"
+    },
+    {
+     "x": 1133.0,
+     "y": 982.0,
+     "w": 345.0,
+     "h": 138.0,
+     "n": "3F / SCULPT",
+     "r": "",
+     "k": "F3_N31"
+    },
+    {
+     "x": 1478.0,
+     "y": 982.0,
+     "w": 368.0,
+     "h": 138.0,
+     "n": "3F / PAINT",
+     "r": "",
+     "k": "F3_N32"
+    }
+   ]
+  },
+  {
+   "f": "res://2d/ui/monitor/map_4f.png",
+   "n": "4F / MAP 4F",
+   "w": 960,
+   "h": 760,
+   "spots": [
+    {
+     "x": 52.0,
+     "y": 62.0,
+     "w": 241.5,
+     "h": 138.0,
+     "n": "4F / AIR",
+     "r": "res://2d/f4/room/air.png",
+     "k": "F4_R_AIR"
+    },
+    {
+     "x": 293.5,
+     "y": 82.7,
+     "w": 69.0,
+     "h": 73.6,
+     "n": "4F / ELE",
+     "r": "res://2d/f4/room/ele.png",
+     "k": "F4_R_ELE"
+    },
+    {
+     "x": 362.5,
+     "y": 62.0,
+     "w": 181.7,
+     "h": 138.0,
+     "n": "4F / LOBBY",
+     "r": "res://2d/f4/room/lobby.png",
+     "k": "F4_R_LOBBY"
+    },
+    {
+     "x": 544.2,
+     "y": 62.0,
+     "w": 138.0,
+     "h": 138.0,
+     "n": "4F / HYPO",
+     "r": "res://2d/f4/room/hypo.png",
+     "k": "F4_R_HYPO"
+    },
+    {
+     "x": 682.2,
+     "y": 62.0,
+     "w": 179.4,
+     "h": 138.0,
+     "n": "4F / STAGE",
+     "r": "res://2d/f4/room/stage.png",
+     "k": "F4_R_STAGE"
+    },
+    {
+     "x": 52.0,
+     "y": 200.0,
+     "w": 310.5,
+     "h": 73.6,
+     "n": "4F / CORN W",
+     "r": "res://2d/f4/room/corn_w.png",
+     "k": "F4_R_CORN_W"
+    },
+    {
+     "x": 362.5,
+     "y": 200.0,
+     "w": 181.7,
+     "h": 73.6,
+     "n": "4F / CORN C",
+     "r": "res://2d/f4/room/corn_c.png",
+     "k": "F4_R_CORN_C"
+    },
+    {
+     "x": 544.2,
+     "y": 200.0,
+     "w": 317.4,
+     "h": 73.6,
+     "n": "4F / CORN E",
+     "r": "res://2d/f4/room/corn_e.png",
+     "k": "F4_R_CORN_E"
+    },
+    {
+     "x": 52.0,
+     "y": 273.6,
+     "w": 241.5,
+     "h": 147.2,
+     "n": "4F / RACK1",
+     "r": "res://2d/f4/room/rack1.png",
+     "k": "F4_R_RACK1"
+    },
+    {
+     "x": 293.5,
+     "y": 273.6,
+     "w": 250.7,
+     "h": 147.2,
+     "n": "4F / RACK2",
+     "r": "res://2d/f4/room/rack2.png",
+     "k": "F4_R_RACK2"
+    },
+    {
+     "x": 544.2,
+     "y": 273.6,
+     "w": 138.0,
+     "h": 147.2,
+     "n": "4F / RACK3",
+     "r": "res://2d/f4/room/rack3.png",
+     "k": "F4_R_RACK3"
+    },
+    {
+     "x": 682.2,
+     "y": 273.6,
+     "w": 179.4,
+     "h": 147.2,
+     "n": "4F / RACK4",
+     "r": "res://2d/f4/room/rack4.png",
+     "k": "F4_R_RACK4"
+    },
+    {
+     "x": 134.8,
+     "y": 420.8,
+     "w": 227.7,
+     "h": 73.6,
+     "n": "4F / CORM W",
+     "r": "res://2d/f4/room/corm_w.png",
+     "k": "F4_R_CORM_W"
+    },
+    {
+     "x": 362.5,
+     "y": 420.8,
+     "w": 181.7,
+     "h": 73.6,
+     "n": "4F / CORM C",
+     "r": "res://2d/f4/room/corm_c.png",
+     "k": "F4_R_CORM_C"
+    },
+    {
+     "x": 544.2,
+     "y": 420.8,
+     "w": 234.6,
+     "h": 73.6,
+     "n": "4F / CORM E",
+     "r": "res://2d/f4/room/corm_e.png",
+     "k": "F4_R_CORM_E"
+    },
+    {
+     "x": 52.0,
+     "y": 420.8,
+     "w": 82.8,
+     "h": 105.8,
+     "n": "4F / STW",
+     "r": "res://2d/f4/room/stw.png",
+     "k": "F4_R_STW"
+    },
+    {
+     "x": 778.8,
+     "y": 420.8,
+     "w": 82.8,
+     "h": 105.8,
+     "n": "4F / STE",
+     "r": "res://2d/f4/room/ste.png",
+     "k": "F4_R_STE"
+    },
+    {
+     "x": 134.8,
+     "y": 494.4,
+     "w": 158.7,
+     "h": 147.2,
+     "n": "4F / CELL1",
+     "r": "res://2d/f4/room/cell1.png",
+     "k": "F4_R_CELL1"
+    },
+    {
+     "x": 293.5,
+     "y": 494.4,
+     "w": 250.7,
+     "h": 147.2,
+     "n": "4F / CELL2",
+     "r": "res://2d/f4/room/cell2.png",
+     "k": "F4_R_CELL2"
+    },
+    {
+     "x": 544.2,
+     "y": 494.4,
+     "w": 138.0,
+     "h": 147.2,
+     "n": "4F / CELL3",
+     "r": "res://2d/f4/room/cell3.png",
+     "k": "F4_R_CELL3"
+    },
+    {
+     "x": 682.2,
+     "y": 494.4,
+     "w": 96.6,
+     "h": 147.2,
+     "n": "4F / CELL4",
+     "r": "res://2d/f4/room/cell4.png",
+     "k": "F4_R_CELL4"
+    }
+   ]
+  },
+  {
+   "f": "res://2d/ui/monitor/map_5f.png",
+   "n": "5F / MAP 5F",
+   "w": 960,
+   "h": 760,
+   "spots": [
+    {
+     "x": 52.0,
+     "y": 62.0,
+     "w": 241.5,
+     "h": 138.0,
+     "n": "5F / WASH",
+     "r": "res://2d/f5/room/wash.png",
+     "k": "F5_R_WASH"
+    },
+    {
+     "x": 293.5,
+     "y": 82.7,
+     "w": 69.0,
+     "h": 73.6,
+     "n": "5F / ELE",
+     "r": "res://2d/f5/room/ele.png",
+     "k": "F5_R_ELE"
+    },
+    {
+     "x": 362.5,
+     "y": 62.0,
+     "w": 181.7,
+     "h": 138.0,
+     "n": "5F / LOBBY",
+     "r": "res://2d/f5/room/lobby.png",
+     "k": "F5_R_LOBBY"
+    },
+    {
+     "x": 544.2,
+     "y": 62.0,
+     "w": 138.0,
+     "h": 138.0,
+     "n": "5F / MESS",
+     "r": "res://2d/f5/room/mess.png",
+     "k": "F5_R_MESS"
+    },
+    {
+     "x": 682.2,
+     "y": 62.0,
+     "w": 179.4,
+     "h": 138.0,
+     "n": "5F / REC",
+     "r": "res://2d/f5/room/rec.png",
+     "k": "F5_R_REC"
+    },
+    {
+     "x": 52.0,
+     "y": 200.0,
+     "w": 82.8,
+     "h": 294.4,
+     "n": "5F / STW",
+     "r": "res://2d/f5/room/stw.png",
+     "k": "F5_R_STW"
+    },
+    {
+     "x": 778.8,
+     "y": 200.0,
+     "w": 82.8,
+     "h": 294.4,
+     "n": "5F / STE",
+     "r": "res://2d/f5/room/ste.png",
+     "k": "F5_R_STE"
+    },
+    {
+     "x": 134.8,
+     "y": 200.0,
+     "w": 227.7,
+     "h": 73.6,
+     "n": "5F / CORN W",
+     "r": "res://2d/f5/room/corn_w.png",
+     "k": "F5_R_CORN_W"
+    },
+    {
+     "x": 362.5,
+     "y": 200.0,
+     "w": 181.7,
+     "h": 73.6,
+     "n": "5F / CORN C",
+     "r": "res://2d/f5/room/corn_c.png",
+     "k": "F5_R_CORN_C"
+    },
+    {
+     "x": 544.2,
+     "y": 200.0,
+     "w": 234.6,
+     "h": 73.6,
+     "n": "5F / CORN E",
+     "r": "res://2d/f5/room/corn_e.png",
+     "k": "F5_R_CORN_E"
+    },
+    {
+     "x": 134.8,
+     "y": 273.6,
+     "w": 158.7,
+     "h": 147.2,
+     "n": "5F / D01",
+     "r": "res://2d/f5/room/d01.png",
+     "k": "F5_R_D01"
+    },
+    {
+     "x": 293.5,
+     "y": 273.6,
+     "w": 250.7,
+     "h": 147.2,
+     "n": "5F / D02",
+     "r": "res://2d/f5/room/d02.png",
+     "k": "F5_R_D02"
+    },
+    {
+     "x": 544.2,
+     "y": 273.6,
+     "w": 138.0,
+     "h": 147.2,
+     "n": "5F / D03",
+     "r": "res://2d/f5/room/d03.png",
+     "k": "F5_R_D03"
+    },
+    {
+     "x": 682.2,
+     "y": 273.6,
+     "w": 96.6,
+     "h": 147.2,
+     "n": "5F / D04",
+     "r": "res://2d/f5/room/d04.png",
+     "k": "F5_R_D04"
+    },
+    {
+     "x": 134.8,
+     "y": 420.8,
+     "w": 227.7,
+     "h": 73.6,
+     "n": "5F / CORM W",
+     "r": "res://2d/f5/room/corm_w.png",
+     "k": "F5_R_CORM_W"
+    },
+    {
+     "x": 362.5,
+     "y": 420.8,
+     "w": 181.7,
+     "h": 73.6,
+     "n": "5F / CORM C",
+     "r": "res://2d/f5/room/corm_c.png",
+     "k": "F5_R_CORM_C"
+    },
+    {
+     "x": 544.2,
+     "y": 420.8,
+     "w": 234.6,
+     "h": 73.6,
+     "n": "5F / CORM E",
+     "r": "res://2d/f5/room/corm_e.png",
+     "k": "F5_R_CORM_E"
+    },
+    {
+     "x": 134.8,
+     "y": 494.4,
+     "w": 158.7,
+     "h": 147.2,
+     "n": "5F / DREAM",
+     "r": "res://2d/f5/room/dream.png",
+     "k": "F5_R_DREAM"
+    },
+    {
+     "x": 293.5,
+     "y": 494.4,
+     "w": 250.7,
+     "h": 147.2,
+     "n": "5F / CINE",
+     "r": "res://2d/f5/room/cine.png",
+     "k": "F5_R_CINE"
+    },
+    {
+     "x": 544.2,
+     "y": 494.4,
+     "w": 138.0,
+     "h": 147.2,
+     "n": "5F / BATH",
+     "r": "res://2d/f5/room/bath.png",
+     "k": "F5_R_BATH"
+    },
+    {
+     "x": 682.2,
+     "y": 494.4,
+     "w": 96.6,
+     "h": 147.2,
+     "n": "5F / DRY",
+     "r": "res://2d/f5/room/dry.png",
+     "k": "F5_R_DRY"
+    }
+   ]
+  },
+  {
+   "f": "res://2d/ui/monitor/map_6f.png",
+   "n": "6F / MAP 6F",
+   "w": 960,
+   "h": 560,
+   "spots": [
+    {
+     "x": 52.0,
+     "y": 62.0,
+     "w": 82.8,
+     "h": 138.0,
+     "n": "6F / STW",
+     "r": "res://2d/f6/room/stw.png",
+     "k": "F6_R_STW"
+    },
+    {
+     "x": 134.8,
+     "y": 62.0,
+     "w": 158.7,
+     "h": 138.0,
+     "n": "6F / TEA",
+     "r": "res://2d/f6/room/tea.png",
+     "k": "F6_R_TEA"
+    },
+    {
+     "x": 293.5,
+     "y": 82.7,
+     "w": 69.0,
+     "h": 73.6,
+     "n": "6F / ELE",
+     "r": "res://2d/f6/room/ele.png",
+     "k": "F6_R_ELE"
+    },
+    {
+     "x": 362.5,
+     "y": 62.0,
+     "w": 181.7,
+     "h": 138.0,
+     "n": "6F / LOBBY",
+     "r": "res://2d/f6/room/lobby.png",
+     "k": "F6_R_LOBBY"
+    },
+    {
+     "x": 544.2,
+     "y": 62.0,
+     "w": 234.6,
+     "h": 138.0,
+     "n": "6F / BOARD",
+     "r": "res://2d/f6/room/board.png",
+     "k": "F6_R_BOARD"
+    },
+    {
+     "x": 778.8,
+     "y": 62.0,
+     "w": 82.8,
+     "h": 138.0,
+     "n": "6F / STE",
+     "r": "res://2d/f6/room/ste.png",
+     "k": "F6_R_STE"
+    },
+    {
+     "x": 52.0,
+     "y": 200.0,
+     "w": 310.5,
+     "h": 73.6,
+     "n": "6F / CORW",
+     "r": "res://2d/f6/room/corw.png",
+     "k": "F6_R_CORW"
+    },
+    {
+     "x": 362.5,
+     "y": 200.0,
+     "w": 181.7,
+     "h": 73.6,
+     "n": "6F / CORC",
+     "r": "res://2d/f6/room/corc.png",
+     "k": "F6_R_CORC"
+    },
+    {
+     "x": 544.2,
+     "y": 200.0,
+     "w": 317.4,
+     "h": 73.6,
+     "n": "6F / CORE",
+     "r": "res://2d/f6/room/core.png",
+     "k": "F6_R_CORE"
+    },
+    {
+     "x": 52.0,
+     "y": 273.6,
+     "w": 241.5,
+     "h": 184.0,
+     "n": "6F / CEO",
+     "r": "res://2d/f6/room/ceo.png",
+     "k": "F6_R_CEO"
+    },
+    {
+     "x": 293.5,
+     "y": 273.6,
+     "w": 250.7,
+     "h": 184.0,
+     "n": "6F / CHIEF",
+     "r": "res://2d/f6/room/chief.png",
+     "k": "F6_R_CHIEF"
+    },
+    {
+     "x": 544.2,
+     "y": 273.6,
+     "w": 234.6,
+     "h": 184.0,
+     "n": "6F / FOUNDER",
+     "r": "res://2d/f6/room/founder.png",
+     "k": "F6_R_FOUNDER"
+    },
+    {
+     "x": 778.8,
+     "y": 273.6,
+     "w": 82.8,
+     "h": 184.0,
+     "n": "6F / ARCH",
+     "r": "res://2d/f6/room/arch.png",
+     "k": "F6_R_ARCH"
+    }
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "f": "res://2d/dream/room/cam01_stage.png",
+   "n": "DREAM / CAM01 STAGE"
+  },
+  {
+   "f": "res://2d/dream/room/cam02_dining.png",
+   "n": "DREAM / CAM02 DINING"
+  },
+  {
+   "f": "res://2d/dream/room/cam03_party.png",
+   "n": "DREAM / CAM03 PARTY"
+  },
+  {
+   "f": "res://2d/dream/room/cam04_backstage.png",
+   "n": "DREAM / CAM04 BACKSTAGE"
+  },
+  {
+   "f": "res://2d/dream/room/cam05_kitchen.png",
+   "n": "DREAM / CAM05 KITCHEN"
+  },
+  {
+   "f": "res://2d/dream/room/cam06_west_hall.png",
+   "n": "DREAM / CAM06 WEST HALL"
+  },
+  {
+   "f": "res://2d/dream/room/cam07_west_corner.png",
+   "n": "DREAM / CAM07 WEST CORNER"
+  },
+  {
+   "f": "res://2d/dream/room/cam08_east_hall.png",
+   "n": "DREAM / CAM08 EAST HALL"
+  },
+  {
+   "f": "res://2d/dream/room/cam09_east_corner.png",
+   "n": "DREAM / CAM09 EAST CORNER"
+  },
+  {
+   "f": "res://2d/dream/room/cam10_storage.png",
+   "n": "DREAM / CAM10 STORAGE"
+  },
+  {
+   "f": "res://2d/dream/room/cam11_arcade.png",
+   "n": "DREAM / CAM11 ARCADE"
+  },
+  {
+   "f": "res://2d/dream/room/cam12_vent_nw.png",
+   "n": "DREAM / CAM12 VENT NW"
+  },
+  {
+   "f": "res://2d/dream/room/cam13_vent_ne.png",
+   "n": "DREAM / CAM13 VENT NE"
+  },
+  {
+   "f": "res://2d/dream/room/cam14_vent_sw.png",
+   "n": "DREAM / CAM14 VENT SW"
+  },
+  {
+   "f": "res://2d/dream/room/cam15_vent_se.png",
+   "n": "DREAM / CAM15 VENT SE"
+  },
+  {
+   "f": "res://2d/dream/room/cam16_vent_n_stage.png",
+   "n": "DREAM / CAM16 VENT N STAGE"
+  },
+  {
+   "f": "res://2d/dream/room/cam17_vent_n_party.png",
+   "n": "DREAM / CAM17 VENT N PARTY"
+  },
+  {
+   "f": "res://2d/cam/cam01_stage.png",
+   "n": "B1 CAM / CAM01 STAGE"
+  },
+  {
+   "f": "res://2d/cam/cam02_dining.png",
+   "n": "B1 CAM / CAM02 DINING"
+  },
+  {
+   "f": "res://2d/cam/cam03_party.png",
+   "n": "B1 CAM / CAM03 PARTY"
+  },
+  {
+   "f": "res://2d/cam/cam04_backstage.png",
+   "n": "B1 CAM / CAM04 BACKSTAGE"
+  },
+  {
+   "f": "res://2d/cam/cam05_kitchen.png",
+   "n": "B1 CAM / CAM05 KITCHEN"
+  },
+  {
+   "f": "res://2d/cam/cam11_arcade.png",
+   "n": "B1 CAM / CAM11 ARCADE"
+  },
+  {
+   "f": "res://2d/cam/cam10_storage.png",
+   "n": "B1 CAM / CAM10 STORAGE"
+  },
+  {
+   "f": "res://2d/cam/cam06_west_hall.png",
+   "n": "B1 CAM / CAM06 WEST HALL"
+  },
+  {
+   "f": "res://2d/cam/cam08_east_hall.png",
+   "n": "B1 CAM / CAM08 EAST HALL"
+  },
+  {
+   "f": "res://2d/cam/cam07_west_corner.png",
+   "n": "B1 CAM / CAM07 WEST CORNER"
+  },
+  {
+   "f": "res://2d/cam/cam09_east_corner.png",
+   "n": "B1 CAM / CAM09 EAST CORNER"
+  },
+  {
+   "f": "res://2d/cam/cam12_vent_nw.png",
+   "n": "B1 VENT / CAM12 VENT NW"
+  },
+  {
+   "f": "res://2d/cam/cam13_vent_ne.png",
+   "n": "B1 VENT / CAM13 VENT NE"
+  },
+  {
+   "f": "res://2d/cam/cam14_vent_sw.png",
+   "n": "B1 VENT / CAM14 VENT SW"
+  },
+  {
+   "f": "res://2d/cam/cam15_vent_se.png",
+   "n": "B1 VENT / CAM15 VENT SE"
+  },
+  {
+   "f": "res://2d/f2/lobby.png",
+   "n": "2F / LOBBY"
+  },
+  {
+   "f": "res://2d/f2/hub.png",
+   "n": "2F / HUB"
+  },
+  {
+   "f": "res://2d/f2/rest.png",
+   "n": "2F / REST"
+  },
+  {
+   "f": "res://2d/f2/offw.png",
+   "n": "2F / OFFW"
+  },
+  {
+   "f": "res://2d/f2/mgr.png",
+   "n": "2F / MGR"
+  },
+  {
+   "f": "res://2d/f2/corw.png",
+   "n": "2F / CORW"
+  },
+  {
+   "f": "res://2d/f2/stw.png",
+   "n": "2F / STW"
+  },
+  {
+   "f": "res://2d/f2/fix.png",
+   "n": "2F / FIX"
+  },
+  {
+   "f": "res://2d/f2/offe.png",
+   "n": "2F / OFFE"
+  },
+  {
+   "f": "res://2d/f2/core.png",
+   "n": "2F / CORE"
+  },
+  {
+   "f": "res://2d/f2/ste.png",
+   "n": "2F / STE"
+  },
+  {
+   "f": "res://2d/f3/wolf_fix.png",
+   "n": "3F / WFIX"
+  },
+  {
+   "f": "res://2d/f4/room/air.png",
+   "n": "4F / AIR"
+  },
+  {
+   "f": "res://2d/f4/room/ele.png",
+   "n": "4F / ELE"
+  },
+  {
+   "f": "res://2d/f4/room/lobby.png",
+   "n": "4F / LOBBY"
+  },
+  {
+   "f": "res://2d/f4/room/hypo.png",
+   "n": "4F / HYPO"
+  },
+  {
+   "f": "res://2d/f4/room/stage.png",
+   "n": "4F / STAGE"
+  },
+  {
+   "f": "res://2d/f4/room/corn_w.png",
+   "n": "4F / CORN W"
+  },
+  {
+   "f": "res://2d/f4/room/corn_c.png",
+   "n": "4F / CORN C"
+  },
+  {
+   "f": "res://2d/f4/room/corn_e.png",
+   "n": "4F / CORN E"
+  },
+  {
+   "f": "res://2d/f4/room/rack1.png",
+   "n": "4F / RACK1"
+  },
+  {
+   "f": "res://2d/f4/room/rack2.png",
+   "n": "4F / RACK2"
+  },
+  {
+   "f": "res://2d/f4/room/rack3.png",
+   "n": "4F / RACK3"
+  },
+  {
+   "f": "res://2d/f4/room/rack4.png",
+   "n": "4F / RACK4"
+  },
+  {
+   "f": "res://2d/f4/room/corm_w.png",
+   "n": "4F / CORM W"
+  },
+  {
+   "f": "res://2d/f4/room/corm_c.png",
+   "n": "4F / CORM C"
+  },
+  {
+   "f": "res://2d/f4/room/corm_e.png",
+   "n": "4F / CORM E"
+  },
+  {
+   "f": "res://2d/f4/room/stw.png",
+   "n": "4F / STW"
+  },
+  {
+   "f": "res://2d/f4/room/ste.png",
+   "n": "4F / STE"
+  },
+  {
+   "f": "res://2d/f4/room/cell1.png",
+   "n": "4F / CELL1"
+  },
+  {
+   "f": "res://2d/f4/room/cell2.png",
+   "n": "4F / CELL2"
+  },
+  {
+   "f": "res://2d/f4/room/cell3.png",
+   "n": "4F / CELL3"
+  },
+  {
+   "f": "res://2d/f4/room/cell4.png",
+   "n": "4F / CELL4"
+  },
+  {
+   "f": "res://2d/f5/room/wash.png",
+   "n": "5F / WASH"
+  },
+  {
+   "f": "res://2d/f5/room/ele.png",
+   "n": "5F / ELE"
+  },
+  {
+   "f": "res://2d/f5/room/lobby.png",
+   "n": "5F / LOBBY"
+  },
+  {
+   "f": "res://2d/f5/room/mess.png",
+   "n": "5F / MESS"
+  },
+  {
+   "f": "res://2d/f5/room/rec.png",
+   "n": "5F / REC"
+  },
+  {
+   "f": "res://2d/f5/room/stw.png",
+   "n": "5F / STW"
+  },
+  {
+   "f": "res://2d/f5/room/ste.png",
+   "n": "5F / STE"
+  },
+  {
+   "f": "res://2d/f5/room/corn_w.png",
+   "n": "5F / CORN W"
+  },
+  {
+   "f": "res://2d/f5/room/corn_c.png",
+   "n": "5F / CORN C"
+  },
+  {
+   "f": "res://2d/f5/room/corn_e.png",
+   "n": "5F / CORN E"
+  },
+  {
+   "f": "res://2d/f5/room/d01.png",
+   "n": "5F / D01"
+  },
+  {
+   "f": "res://2d/f5/room/d02.png",
+   "n": "5F / D02"
+  },
+  {
+   "f": "res://2d/f5/room/d03.png",
+   "n": "5F / D03"
+  },
+  {
+   "f": "res://2d/f5/room/d04.png",
+   "n": "5F / D04"
+  },
+  {
+   "f": "res://2d/f5/room/corm_w.png",
+   "n": "5F / CORM W"
+  },
+  {
+   "f": "res://2d/f5/room/corm_c.png",
+   "n": "5F / CORM C"
+  },
+  {
+   "f": "res://2d/f5/room/corm_e.png",
+   "n": "5F / CORM E"
+  },
+  {
+   "f": "res://2d/f5/room/dream.png",
+   "n": "5F / DREAM"
+  },
+  {
+   "f": "res://2d/f5/room/cine.png",
+   "n": "5F / CINE"
+  },
+  {
+   "f": "res://2d/f5/room/bath.png",
+   "n": "5F / BATH"
+  },
+  {
+   "f": "res://2d/f5/room/dry.png",
+   "n": "5F / DRY"
+  },
+  {
+   "f": "res://2d/f6/room/stw.png",
+   "n": "6F / STW"
+  },
+  {
+   "f": "res://2d/f6/room/tea.png",
+   "n": "6F / TEA"
+  },
+  {
+   "f": "res://2d/f6/room/ele.png",
+   "n": "6F / ELE"
+  },
+  {
+   "f": "res://2d/f6/room/lobby.png",
+   "n": "6F / LOBBY"
+  },
+  {
+   "f": "res://2d/f6/room/board.png",
+   "n": "6F / BOARD"
+  },
+  {
+   "f": "res://2d/f6/room/ste.png",
+   "n": "6F / STE"
+  },
+  {
+   "f": "res://2d/f6/room/corw.png",
+   "n": "6F / CORW"
+  },
+  {
+   "f": "res://2d/f6/room/corc.png",
+   "n": "6F / CORC"
+  },
+  {
+   "f": "res://2d/f6/room/core.png",
+   "n": "6F / CORE"
+  },
+  {
+   "f": "res://2d/f6/room/ceo.png",
+   "n": "6F / CEO"
+  },
+  {
+   "f": "res://2d/f6/room/chief.png",
+   "n": "6F / CHIEF"
+  },
+  {
+   "f": "res://2d/f6/room/founder.png",
+   "n": "6F / FOUNDER"
+  },
+  {
+   "f": "res://2d/f6/room/arch.png",
+   "n": "6F / ARCH"
+  },
+  {
+   "f": "res://2d/office/room.png",
+   "n": "B1 OFFICE / DUTY ROOM"
+  },
+  {
+   "f": "res://2d/home/room.png",
+   "n": "HOME / DORM"
+  }
+ ],
+ "back": [
+  {
+   "f": "res://back_stage_about/back_stage_img/1.jpg",
+   "n": "1"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/2.png",
+   "n": "2"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/3.png",
+   "n": "3"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/4.png",
+   "n": "4"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/5.png",
+   "n": "5"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/6.png",
+   "n": "6"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/7.png",
+   "n": "7"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/8.png",
+   "n": "8"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/9.png",
+   "n": "9"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/10.png",
+   "n": "10"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/11.png",
+   "n": "11"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/12.png",
+   "n": "12"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/13.png",
+   "n": "13"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/14.png",
+   "n": "14"
+  },
+  {
+   "f": "res://back_stage_about/back_stage_img/15.png",
+   "n": "15"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b0gr6kmt5isfl"]
+
+[ext_resource type="Script" uid="uid://po3adrwnfw30" path="res://code/boss/boss_fight.gd" id="1_boss"]
+
+[node name="AgentBoss" type="Node2D" unique_id=2079151641]
+script = ExtResource("1_boss")

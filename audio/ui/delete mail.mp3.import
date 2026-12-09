@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bkecaaqpnambd"
+path="res://.godot/imported/delete mail.mp3-bc29eb7800d9b4e8cc6a577a52fc9b19.mp3str"
+
+[deps]
+
+source_file="res://audio/ui/delete mail.mp3"
+dest_files=["res://.godot/imported/delete mail.mp3-bc29eb7800d9b4e8cc6a577a52fc9b19.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

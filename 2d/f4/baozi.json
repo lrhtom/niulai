@@ -1,0 +1,98 @@
+{
+ "pano_ppd": 8.0,
+ "clips": {
+  "idle": {
+   "png": "res://2d/f4/baozi_idle.png",
+   "hframes": 6,
+   "vframes": 4,
+   "yaws": [
+    0,
+    45,
+    90,
+    180
+   ],
+   "cell": [
+    380,
+    470
+   ],
+   "anchor": [
+    190.0,
+    431.8
+   ],
+   "vfov": 40.0,
+   "dist": 3.0,
+   "sheet": [
+    2280,
+    1880
+   ],
+   "bbox": [
+    95,
+    25,
+    2181,
+    1853
+   ]
+  },
+  "shock": {
+   "png": "res://2d/f4/baozi_shock.png",
+   "hframes": 4,
+   "vframes": 4,
+   "yaws": [
+    0,
+    45,
+    90,
+    180
+   ],
+   "cell": [
+    380,
+    470
+   ],
+   "anchor": [
+    190.0,
+    431.8
+   ],
+   "vfov": 40.0,
+   "dist": 3.0,
+   "sheet": [
+    1520,
+    1880
+   ],
+   "bbox": [
+    97,
+    24,
+    1421,
+    1853
+   ]
+  },
+  "walk": {
+   "png": "res://2d/f4/baozi_walk.png",
+   "hframes": 6,
+   "vframes": 4,
+   "yaws": [
+    0,
+    45,
+    90,
+    180
+   ],
+   "cell": [
+    380,
+    470
+   ],
+   "anchor": [
+    190.0,
+    431.8
+   ],
+   "vfov": 40.0,
+   "dist": 3.0,
+   "sheet": [
+    2280,
+    1880
+   ],
+   "bbox": [
+    107,
+    16,
+    2177,
+    1866
+   ]
+  }
+ }
+}

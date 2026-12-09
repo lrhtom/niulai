@@ -1,0 +1,651 @@
+[gd_scene format=3 uid="uid://cusnight00001"]
+
+[ext_resource type="Script" uid="uid://bqn0fh6k7ucxk" path="res://code/custom_night.gd" id="1_cn"]
+[ext_resource type="Texture2D" uid="uid://sa5de1d3p3ca" path="res://2d/screen/custom_night.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://b5rqe8ov6ungl" path="res://2d/ui/button/cn_minus_normal.png" id="3_mn"]
+[ext_resource type="Texture2D" uid="uid://b5o2n3vbim3ey" path="res://2d/ui/button/cn_minus_hover.png" id="4_mh"]
+[ext_resource type="Texture2D" uid="uid://ciwko7vlbde0j" path="res://2d/ui/button/cn_plus_normal.png" id="5_pn"]
+[ext_resource type="Texture2D" uid="uid://cx5axu7v2yw4r" path="res://2d/ui/button/cn_plus_hover.png" id="6_ph"]
+[ext_resource type="Texture2D" uid="uid://bysf8ajk7egy0" path="res://2d/ui/button/cn_back_normal.png" id="7_bn"]
+[ext_resource type="Texture2D" uid="uid://ckmhimfo03tgn" path="res://2d/ui/button/cn_back_hover.png" id="8_bh"]
+[ext_resource type="Texture2D" uid="uid://66rsm0hxes7s" path="res://2d/ui/button/cn_start_normal.png" id="9_sn"]
+[ext_resource type="Texture2D" uid="uid://damp01qhttgto" path="res://2d/ui/button/cn_start_hover.png" id="10_sh"]
+[ext_resource type="FontFile" uid="uid://rxvdxdcvp7s4" path="res://2d/ui/font/term5x7.fnt" id="11_ft"]
+[ext_resource type="Texture2D" uid="uid://bm1i7xdwgk1sd" path="res://2d/ui/button/cn_all20_normal.png" id="12_an"]
+[ext_resource type="Texture2D" uid="uid://b10dxqoqsr5x7" path="res://2d/ui/button/cn_all20_hover.png" id="13_ah"]
+[ext_resource type="Texture2D" uid="uid://cltacw5w030s0" path="res://2d/ui/button/hp_next_hover.png" id="a_nh"]
+[ext_resource type="Texture2D" uid="uid://cr1dp1ylck03a" path="res://2d/ui/button/hp_next_normal.png" id="a_nn"]
+[ext_resource type="Texture2D" uid="uid://c6swr6pj08kko" path="res://2d/ui/button/hp_prev_hover.png" id="a_ph"]
+[ext_resource type="Texture2D" uid="uid://c2pqqmoju1i8v" path="res://2d/ui/button/hp_prev_normal.png" id="a_pn"]
+[ext_resource type="Script" uid="uid://dchxgcwmjkh8h" path="res://code/black_in_out.gd" id="bio_script"]
+[ext_resource type="Texture2D" uid="uid://qg5bv2ud31qp" path="res://2d/fx/light/torch_off.png" id="bio_tex"]
+[ext_resource type="Texture2D" uid="uid://5fvifkrnsdh8" path="res://2d/ui/portrait/cats.png" id="p_cats"]
+[ext_resource type="Texture2D" uid="uid://cbabi1wh5wiby" path="res://2d/ui/portrait/cow.png" id="p_cow"]
+[ext_resource type="Texture2D" uid="uid://cvelxh30ywjel" path="res://2d/ui/portrait/niulai.png" id="p_niulai"]
+[ext_resource type="Texture2D" uid="uid://bi4o1m60i5xpm" path="res://2d/ui/portrait/snack.png" id="p_snack"]
+[ext_resource type="Texture2D" uid="uid://b7ga1hb24lb0c" path="res://2d/ui/portrait/wolf.png" id="p_wolf"]
+[ext_resource type="Texture2D" path="res://2d/ui/portrait/papa.png" id="p_papa"]
+[ext_resource type="Texture2D" path="res://2d/ui/portrait/unknown.png" id="p_unknown"]
+
+[sub_resource type="StyleBoxFlat" id="sb_perk"]
+content_margin_left = 40.0
+content_margin_top = 8.0
+content_margin_right = 40.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0431, 0.0627, 0.0745, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.2902, 0.4078, 0.4314, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_perk_press"]
+content_margin_left = 40.0
+content_margin_top = 8.0
+content_margin_right = 40.0
+content_margin_bottom = 8.0
+bg_color = Color(0.1255, 0.1725, 0.1843, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.9098, 0.6588, 0.3608, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_perk_hover"]
+content_margin_left = 40.0
+content_margin_top = 8.0
+content_margin_right = 40.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0863, 0.1255, 0.1373, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.9098, 0.6588, 0.3608, 1)
+
+[sub_resource type="StyleBoxFlat" id="sb_perk_off"]
+content_margin_left = 40.0
+content_margin_top = 8.0
+content_margin_right = 40.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0275, 0.0392, 0.0471, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.1255, 0.1725, 0.1843, 1)
+
+[node name="CustomNight" type="Node2D" unique_id=67536710]
+position = Vector2(128, 0)
+scale = Vector2(0.9, 0.9)
+script = ExtResource("1_cn")
+
+[node name="bg" type="Sprite2D" parent="." unique_id=1805075212]
+texture = ExtResource("2_bg")
+centered = false
+
+[node name="sub" type="Label" parent="." unique_id=280252758]
+offset_top = 298.0
+offset_right = 2560.0
+offset_bottom = 394.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "SET EACH ANIMATRONIC 1 TO 20"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="niulai_face" type="Sprite2D" parent="." unique_id=1550231365]
+position = Vector2(640, 510)
+texture = ExtResource("p_niulai")
+
+[node name="niulai_name" type="Label" parent="." unique_id=1190608506]
+offset_left = 420.0
+offset_top = 602.0
+offset_right = 860.0
+offset_bottom = 698.0
+theme_override_colors/font_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "NIULAI"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="niulai_minus" type="TextureButton" parent="." unique_id=193114074]
+offset_left = 470.0
+offset_top = 710.0
+offset_right = 550.0
+offset_bottom = 790.0
+texture_normal = ExtResource("3_mn")
+texture_pressed = ExtResource("4_mh")
+texture_hover = ExtResource("4_mh")
+
+[node name="niulai_num" type="Label" parent="." unique_id=792985564]
+offset_left = 540.0
+offset_top = 702.0
+offset_right = 740.0
+offset_bottom = 798.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "01"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="niulai_plus" type="TextureButton" parent="." unique_id=2017579476]
+offset_left = 730.0
+offset_top = 710.0
+offset_right = 810.0
+offset_bottom = 790.0
+texture_normal = ExtResource("5_pn")
+texture_pressed = ExtResource("6_ph")
+texture_hover = ExtResource("6_ph")
+
+[node name="cats_face" type="Sprite2D" parent="." unique_id=245252101]
+position = Vector2(1280, 510)
+texture = ExtResource("p_cats")
+
+[node name="cats_name" type="Label" parent="." unique_id=1292478313]
+offset_left = 1060.0
+offset_top = 602.0
+offset_right = 1500.0
+offset_bottom = 698.0
+theme_override_colors/font_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "LEOPARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="cats_minus" type="TextureButton" parent="." unique_id=645619455]
+offset_left = 1110.0
+offset_top = 710.0
+offset_right = 1190.0
+offset_bottom = 790.0
+texture_normal = ExtResource("3_mn")
+texture_pressed = ExtResource("4_mh")
+texture_hover = ExtResource("4_mh")
+
+[node name="cats_num" type="Label" parent="." unique_id=1788040308]
+offset_left = 1180.0
+offset_top = 702.0
+offset_right = 1380.0
+offset_bottom = 798.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "01"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="cats_plus" type="TextureButton" parent="." unique_id=1095451077]
+offset_left = 1370.0
+offset_top = 710.0
+offset_right = 1450.0
+offset_bottom = 790.0
+texture_normal = ExtResource("5_pn")
+texture_pressed = ExtResource("6_ph")
+texture_hover = ExtResource("6_ph")
+
+[node name="wolf_face" type="Sprite2D" parent="." unique_id=1729190989]
+position = Vector2(1920, 510)
+texture = ExtResource("p_wolf")
+
+[node name="wolf_name" type="Label" parent="." unique_id=746045067]
+offset_left = 1700.0
+offset_top = 602.0
+offset_right = 2140.0
+offset_bottom = 698.0
+theme_override_colors/font_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "WOLF"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="wolf_minus" type="TextureButton" parent="." unique_id=421285304]
+offset_left = 1750.0
+offset_top = 710.0
+offset_right = 1830.0
+offset_bottom = 790.0
+texture_normal = ExtResource("3_mn")
+texture_pressed = ExtResource("4_mh")
+texture_hover = ExtResource("4_mh")
+
+[node name="wolf_num" type="Label" parent="." unique_id=208073789]
+offset_left = 1820.0
+offset_top = 702.0
+offset_right = 2020.0
+offset_bottom = 798.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "01"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="wolf_plus" type="TextureButton" parent="." unique_id=93864075]
+offset_left = 2010.0
+offset_top = 710.0
+offset_right = 2090.0
+offset_bottom = 790.0
+texture_normal = ExtResource("5_pn")
+texture_pressed = ExtResource("6_ph")
+texture_hover = ExtResource("6_ph")
+
+[node name="cow_face" type="Sprite2D" parent="." unique_id=1736745724]
+position = Vector2(640, 918)
+texture = ExtResource("p_cow")
+
+[node name="cow_name" type="Label" parent="." unique_id=435093113]
+offset_left = 420.0
+offset_top = 1010.0
+offset_right = 860.0
+offset_bottom = 1106.0
+theme_override_colors/font_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "LIULAI MA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="cow_minus" type="TextureButton" parent="." unique_id=969656161]
+offset_left = 470.0
+offset_top = 1118.0
+offset_right = 550.0
+offset_bottom = 1198.0
+texture_normal = ExtResource("3_mn")
+texture_pressed = ExtResource("4_mh")
+texture_hover = ExtResource("4_mh")
+
+[node name="cow_num" type="Label" parent="." unique_id=760634355]
+offset_left = 540.0
+offset_top = 1110.0
+offset_right = 740.0
+offset_bottom = 1206.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "01"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="cow_plus" type="TextureButton" parent="." unique_id=813390520]
+offset_left = 730.0
+offset_top = 1118.0
+offset_right = 810.0
+offset_bottom = 1198.0
+texture_normal = ExtResource("5_pn")
+texture_pressed = ExtResource("6_ph")
+texture_hover = ExtResource("6_ph")
+
+[node name="snack_face" type="Sprite2D" parent="." unique_id=1568789349]
+position = Vector2(1280, 918)
+texture = ExtResource("p_snack")
+
+[node name="snack_name" type="Label" parent="." unique_id=29818249]
+offset_left = 1060.0
+offset_top = 1010.0
+offset_right = 1500.0
+offset_bottom = 1106.0
+theme_override_colors/font_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "SNAKE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="snack_minus" type="TextureButton" parent="." unique_id=1948744191]
+offset_left = 1110.0
+offset_top = 1118.0
+offset_right = 1190.0
+offset_bottom = 1198.0
+texture_normal = ExtResource("3_mn")
+texture_pressed = ExtResource("4_mh")
+texture_hover = ExtResource("4_mh")
+
+[node name="snack_num" type="Label" parent="." unique_id=108083316]
+offset_left = 1180.0
+offset_top = 1110.0
+offset_right = 1380.0
+offset_bottom = 1206.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "01"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="snack_plus" type="TextureButton" parent="." unique_id=837022917]
+offset_left = 1370.0
+offset_top = 1118.0
+offset_right = 1450.0
+offset_bottom = 1198.0
+texture_normal = ExtResource("5_pn")
+texture_pressed = ExtResource("6_ph")
+texture_hover = ExtResource("6_ph")
+
+[node name="papa_face" type="Sprite2D" parent="."]
+position = Vector2(1920, 918)
+texture = ExtResource("p_papa")
+
+[node name="papa_name" type="Label" parent="."]
+offset_left = 1700.0
+offset_top = 1010.0
+offset_right = 2140.0
+offset_bottom = 1106.0
+theme_override_colors/font_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "NIULAI PAPA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="papa_minus" type="TextureButton" parent="."]
+offset_left = 1750.0
+offset_top = 1118.0
+offset_right = 1830.0
+offset_bottom = 1198.0
+texture_normal = ExtResource("3_mn")
+texture_pressed = ExtResource("4_mh")
+texture_hover = ExtResource("4_mh")
+
+[node name="papa_num" type="Label" parent="."]
+offset_left = 1820.0
+offset_top = 1110.0
+offset_right = 2020.0
+offset_bottom = 1206.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "01"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="papa_plus" type="TextureButton" parent="."]
+offset_left = 2010.0
+offset_top = 1118.0
+offset_right = 2090.0
+offset_bottom = 1198.0
+texture_normal = ExtResource("5_pn")
+texture_pressed = ExtResource("6_ph")
+texture_hover = ExtResource("6_ph")
+[node name="back" type="TextureButton" parent="." unique_id=2027956583]
+offset_left = 200.0
+offset_top = 1252.0
+offset_right = 880.0
+offset_bottom = 1382.0
+texture_normal = ExtResource("7_bn")
+texture_pressed = ExtResource("8_bh")
+texture_hover = ExtResource("8_bh")
+
+[node name="label" type="Label" parent="back" unique_id=849910261]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "BACK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="all20" type="TextureButton" parent="." unique_id=502668938]
+offset_left = 940.0
+offset_top = 1252.0
+offset_right = 1620.0
+offset_bottom = 1382.0
+texture_normal = ExtResource("12_an")
+texture_pressed = ExtResource("13_ah")
+texture_hover = ExtResource("13_ah")
+
+[node name="label" type="Label" parent="all20" unique_id=1028024568]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "ALL 20"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="start" type="TextureButton" parent="." unique_id=1934790859]
+offset_left = 1680.0
+offset_top = 1252.0
+offset_right = 2360.0
+offset_bottom = 1382.0
+texture_normal = ExtResource("9_sn")
+texture_pressed = ExtResource("10_sh")
+texture_hover = ExtResource("10_sh")
+
+[node name="label" type="Label" parent="start" unique_id=1350150094]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "START NIGHT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hint" type="Label" parent="." unique_id=195578904]
+offset_top = 1402.0
+offset_right = 2560.0
+offset_bottom = 1498.0
+theme_override_colors/font_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "1 - BARELY MOVES    20 - AS FAST AS IT GETS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="up_toggle" type="Button" parent="."]
+visible = false
+offset_left = 730.0
+offset_top = 1394.0
+offset_right = 1830.0
+offset_bottom = 1498.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_focus_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_pressed_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_hover_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_disabled_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+theme_override_styles/normal = SubResource("sb_perk")
+theme_override_styles/pressed = SubResource("sb_perk_press")
+theme_override_styles/hover = SubResource("sb_perk_hover")
+theme_override_styles/disabled = SubResource("sb_perk_off")
+theme_override_styles/focus = SubResource("sb_perk")
+text = "NIULAI UPGRADE  OFF"
+alignment = 1
+
+[node name="pg_prev" type="TextureButton" parent="." unique_id=557783488]
+offset_left = 140.0
+offset_top = 740.0
+offset_right = 260.0
+offset_bottom = 860.0
+texture_normal = ExtResource("a_pn")
+texture_pressed = ExtResource("a_ph")
+texture_hover = ExtResource("a_ph")
+
+[node name="pg_next" type="TextureButton" parent="." unique_id=410050478]
+offset_left = 2300.0
+offset_top = 740.0
+offset_right = 2420.0
+offset_bottom = 860.0
+texture_normal = ExtResource("a_nn")
+texture_pressed = ExtResource("a_nh")
+texture_hover = ExtResource("a_nh")
+
+[node name="boss_state" type="Label" parent="." unique_id=1741331573]
+visible = false
+offset_left = 640.0
+offset_top = 430.0
+offset_right = 1920.0
+offset_bottom = 526.0
+theme_override_colors/font_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="perk0" type="Button" parent="." unique_id=1538044794]
+visible = false
+offset_left = 500.0
+offset_top = 600.0
+offset_right = 2060.0
+offset_bottom = 710.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_focus_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_pressed_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_hover_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_disabled_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+theme_override_styles/normal = SubResource("sb_perk")
+theme_override_styles/pressed = SubResource("sb_perk_press")
+theme_override_styles/hover = SubResource("sb_perk_hover")
+theme_override_styles/disabled = SubResource("sb_perk_off")
+theme_override_styles/focus = SubResource("sb_perk")
+text = "INFINITE POWER"
+alignment = 0
+
+[node name="perk0_val" type="Label" parent="." unique_id=1167427793]
+visible = false
+offset_left = 1440.0
+offset_top = 607.0
+offset_right = 2020.0
+offset_bottom = 703.0
+theme_override_colors/font_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="perk1" type="Button" parent="." unique_id=1957619112]
+visible = false
+offset_left = 500.0
+offset_top = 740.0
+offset_right = 2060.0
+offset_bottom = 850.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_focus_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_pressed_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_hover_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_disabled_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+theme_override_styles/normal = SubResource("sb_perk")
+theme_override_styles/pressed = SubResource("sb_perk_press")
+theme_override_styles/hover = SubResource("sb_perk_hover")
+theme_override_styles/disabled = SubResource("sb_perk_off")
+theme_override_styles/focus = SubResource("sb_perk")
+text = "TOY TELEPATHY"
+alignment = 0
+
+[node name="perk1_val" type="Label" parent="." unique_id=1699479296]
+visible = false
+offset_left = 1440.0
+offset_top = 747.0
+offset_right = 2020.0
+offset_bottom = 843.0
+theme_override_colors/font_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="perk2" type="Button" parent="." unique_id=1389695956]
+visible = false
+offset_left = 500.0
+offset_top = 880.0
+offset_right = 2060.0
+offset_bottom = 990.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_focus_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_colors/font_pressed_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_hover_color = Color(0.9098, 0.6588, 0.3608, 1)
+theme_override_colors/font_disabled_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+theme_override_styles/normal = SubResource("sb_perk")
+theme_override_styles/pressed = SubResource("sb_perk_press")
+theme_override_styles/hover = SubResource("sb_perk_hover")
+theme_override_styles/disabled = SubResource("sb_perk_off")
+theme_override_styles/focus = SubResource("sb_perk")
+text = "STAR EMPLOYEE AI"
+alignment = 0
+
+[node name="perk2_val" type="Label" parent="." unique_id=1493341350]
+visible = false
+offset_left = 1440.0
+offset_top = 887.0
+offset_right = 2020.0
+offset_bottom = 983.0
+theme_override_colors/font_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="perk3_name" type="Label" parent="." unique_id=1955174067]
+visible = false
+offset_left = 540.0
+offset_top = 1027.0
+offset_right = 1180.0
+offset_bottom = 1123.0
+theme_override_colors/font_color = Color(0.5882, 0.8039, 0.8235, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "TIME RULE"
+vertical_alignment = 1
+
+[node name="perk3_sl" type="HSlider" parent="." unique_id=1461918411]
+visible = false
+offset_left = 1220.0
+offset_top = 1055.0
+offset_right = 1840.0
+offset_bottom = 1095.0
+min_value = 5.0
+max_value = 60.0
+value = 60.0
+
+[node name="perk3_val" type="Label" parent="." unique_id=1458182273]
+visible = false
+offset_left = 1860.0
+offset_top = 1027.0
+offset_right = 2060.0
+offset_bottom = 1123.0
+theme_override_colors/font_color = Color(0.2902, 0.4078, 0.4314, 1)
+theme_override_fonts/font = ExtResource("11_ft")
+theme_override_font_sizes/font_size = 56
+text = "60s"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="black_in_out" type="Sprite2D" parent="." unique_id=183560321]
+visible = false
+position = Vector2(1280, 800)
+scale = Vector2(2.48, 2.48)
+texture = ExtResource("bio_tex")
+script = ExtResource("bio_script")
+
+[node name="fill_169" type="ColorRect" parent="."]
+z_index = -10
+offset_left = -142.22
+offset_right = 2702.22
+offset_bottom = 1600.0
+mouse_filter = 2
+color = Color(0.0216, 0.0282, 0.0353, 1)

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dgxgc0160iiwe"]
+
+[ext_resource type="Script" path="res://code/help_pre.gd" id="1_help"]
+
+[node name="HelpPre" type="Node2D" unique_id=561399516]
+script = ExtResource("1_help")

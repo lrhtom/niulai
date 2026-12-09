@@ -1,0 +1,1195 @@
+{
+ "floor": "5F",
+ "pano": {
+  "w": 2880,
+  "h": 960,
+  "hfov": 360.0,
+  "vfov": 120.0
+ },
+ "cam": {
+  "fov": 78.0,
+  "pad": 2.0
+ },
+ "map": {
+  "png": "res://2d/ui/monitor/map_5f.png",
+  "w": 960,
+  "h": 760,
+  "ppm": 23.0,
+  "origin": [
+   52,
+   62
+  ]
+ },
+ "entry": "lobby",
+ "exit": "ele",
+ "priv": {
+  "cine": "STAFF"
+ },
+ "dream": {
+  "room": "dream",
+  "pay_min": 100,
+  "pay_max": 200
+ },
+ "order": [
+  "wash",
+  "ele",
+  "lobby",
+  "mess",
+  "rec",
+  "stw",
+  "ste",
+  "corn_w",
+  "corn_c",
+  "corn_e",
+  "d01",
+  "d02",
+  "d03",
+  "d04",
+  "corm_w",
+  "corm_c",
+  "corm_e",
+  "dream",
+  "cine",
+  "bath",
+  "dry"
+ ],
+ "rooms": {
+  "wash": {
+   "id": "wash",
+   "code": "01",
+   "name_cn": "洗衣房",
+   "sub_cn": "",
+   "zone": "head",
+   "kind": "wash",
+   "heading": -9.0,
+   "size": [
+    10.5,
+    6.0,
+    3.0
+   ],
+   "rect": [
+    0.0,
+    0.0,
+    10.5,
+    6.0
+   ],
+   "center": [
+    5.25,
+    3.0
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_w",
+    "stw"
+   ],
+   "doors": [
+    {
+     "to": "stw",
+     "px": 319.9,
+     "py": 536.9,
+     "yaw": -140.0,
+     "w": 1.2,
+     "dist": 4.61,
+     "wall": "S",
+     "seam": 32.6
+    },
+    {
+     "to": "corn_w",
+     "px": 2560.3,
+     "py": 554.0,
+     "yaw": 140.0,
+     "w": 1.4,
+     "dist": 3.54,
+     "wall": "S",
+     "seam": 28.8
+    }
+   ]
+  },
+  "ele": {
+   "id": "ele",
+   "code": "02",
+   "name_cn": "电梯",
+   "sub_cn": "",
+   "zone": "head",
+   "kind": "ele",
+   "heading": 138.07,
+   "size": [
+    3.0,
+    3.2,
+    2.8
+   ],
+   "rect": [
+    10.5,
+    0.9,
+    13.5,
+    4.1
+   ],
+   "center": [
+    12.0,
+    2.5
+   ],
+   "priv": "",
+   "neighbours": [
+    "lobby"
+   ],
+   "doors": [
+    {
+     "to": "lobby",
+     "px": 384.6,
+     "py": 646.5,
+     "yaw": -131.9,
+     "w": 1.6,
+     "dist": 1.6,
+     "wall": "E",
+     "seam": 21.6
+    }
+   ]
+  },
+  "lobby": {
+   "id": "lobby",
+   "code": "03",
+   "name_cn": "宿管台",
+   "sub_cn": "到达",
+   "zone": "head",
+   "kind": "lobby",
+   "heading": 136.61,
+   "size": [
+    7.9,
+    6.0,
+    3.0
+   ],
+   "rect": [
+    13.5,
+    0.0,
+    21.4,
+    6.0
+   ],
+   "center": [
+    17.45,
+    3.0
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_c",
+    "ele"
+   ],
+   "doors": [
+    {
+     "to": "corn_c",
+     "px": 1092.9,
+     "py": 566.1,
+     "yaw": -43.4,
+     "w": 2.4,
+     "dist": 3.05,
+     "wall": "S",
+     "seam": 115.2
+    },
+    {
+     "to": "ele",
+     "px": 1870.6,
+     "py": 545.2,
+     "yaw": 53.8,
+     "w": 1.6,
+     "dist": 4.02,
+     "wall": "W",
+     "seam": 114.9
+    }
+   ]
+  },
+  "mess": {
+   "id": "mess",
+   "code": "04",
+   "name_cn": "公共茶水间",
+   "sub_cn": "",
+   "zone": "head",
+   "kind": "mess",
+   "heading": -135.92,
+   "size": [
+    6.0,
+    6.0,
+    2.8
+   ],
+   "rect": [
+    21.4,
+    0.0,
+    27.4,
+    6.0
+   ],
+   "center": [
+    24.4,
+    3.0
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_e",
+    "rec"
+   ],
+   "doors": [
+    {
+     "to": "rec",
+     "px": 1072.6,
+     "py": 566.1,
+     "yaw": -45.9,
+     "w": 1.0,
+     "dist": 3.05,
+     "wall": "E",
+     "seam": 124.8
+    },
+    {
+     "to": "corn_e",
+     "px": 1792.6,
+     "py": 566.1,
+     "yaw": 44.1,
+     "w": 1.2,
+     "dist": 3.05,
+     "wall": "S",
+     "seam": 124.8
+    }
+   ]
+  },
+  "rec": {
+   "id": "rec",
+   "code": "05",
+   "name_cn": "活动室",
+   "sub_cn": "",
+   "zone": "head",
+   "kind": "rec",
+   "heading": 153.5,
+   "size": [
+    7.8,
+    6.0,
+    3.0
+   ],
+   "rect": [
+    27.4,
+    0.0,
+    35.2,
+    6.0
+   ],
+   "center": [
+    31.3,
+    3.0
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_e",
+    "mess",
+    "ste"
+   ],
+   "doors": [
+    {
+     "to": "ste",
+     "px": 948.1,
+     "py": 550.8,
+     "yaw": -61.5,
+     "w": 1.2,
+     "dist": 3.71,
+     "wall": "S",
+     "seam": 109.3
+    },
+    {
+     "to": "corn_e",
+     "px": 1475.7,
+     "py": 554.0,
+     "yaw": 4.5,
+     "w": 1.8,
+     "dist": 3.54,
+     "wall": "S",
+     "seam": 161.3
+    },
+    {
+     "to": "mess",
+     "px": 1948.0,
+     "py": 546.5,
+     "yaw": 63.5,
+     "w": 1.0,
+     "dist": 3.94,
+     "wall": "W",
+     "seam": 109.3
+    }
+   ]
+  },
+  "stw": {
+   "id": "stw",
+   "code": "06",
+   "name_cn": "西楼梯厅",
+   "sub_cn": "上下贯通",
+   "zone": "open",
+   "kind": "stair",
+   "heading": -81.48,
+   "size": [
+    3.6,
+    12.8,
+    3.6
+   ],
+   "rect": [
+    0.0,
+    6.0,
+    3.6,
+    18.8
+   ],
+   "center": [
+    1.8,
+    12.4
+   ],
+   "priv": "",
+   "neighbours": [
+    "corm_w",
+    "corn_w",
+    "wash"
+   ],
+   "doors": [
+    {
+     "to": "wash",
+     "px": 788.2,
+     "py": 520.7,
+     "yaw": -81.5,
+     "w": 1.2,
+     "dist": 6.43,
+     "wall": "N",
+     "seam": 93.2
+    },
+    {
+     "to": "corn_w",
+     "px": 952.6,
+     "py": 530.8,
+     "yaw": -60.9,
+     "w": 1.6,
+     "dist": 5.16,
+     "wall": "E",
+     "seam": 110.3
+    },
+    {
+     "to": "corm_w",
+     "px": 2063.7,
+     "py": 530.8,
+     "yaw": 78.0,
+     "w": 1.6,
+     "dist": 5.16,
+     "wall": "E",
+     "seam": 93.2
+    }
+   ]
+  },
+  "ste": {
+   "id": "ste",
+   "code": "07",
+   "name_cn": "东楼梯厅",
+   "sub_cn": "上下贯通",
+   "zone": "open",
+   "kind": "stair",
+   "heading": 81.48,
+   "size": [
+    3.6,
+    12.8,
+    3.6
+   ],
+   "rect": [
+    31.6,
+    6.0,
+    35.2,
+    18.8
+   ],
+   "center": [
+    33.4,
+    12.4
+   ],
+   "priv": "",
+   "neighbours": [
+    "corm_e",
+    "corn_e",
+    "rec"
+   ],
+   "doors": [
+    {
+     "to": "corm_e",
+     "px": 816.3,
+     "py": 530.8,
+     "yaw": -78.0,
+     "w": 1.6,
+     "dist": 5.16,
+     "wall": "W",
+     "seam": 93.2
+    },
+    {
+     "to": "corn_e",
+     "px": 1927.4,
+     "py": 530.8,
+     "yaw": 60.9,
+     "w": 1.6,
+     "dist": 5.16,
+     "wall": "W",
+     "seam": 110.3
+    },
+    {
+     "to": "rec",
+     "px": 2091.8,
+     "py": 520.7,
+     "yaw": 81.5,
+     "w": 1.2,
+     "dist": 6.43,
+     "wall": "N",
+     "seam": 93.2
+    }
+   ]
+  },
+  "corn_w": {
+   "id": "corn_w",
+   "code": "08",
+   "name_cn": "北通道 西",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": 22.49,
+   "size": [
+    9.9,
+    3.2,
+    2.6
+   ],
+   "rect": [
+    3.6,
+    6.0,
+    13.5,
+    9.2
+   ],
+   "center": [
+    8.55,
+    7.6
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_c",
+    "d01",
+    "stw",
+    "wash"
+   ],
+   "doors": [
+    {
+     "to": "d01",
+     "px": 525.1,
+     "py": 596.5,
+     "yaw": -114.4,
+     "w": 1.0,
+     "dist": 2.27,
+     "wall": "S",
+     "seam": 53.2
+    },
+    {
+     "to": "stw",
+     "px": 899.9,
+     "py": 532.6,
+     "yaw": -67.5,
+     "w": 1.6,
+     "dist": 4.98,
+     "wall": "W",
+     "seam": 103.4
+    },
+    {
+     "to": "wash",
+     "px": 1274.7,
+     "py": 596.5,
+     "yaw": -20.7,
+     "w": 1.4,
+     "dist": 2.27,
+     "wall": "N",
+     "seam": 142.2
+    },
+    {
+     "to": "corn_c",
+     "px": 2339.9,
+     "py": 532.6,
+     "yaw": 112.5,
+     "w": 2.6,
+     "dist": 4.98,
+     "wall": "E",
+     "seam": 52.9
+    }
+   ]
+  },
+  "corn_c": {
+   "id": "corn_c",
+   "code": "09",
+   "name_cn": "北通道 中",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": 44.57,
+   "size": [
+    7.9,
+    3.2,
+    2.6
+   ],
+   "rect": [
+    13.5,
+    6.0,
+    21.4,
+    9.2
+   ],
+   "center": [
+    17.45,
+    7.6
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_e",
+    "corn_w",
+    "d02",
+    "lobby"
+   ],
+   "doors": [
+    {
+     "to": "d02",
+     "px": 356.6,
+     "py": 636.9,
+     "yaw": -135.4,
+     "w": 1.0,
+     "dist": 1.7,
+     "wall": "S",
+     "seam": 28.2
+    },
+    {
+     "to": "corn_w",
+     "px": 1076.6,
+     "py": 545.7,
+     "yaw": -45.4,
+     "w": 2.6,
+     "dist": 3.99,
+     "wall": "W",
+     "seam": 116.5
+    },
+    {
+     "to": "lobby",
+     "px": 1796.6,
+     "py": 636.9,
+     "yaw": 44.6,
+     "w": 2.4,
+     "dist": 1.7,
+     "wall": "N",
+     "seam": 100.2
+    },
+    {
+     "to": "corn_e",
+     "px": 2516.6,
+     "py": 545.7,
+     "yaw": 134.6,
+     "w": 2.6,
+     "dist": 3.99,
+     "wall": "E",
+     "seam": 27.4
+    }
+   ]
+  },
+  "corn_e": {
+   "id": "corn_e",
+   "code": "10",
+   "name_cn": "北通道 东",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": 5.79,
+   "size": [
+    10.2,
+    3.2,
+    2.6
+   ],
+   "rect": [
+    21.4,
+    6.0,
+    31.6,
+    9.2
+   ],
+   "center": [
+    26.5,
+    7.6
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_c",
+    "d03",
+    "d04",
+    "mess",
+    "rec",
+    "ste"
+   ],
+   "doors": [
+    {
+     "to": "d03",
+     "px": 467.9,
+     "py": 577.5,
+     "yaw": -121.5,
+     "w": 1.0,
+     "dist": 2.7,
+     "wall": "S",
+     "seam": 48.0
+    },
+    {
+     "to": "corn_c",
+     "px": 766.3,
+     "py": 531.0,
+     "yaw": -84.2,
+     "w": 2.6,
+     "dist": 5.13,
+     "wall": "W",
+     "seam": 81.6
+    },
+    {
+     "to": "mess",
+     "px": 1064.8,
+     "py": 577.5,
+     "yaw": -46.9,
+     "w": 1.2,
+     "dist": 2.7,
+     "wall": "N",
+     "seam": 120.6
+    },
+    {
+     "to": "rec",
+     "px": 1981.7,
+     "py": 556.1,
+     "yaw": 67.7,
+     "w": 1.8,
+     "dist": 3.45,
+     "wall": "N",
+     "seam": 97.7
+    },
+    {
+     "to": "ste",
+     "px": 2206.3,
+     "py": 531.0,
+     "yaw": 95.8,
+     "w": 1.6,
+     "dist": 5.13,
+     "wall": "E",
+     "seam": 75.3
+    },
+    {
+     "to": "d04",
+     "px": 2430.9,
+     "py": 556.1,
+     "yaw": 123.9,
+     "w": 1.0,
+     "dist": 3.45,
+     "wall": "S",
+     "seam": 47.9
+    }
+   ]
+  },
+  "d01": {
+   "id": "d01",
+   "code": "11",
+   "name_cn": "寝室 501",
+   "sub_cn": "",
+   "zone": "deep",
+   "kind": "dorm",
+   "heading": -151.12,
+   "size": [
+    6.9,
+    6.4,
+    2.8
+   ],
+   "rect": [
+    3.6,
+    9.2,
+    10.5,
+    15.6
+   ],
+   "center": [
+    7.05,
+    12.4
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_w"
+   ],
+   "doors": [
+    {
+     "to": "corn_w",
+     "px": 231.0,
+     "py": 560.8,
+     "yaw": -151.1,
+     "w": 1.0,
+     "dist": 3.25,
+     "wall": "N",
+     "seam": 20.1
+    }
+   ]
+  },
+  "d02": {
+   "id": "d02",
+   "code": "12",
+   "name_cn": "寝室 502",
+   "sub_cn": "",
+   "zone": "deep",
+   "kind": "dorm",
+   "heading": -177.06,
+   "size": [
+    10.9,
+    6.4,
+    2.8
+   ],
+   "rect": [
+    10.5,
+    9.2,
+    21.4,
+    15.6
+   ],
+   "center": [
+    15.95,
+    12.4
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_c"
+   ],
+   "doors": [
+    {
+     "to": "corn_c",
+     "px": 224.4,
+     "py": 553.3,
+     "yaw": -151.9,
+     "w": 1.0,
+     "dist": 3.58,
+     "wall": "N",
+     "seam": 20.1
+    }
+   ]
+  },
+  "d03": {
+   "id": "d03",
+   "code": "13",
+   "name_cn": "寝室 503",
+   "sub_cn": "",
+   "zone": "deep",
+   "kind": "dorm",
+   "heading": -151.12,
+   "size": [
+    6.0,
+    6.4,
+    2.8
+   ],
+   "rect": [
+    21.4,
+    9.2,
+    27.4,
+    15.6
+   ],
+   "center": [
+    24.4,
+    12.4
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_e"
+   ],
+   "doors": [
+    {
+     "to": "corn_e",
+     "px": 231.0,
+     "py": 560.8,
+     "yaw": -151.1,
+     "w": 1.0,
+     "dist": 3.25,
+     "wall": "N",
+     "seam": 20.1
+    }
+   ]
+  },
+  "d04": {
+   "id": "d04",
+   "code": "14",
+   "name_cn": "寝室 504",
+   "sub_cn": "",
+   "zone": "deep",
+   "kind": "dorm",
+   "heading": -151.12,
+   "size": [
+    4.2,
+    6.4,
+    2.8
+   ],
+   "rect": [
+    27.4,
+    9.2,
+    31.6,
+    15.6
+   ],
+   "center": [
+    29.5,
+    12.4
+   ],
+   "priv": "",
+   "neighbours": [
+    "corn_e"
+   ],
+   "doors": [
+    {
+     "to": "corn_e",
+     "px": 231.0,
+     "py": 560.8,
+     "yaw": -151.1,
+     "w": 1.0,
+     "dist": 3.25,
+     "wall": "N",
+     "seam": 20.1
+    }
+   ]
+  },
+  "corm_w": {
+   "id": "corm_w",
+   "code": "15",
+   "name_cn": "中通道 西",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": -177.23,
+   "size": [
+    9.9,
+    3.2,
+    2.6
+   ],
+   "rect": [
+    3.6,
+    15.6,
+    13.5,
+    18.8
+   ],
+   "center": [
+    8.55,
+    17.2
+   ],
+   "priv": "",
+   "neighbours": [
+    "corm_c",
+    "dream",
+    "stw"
+   ],
+   "doors": [
+    {
+     "to": "corm_c",
+     "px": 742.2,
+     "py": 532.6,
+     "yaw": -87.2,
+     "w": 2.6,
+     "dist": 4.98,
+     "wall": "E",
+     "seam": 78.1
+    },
+    {
+     "to": "dream",
+     "px": 1807.4,
+     "py": 596.5,
+     "yaw": 45.9,
+     "w": 1.4,
+     "dist": 2.27,
+     "wall": "S",
+     "seam": 116.9
+    },
+    {
+     "to": "stw",
+     "px": 2182.2,
+     "py": 532.6,
+     "yaw": 92.8,
+     "w": 1.6,
+     "dist": 4.98,
+     "wall": "W",
+     "seam": 78.1
+    }
+   ]
+  },
+  "corm_c": {
+   "id": "corm_c",
+   "code": "16",
+   "name_cn": "中通道 中",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": -180.0,
+   "size": [
+    7.9,
+    3.2,
+    2.6
+   ],
+   "rect": [
+    13.5,
+    15.6,
+    21.4,
+    18.8
+   ],
+   "center": [
+    17.45,
+    17.2
+   ],
+   "priv": "",
+   "neighbours": [
+    "cine",
+    "corm_e",
+    "corm_w"
+   ],
+   "doors": [
+    {
+     "to": "corm_e",
+     "px": 720.0,
+     "py": 545.7,
+     "yaw": -90.0,
+     "w": 2.6,
+     "dist": 3.99,
+     "wall": "E",
+     "seam": 72.0
+    },
+    {
+     "to": "cine",
+     "px": 1440.0,
+     "py": 636.9,
+     "yaw": -0.0,
+     "w": 1.6,
+     "dist": 1.7,
+     "wall": "S",
+     "seam": 154.8
+    },
+    {
+     "to": "corm_w",
+     "px": 2160.0,
+     "py": 545.7,
+     "yaw": 90.0,
+     "w": 2.6,
+     "dist": 3.99,
+     "wall": "W",
+     "seam": 72.0
+    }
+   ]
+  },
+  "corm_e": {
+   "id": "corm_e",
+   "code": "17",
+   "name_cn": "中通道 东",
+   "sub_cn": "",
+   "zone": "open",
+   "kind": "corr",
+   "heading": 177.31,
+   "size": [
+    10.2,
+    3.2,
+    2.6
+   ],
+   "rect": [
+    21.4,
+    15.6,
+    31.6,
+    18.8
+   ],
+   "center": [
+    26.5,
+    17.2
+   ],
+   "priv": "",
+   "neighbours": [
+    "bath",
+    "corm_c",
+    "dry",
+    "ste"
+   ],
+   "doors": [
+    {
+     "to": "ste",
+     "px": 698.5,
+     "py": 531.0,
+     "yaw": -92.7,
+     "w": 1.6,
+     "dist": 5.13,
+     "wall": "E",
+     "seam": 78.4
+    },
+    {
+     "to": "dry",
+     "px": 923.1,
+     "py": 556.1,
+     "yaw": -64.6,
+     "w": 1.0,
+     "dist": 3.45,
+     "wall": "S",
+     "seam": 107.1
+    },
+    {
+     "to": "bath",
+     "px": 1840.0,
+     "py": 577.5,
+     "yaw": 50.0,
+     "w": 1.4,
+     "dist": 2.7,
+     "wall": "S",
+     "seam": 115.5
+    },
+    {
+     "to": "corm_c",
+     "px": 2138.5,
+     "py": 531.0,
+     "yaw": 87.3,
+     "w": 2.6,
+     "dist": 5.13,
+     "wall": "W",
+     "seam": 78.5
+    }
+   ]
+  },
+  "dream": {
+   "id": "dream",
+   "code": "18",
+   "name_cn": "梦境测试房",
+   "sub_cn": "505",
+   "zone": "deep",
+   "kind": "dream",
+   "heading": 0.0,
+   "size": [
+    6.9,
+    6.4,
+    3.1
+   ],
+   "rect": [
+    3.6,
+    18.8,
+    10.5,
+    25.2
+   ],
+   "center": [
+    7.05,
+    22.0
+   ],
+   "priv": "",
+   "neighbours": [
+    "corm_w"
+   ],
+   "doors": [
+    {
+     "to": "corm_w",
+     "px": 1440.0,
+     "py": 560.8,
+     "yaw": 0.0,
+     "w": 1.4,
+     "dist": 3.25,
+     "wall": "N",
+     "seam": 167.8
+    }
+   ]
+  },
+  "cine": {
+   "id": "cine",
+   "code": "19",
+   "name_cn": "员工影厅",
+   "sub_cn": "506 · 正式员工",
+   "zone": "deep",
+   "kind": "cine",
+   "heading": 40.0,
+   "size": [
+    10.9,
+    6.4,
+    3.4
+   ],
+   "rect": [
+    10.5,
+    18.8,
+    21.4,
+    25.2
+   ],
+   "center": [
+    15.95,
+    22.0
+   ],
+   "priv": "STAFF",
+   "neighbours": [
+    "corm_c"
+   ],
+   "doors": [
+    {
+     "to": "corm_c",
+     "px": 1960.9,
+     "py": 553.3,
+     "yaw": 65.1,
+     "w": 1.6,
+     "dist": 3.58,
+     "wall": "N",
+     "seam": 102.3
+    }
+   ]
+  },
+  "bath": {
+   "id": "bath",
+   "code": "20",
+   "name_cn": "公共盥洗室",
+   "sub_cn": "",
+   "zone": "deep",
+   "kind": "bath",
+   "heading": -147.66,
+   "size": [
+    6.0,
+    6.4,
+    2.8
+   ],
+   "rect": [
+    21.4,
+    18.8,
+    27.4,
+    25.2
+   ],
+   "center": [
+    24.4,
+    22.0
+   ],
+   "priv": "",
+   "neighbours": [
+    "corm_e"
+   ],
+   "doors": [
+    {
+     "to": "corm_e",
+     "px": 258.7,
+     "py": 560.8,
+     "yaw": -147.7,
+     "w": 1.4,
+     "dist": 3.25,
+     "wall": "N",
+     "seam": 20.2
+    }
+   ]
+  },
+  "dry": {
+   "id": "dry",
+   "code": "21",
+   "name_cn": "晾晒间",
+   "sub_cn": "",
+   "zone": "deep",
+   "kind": "dry",
+   "heading": -151.12,
+   "size": [
+    4.2,
+    6.4,
+    2.8
+   ],
+   "rect": [
+    27.4,
+    18.8,
+    31.6,
+    25.2
+   ],
+   "center": [
+    29.5,
+    22.0
+   ],
+   "priv": "",
+   "neighbours": [
+    "corm_e"
+   ],
+   "doors": [
+    {
+     "to": "corm_e",
+     "px": 231.0,
+     "py": 560.8,
+     "yaw": -151.1,
+     "w": 1.0,
+     "dist": 3.25,
+     "wall": "N",
+     "seam": 20.1
+    }
+   ]
+  }
+ }
+}

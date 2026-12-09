@@ -1,0 +1,26 @@
+{
+ "size": [
+  2880,
+  960
+ ],
+ "rooms": [
+  "cam01_stage",
+  "cam02_dining",
+  "cam03_party",
+  "cam04_backstage",
+  "cam05_kitchen",
+  "cam06_west_hall",
+  "cam07_west_corner",
+  "cam08_east_hall",
+  "cam09_east_corner",
+  "cam10_storage",
+  "cam11_arcade",
+  "cam12_vent_nw",
+  "cam13_vent_ne",
+  "cam14_vent_sw",
+  "cam15_vent_se",
+  "cam16_vent_n_stage",
+  "cam17_vent_n_party"
+ ],
+ "missing": []
+}

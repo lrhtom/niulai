@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c0o1kb05qi4kh"]
+
+[ext_resource type="Script" path="res://code/ending/boss_end.gd" id="1_boss"]
+
+[node name="YouAreBoss" type="Node2D" unique_id=1993822308]
+script = ExtResource("1_boss")

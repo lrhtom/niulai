@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://5bksfs1142g0"]
+
+[ext_resource type="Script" path="res://code/ending/boom_end.gd" id="1_boom"]
+
+[node name="Boom" type="Node2D" unique_id=1299901474]
+script = ExtResource("1_boom")

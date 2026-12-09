@@ -1,0 +1,1498 @@
+{
+ "floor": "B1",
+ "entry": "cam01_stage",
+ "target": "office",
+ "pano": {
+  "w": 2880,
+  "h": 960,
+  "hfov": 360.0,
+  "vfov": 120.0
+ },
+ "room_dir": "res://2d/dream/room/",
+ "map": {
+  "png": "res://2d/dream/map_b1.png",
+  "w": 920,
+  "h": 1120,
+  "pos": {
+   "cam01_stage": [
+    248.0,
+    188.0
+   ],
+   "cam03_party": [
+    652.0,
+    188.0
+   ],
+   "cam02_dining": [
+    336.0,
+    402.0
+   ],
+   "cam04_backstage": [
+    740.0,
+    402.0
+   ],
+   "cam05_kitchen": [
+    186.0,
+    628.0
+   ],
+   "cam11_arcade": [
+    466.0,
+    628.0
+   ],
+   "cam10_storage": [
+    742.0,
+    628.0
+   ],
+   "cam06_west_hall": [
+    252.0,
+    812.0
+   ],
+   "cam08_east_hall": [
+    668.0,
+    812.0
+   ],
+   "cam07_west_corner": [
+    252.0,
+    954.0
+   ],
+   "cam09_east_corner": [
+    668.0,
+    954.0
+   ],
+   "cam12_vent_nw": [
+    186,
+    536
+   ],
+   "cam13_vent_ne": [
+    740,
+    536
+   ],
+   "cam14_vent_sw": [
+    186,
+    726
+   ],
+   "cam15_vent_se": [
+    740,
+    726
+   ],
+   "cam16_vent_n_stage": [
+    248,
+    84
+   ],
+   "cam17_vent_n_party": [
+    652,
+    84
+   ]
+  },
+  "rects": {
+   "cam01_stage": [
+    68,
+    92,
+    428,
+    284
+   ],
+   "cam03_party": [
+    448,
+    92,
+    856,
+    284
+   ],
+   "cam02_dining": [
+    68,
+    292,
+    604,
+    512
+   ],
+   "cam04_backstage": [
+    624,
+    292,
+    856,
+    512
+   ],
+   "cam05_kitchen": [
+    68,
+    560,
+    304,
+    696
+   ],
+   "cam11_arcade": [
+    324,
+    560,
+    608,
+    696
+   ],
+   "cam10_storage": [
+    628,
+    560,
+    856,
+    696
+   ],
+   "cam06_west_hall": [
+    124,
+    756,
+    380,
+    868
+   ],
+   "cam08_east_hall": [
+    540,
+    756,
+    796,
+    868
+   ],
+   "cam07_west_corner": [
+    124,
+    896,
+    380,
+    1012
+   ],
+   "cam09_east_corner": [
+    540,
+    896,
+    796,
+    1012
+   ],
+   "cam12_vent_nw": [
+    142,
+    492,
+    230,
+    580
+   ],
+   "cam13_vent_ne": [
+    696,
+    492,
+    784,
+    580
+   ],
+   "cam14_vent_sw": [
+    142,
+    682,
+    230,
+    770
+   ],
+   "cam15_vent_se": [
+    696,
+    682,
+    784,
+    770
+   ],
+   "cam16_vent_n_stage": [
+    204,
+    40,
+    292,
+    128
+   ],
+   "cam17_vent_n_party": [
+    608,
+    40,
+    696,
+    128
+   ]
+  },
+  "office": [
+   460.0,
+   958.0
+  ],
+  "office_rect": [
+   400,
+   892,
+   520,
+   1024
+  ]
+ },
+ "order": [
+  "cam01_stage",
+  "cam02_dining",
+  "cam03_party",
+  "cam04_backstage",
+  "cam05_kitchen",
+  "cam06_west_hall",
+  "cam07_west_corner",
+  "cam08_east_hall",
+  "cam09_east_corner",
+  "cam10_storage",
+  "cam11_arcade",
+  "cam12_vent_nw",
+  "cam13_vent_ne",
+  "cam14_vent_sw",
+  "cam15_vent_se",
+  "cam16_vent_n_stage",
+  "cam17_vent_n_party"
+ ],
+ "rooms": {
+  "cam01_stage": {
+   "id": "cam01_stage",
+   "name": "",
+   "name_key": "DRM_N01",
+   "kind": "room",
+   "heading": 180.0,
+   "eye": 1.74,
+   "size": [
+    11.0,
+    13.0
+   ],
+   "map": [
+    248.0,
+    188.0
+   ],
+   "neighbours": [
+    "cam02_dining",
+    "cam03_party",
+    "cam16_vent_n_stage"
+   ],
+   "doors": [
+    {
+     "to": "cam03_party",
+     "px": 1125.0,
+     "py": 520.5,
+     "rel": -39.38,
+     "dist": 7.5,
+     "wall": "E",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam02_dining",
+     "px": 1806.2,
+     "py": 516.6,
+     "rel": 45.78,
+     "dist": 8.32,
+     "wall": "W",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam16_vent_n_stage",
+     "px": 2711.7,
+     "py": 251.5,
+     "rel": 158.96,
+     "dist": 1.67,
+     "wall": "N",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam02_dining": {
+   "id": "cam02_dining",
+   "name": "",
+   "name_key": "DRM_N02",
+   "kind": "room",
+   "heading": -49.67,
+   "eye": 1.74,
+   "size": [
+    14.0,
+    11.0
+   ],
+   "map": [
+    336.0,
+    402.0
+   ],
+   "neighbours": [
+    "cam01_stage",
+    "cam03_party",
+    "cam04_backstage",
+    "cam05_kitchen",
+    "cam11_arcade",
+    "cam12_vent_nw",
+    "cam13_vent_ne"
+   ],
+   "doors": [
+    {
+     "to": "cam12_vent_nw",
+     "px": 322.6,
+     "py": 419.5,
+     "rel": -139.67,
+     "dist": 6.86,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam01_stage",
+     "px": 1301.7,
+     "py": 527.8,
+     "rel": -17.28,
+     "dist": 6.35,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam13_vent_ne",
+     "px": 1510.8,
+     "py": 428.4,
+     "rel": 8.85,
+     "dist": 8.04,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam04_backstage",
+     "px": 1762.6,
+     "py": 524.3,
+     "rel": 40.33,
+     "dist": 6.86,
+     "wall": "E",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam03_party",
+     "px": 2014.5,
+     "py": 517.8,
+     "rel": 71.81,
+     "dist": 8.04,
+     "wall": "E",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam11_arcade",
+     "px": 2108.6,
+     "py": 518.9,
+     "rel": 83.57,
+     "dist": 7.82,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam05_kitchen",
+     "px": 2856.7,
+     "py": 518.9,
+     "rel": 177.09,
+     "dist": 7.82,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    }
+   ]
+  },
+  "cam03_party": {
+   "id": "cam03_party",
+   "name": "",
+   "name_key": "DRM_N03",
+   "kind": "room",
+   "heading": 44.09,
+   "eye": 1.74,
+   "size": [
+    10.0,
+    9.0
+   ],
+   "map": [
+    652.0,
+    188.0
+   ],
+   "neighbours": [
+    "cam01_stage",
+    "cam02_dining",
+    "cam04_backstage",
+    "cam17_vent_n_party"
+   ],
+   "doors": [
+    {
+     "to": "cam02_dining",
+     "px": 30.2,
+     "py": 533.1,
+     "rel": -176.23,
+     "dist": 5.72,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam04_backstage",
+     "px": 675.3,
+     "py": 533.1,
+     "rel": -95.59,
+     "dist": 5.72,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam01_stage",
+     "px": 877.9,
+     "py": 536.8,
+     "rel": -70.27,
+     "dist": 5.33,
+     "wall": "W",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam17_vent_n_party",
+     "px": 1792.7,
+     "py": 385.7,
+     "rel": 44.09,
+     "dist": 4.36,
+     "wall": "N",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam04_backstage": {
+   "id": "cam04_backstage",
+   "name": "",
+   "name_key": "DRM_N04",
+   "kind": "room",
+   "heading": -47.34,
+   "eye": 1.74,
+   "size": [
+    7.0,
+    6.0
+   ],
+   "map": [
+    740.0,
+    402.0
+   ],
+   "neighbours": [
+    "cam02_dining",
+    "cam03_party",
+    "cam10_storage",
+    "cam13_vent_ne"
+   ],
+   "doors": [
+    {
+     "to": "cam02_dining",
+     "px": 522.2,
+     "py": 562.8,
+     "rel": -114.72,
+     "dist": 3.64,
+     "wall": "W",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam03_party",
+     "px": 879.2,
+     "py": 576.8,
+     "rel": -70.1,
+     "dist": 3.1,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam10_storage",
+     "px": 2200.7,
+     "py": 563.5,
+     "rel": 95.09,
+     "dist": 3.61,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam13_vent_ne",
+     "px": 2801.8,
+     "py": 366.8,
+     "rel": 170.23,
+     "dist": 3.61,
+     "wall": "S",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam05_kitchen": {
+   "id": "cam05_kitchen",
+   "name": "",
+   "name_key": "DRM_N05",
+   "kind": "room",
+   "heading": 46.15,
+   "eye": 1.74,
+   "size": [
+    8.0,
+    6.5
+   ],
+   "map": [
+    186.0,
+    628.0
+   ],
+   "neighbours": [
+    "cam02_dining",
+    "cam06_west_hall",
+    "cam11_arcade",
+    "cam12_vent_nw",
+    "cam14_vent_sw"
+   ],
+   "doors": [
+    {
+     "to": "cam14_vent_sw",
+     "px": 41.5,
+     "py": 380.3,
+     "rel": -174.81,
+     "dist": 4.12,
+     "wall": "S",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam06_west_hall",
+     "px": 696.9,
+     "py": 550.7,
+     "rel": -92.89,
+     "dist": 4.12,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam02_dining",
+     "px": 1481.5,
+     "py": 553.4,
+     "rel": 5.19,
+     "dist": 4.12,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam12_vent_nw",
+     "px": 2136.9,
+     "py": 380.3,
+     "rel": 87.11,
+     "dist": 4.12,
+     "wall": "N",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam11_arcade",
+     "px": 2688.7,
+     "py": 553.6,
+     "rel": 156.09,
+     "dist": 4.11,
+     "wall": "E",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    }
+   ]
+  },
+  "cam06_west_hall": {
+   "id": "cam06_west_hall",
+   "name": "",
+   "name_key": "DRM_N06",
+   "kind": "room",
+   "heading": -5.15,
+   "eye": 1.74,
+   "size": [
+    3.6,
+    20.0
+   ],
+   "map": [
+    252.0,
+    812.0
+   ],
+   "neighbours": [
+    "cam05_kitchen",
+    "cam07_west_corner",
+    "cam11_arcade"
+   ],
+   "doors": [
+    {
+     "to": "cam05_kitchen",
+     "px": 1398.8,
+     "py": 509.7,
+     "rel": -5.15,
+     "dist": 9.86,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam11_arcade",
+     "px": 2118.8,
+     "py": 648.7,
+     "rel": 84.85,
+     "dist": 1.66,
+     "wall": "E",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam07_west_corner",
+     "px": 2838.8,
+     "py": 509.7,
+     "rel": 174.85,
+     "dist": 9.86,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    }
+   ]
+  },
+  "cam07_west_corner": {
+   "id": "cam07_west_corner",
+   "name": "",
+   "name_key": "DRM_N07",
+   "kind": "room",
+   "heading": 41.11,
+   "eye": 1.74,
+   "size": [
+    8.0,
+    8.0
+   ],
+   "map": [
+    252.0,
+    954.0
+   ],
+   "neighbours": [
+    "cam06_west_hall",
+    "office"
+   ],
+   "doors": [
+    {
+     "to": "cam06_west_hall",
+     "px": 1513.9,
+     "py": 544.1,
+     "rel": 9.24,
+     "dist": 4.55,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "office",
+     "px": 2269.8,
+     "py": 549.6,
+     "rel": 103.72,
+     "dist": 4.35,
+     "wall": "E",
+     "kind": "door",
+     "vent": false,
+     "target": true
+    }
+   ]
+  },
+  "cam08_east_hall": {
+   "id": "cam08_east_hall",
+   "name": "",
+   "name_key": "DRM_N08",
+   "kind": "room",
+   "heading": 5.15,
+   "eye": 1.74,
+   "size": [
+    3.6,
+    20.0
+   ],
+   "map": [
+    668.0,
+    812.0
+   ],
+   "neighbours": [
+    "cam09_east_corner",
+    "cam10_storage",
+    "cam11_arcade"
+   ],
+   "doors": [
+    {
+     "to": "cam09_east_corner",
+     "px": 41.2,
+     "py": 509.7,
+     "rel": -174.85,
+     "dist": 9.86,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam11_arcade",
+     "px": 761.2,
+     "py": 648.7,
+     "rel": -84.85,
+     "dist": 1.66,
+     "wall": "W",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam10_storage",
+     "px": 1481.2,
+     "py": 509.7,
+     "rel": 5.15,
+     "dist": 9.86,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    }
+   ]
+  },
+  "cam09_east_corner": {
+   "id": "cam09_east_corner",
+   "name": "",
+   "name_key": "DRM_N09",
+   "kind": "room",
+   "heading": -41.11,
+   "eye": 1.74,
+   "size": [
+    8.0,
+    8.0
+   ],
+   "map": [
+    668.0,
+    954.0
+   ],
+   "neighbours": [
+    "cam08_east_hall",
+    "office"
+   ],
+   "doors": [
+    {
+     "to": "office",
+     "px": 172.0,
+     "py": 549.6,
+     "rel": -158.5,
+     "dist": 4.35,
+     "wall": "W",
+     "kind": "door",
+     "vent": false,
+     "target": true
+    },
+    {
+     "to": "cam08_east_hall",
+     "px": 1366.1,
+     "py": 544.1,
+     "rel": -9.24,
+     "dist": 4.55,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    }
+   ]
+  },
+  "cam10_storage": {
+   "id": "cam10_storage",
+   "name": "",
+   "name_key": "DRM_N10",
+   "kind": "room",
+   "heading": -36.03,
+   "eye": 1.74,
+   "size": [
+    7.5,
+    9.0
+   ],
+   "map": [
+    742.0,
+    628.0
+   ],
+   "neighbours": [
+    "cam04_backstage",
+    "cam08_east_hall",
+    "cam11_arcade",
+    "cam13_vent_ne",
+    "cam15_vent_se"
+   ],
+   "doors": [
+    {
+     "to": "cam11_arcade",
+     "px": 431.8,
+     "py": 563.5,
+     "rel": -126.03,
+     "dist": 3.61,
+     "wall": "W",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam13_vent_ne",
+     "px": 917.1,
+     "py": 397.5,
+     "rel": -65.36,
+     "dist": 5.0,
+     "wall": "N",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam04_backstage",
+     "px": 1386.4,
+     "py": 540.6,
+     "rel": -6.7,
+     "dist": 5.0,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam15_vent_se",
+     "px": 2357.1,
+     "py": 397.5,
+     "rel": 114.64,
+     "dist": 5.0,
+     "wall": "S",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam08_east_hall",
+     "px": 2826.4,
+     "py": 538.3,
+     "rel": 173.3,
+     "dist": 5.0,
+     "wall": "S",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    }
+   ]
+  },
+  "cam11_arcade": {
+   "id": "cam11_arcade",
+   "name": "",
+   "name_key": "DRM_N11",
+   "kind": "room",
+   "heading": -46.76,
+   "eye": 1.74,
+   "size": [
+    10.5,
+    8.5
+   ],
+   "map": [
+    466.0,
+    628.0
+   ],
+   "neighbours": [
+    "cam02_dining",
+    "cam05_kitchen",
+    "cam06_west_hall",
+    "cam08_east_hall",
+    "cam10_storage",
+    "cam12_vent_nw",
+    "cam13_vent_ne",
+    "cam14_vent_sw",
+    "cam15_vent_se"
+   ],
+   "doors": [
+    {
+     "to": "cam14_vent_sw",
+     "px": 105.9,
+     "py": 409.9,
+     "rel": -166.76,
+     "dist": 5.9,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam05_kitchen",
+     "px": 259.1,
+     "py": 538.3,
+     "rel": -147.62,
+     "dist": 5.2,
+     "wall": "W",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam06_west_hall",
+     "px": 432.8,
+     "py": 536.1,
+     "rel": -125.9,
+     "dist": 5.2,
+     "wall": "W",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam12_vent_nw",
+     "px": 585.9,
+     "py": 409.9,
+     "rel": -106.76,
+     "dist": 5.9,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam02_dining",
+     "px": 807.4,
+     "py": 542.3,
+     "rel": -79.08,
+     "dist": 4.86,
+     "wall": "N",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam15_vent_se",
+     "px": 1545.9,
+     "py": 409.9,
+     "rel": 13.24,
+     "dist": 5.9,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam10_storage",
+     "px": 1699.1,
+     "py": 538.3,
+     "rel": 32.38,
+     "dist": 5.2,
+     "wall": "E",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam08_east_hall",
+     "px": 1872.8,
+     "py": 536.1,
+     "rel": 54.1,
+     "dist": 5.2,
+     "wall": "E",
+     "kind": "door",
+     "vent": false,
+     "target": false
+    },
+    {
+     "to": "cam13_vent_ne",
+     "px": 2025.9,
+     "py": 409.9,
+     "rel": 73.24,
+     "dist": 5.9,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam12_vent_nw": {
+   "id": "cam12_vent_nw",
+   "name": "",
+   "name_key": "DRM_N12",
+   "kind": "vent",
+   "heading": -0.17,
+   "eye": 0.62,
+   "size": [
+    1.05,
+    10.3
+   ],
+   "map": [
+    186,
+    536
+   ],
+   "neighbours": [
+    "cam02_dining",
+    "cam05_kitchen",
+    "cam11_arcade",
+    "cam13_vent_ne",
+    "cam14_vent_sw",
+    "cam16_vent_n_stage"
+   ],
+   "doors": [
+    {
+     "to": "cam05_kitchen",
+     "px": 113.7,
+     "py": 484.4,
+     "rel": -165.78,
+     "dist": 2.06,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam13_vent_ne",
+     "px": 961.2,
+     "py": 495.4,
+     "rel": -59.85,
+     "dist": 0.59,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam16_vent_n_stage",
+     "px": 1349.3,
+     "py": 483.5,
+     "rel": -11.33,
+     "dist": 2.65,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam14_vent_sw",
+     "px": 1527.9,
+     "py": 533.4,
+     "rel": 10.99,
+     "dist": 2.65,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam11_arcade",
+     "px": 1916.1,
+     "py": 700.4,
+     "rel": 59.51,
+     "dist": 0.59,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam02_dining",
+     "px": 2763.6,
+     "py": 548.3,
+     "rel": 165.44,
+     "dist": 2.06,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam13_vent_ne": {
+   "id": "cam13_vent_ne",
+   "name": "",
+   "name_key": "DRM_N13",
+   "kind": "vent",
+   "heading": 1.03,
+   "eye": 0.62,
+   "size": [
+    1.05,
+    10.3
+   ],
+   "map": [
+    740,
+    536
+   ],
+   "neighbours": [
+    "cam02_dining",
+    "cam04_backstage",
+    "cam10_storage",
+    "cam11_arcade",
+    "cam12_vent_nw",
+    "cam15_vent_se",
+    "cam17_vent_n_party"
+   ],
+   "doors": [
+    {
+     "to": "cam04_backstage",
+     "px": 123.3,
+     "py": 484.4,
+     "rel": -164.58,
+     "dist": 2.06,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam11_arcade",
+     "px": 970.8,
+     "py": 495.4,
+     "rel": -58.65,
+     "dist": 0.59,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam15_vent_se",
+     "px": 1358.9,
+     "py": 483.5,
+     "rel": -10.13,
+     "dist": 2.65,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam17_vent_n_party",
+     "px": 1537.5,
+     "py": 533.4,
+     "rel": 12.19,
+     "dist": 2.65,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam12_vent_nw",
+     "px": 1653.2,
+     "py": 597.1,
+     "rel": 26.64,
+     "dist": 1.19,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam10_storage",
+     "px": 2508.2,
+     "py": 672.1,
+     "rel": 133.53,
+     "dist": 0.7,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam02_dining",
+     "px": 2773.2,
+     "py": 548.3,
+     "rel": 166.64,
+     "dist": 2.06,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam14_vent_sw": {
+   "id": "cam14_vent_sw",
+   "name": "",
+   "name_key": "DRM_N14",
+   "kind": "vent",
+   "heading": -0.0,
+   "eye": 0.62,
+   "size": [
+    1.05,
+    11.3
+   ],
+   "map": [
+    186,
+    726
+   ],
+   "neighbours": [
+    "cam05_kitchen",
+    "cam11_arcade",
+    "cam12_vent_nw",
+    "cam15_vent_se",
+    "cam16_vent_n_stage"
+   ],
+   "doors": [
+    {
+     "to": "cam11_arcade",
+     "px": 115.1,
+     "py": 484.4,
+     "rel": -165.61,
+     "dist": 2.06,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam15_vent_se",
+     "px": 1350.7,
+     "py": 483.5,
+     "rel": -11.16,
+     "dist": 2.65,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam16_vent_n_stage",
+     "px": 1529.3,
+     "py": 533.4,
+     "rel": 11.16,
+     "dist": 2.65,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam12_vent_nw",
+     "px": 1917.4,
+     "py": 700.4,
+     "rel": 59.68,
+     "dist": 0.59,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam05_kitchen",
+     "px": 2764.9,
+     "py": 548.3,
+     "rel": 165.61,
+     "dist": 2.06,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam15_vent_se": {
+   "id": "cam15_vent_se",
+   "name": "",
+   "name_key": "DRM_N15",
+   "kind": "vent",
+   "heading": -0.0,
+   "eye": 0.62,
+   "size": [
+    1.05,
+    8.2
+   ],
+   "map": [
+    740,
+    726
+   ],
+   "neighbours": [
+    "cam10_storage",
+    "cam11_arcade",
+    "cam13_vent_ne",
+    "cam14_vent_sw",
+    "cam17_vent_n_party"
+   ],
+   "doors": [
+    {
+     "to": "cam11_arcade",
+     "px": 115.1,
+     "py": 484.4,
+     "rel": -165.61,
+     "dist": 2.06,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam14_vent_sw",
+     "px": 1350.7,
+     "py": 483.5,
+     "rel": -11.16,
+     "dist": 2.65,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam17_vent_n_party",
+     "px": 1529.3,
+     "py": 533.4,
+     "rel": 11.16,
+     "dist": 2.65,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam13_vent_ne",
+     "px": 1917.4,
+     "py": 700.4,
+     "rel": 59.68,
+     "dist": 0.59,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam10_storage",
+     "px": 2764.9,
+     "py": 548.3,
+     "rel": 165.61,
+     "dist": 2.06,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam16_vent_n_stage": {
+   "id": "cam16_vent_n_stage",
+   "name": "",
+   "name_key": "DRM_N16",
+   "kind": "vent",
+   "heading": -0.0,
+   "eye": 0.62,
+   "size": [
+    1.05,
+    9.8
+   ],
+   "map": [
+    248,
+    84
+   ],
+   "neighbours": [
+    "cam01_stage",
+    "cam12_vent_nw",
+    "cam14_vent_sw",
+    "cam17_vent_n_party"
+   ],
+   "doors": [
+    {
+     "to": "cam12_vent_nw",
+     "px": 115.1,
+     "py": 484.4,
+     "rel": -165.61,
+     "dist": 2.06,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam17_vent_n_party",
+     "px": 1350.7,
+     "py": 483.5,
+     "rel": -11.16,
+     "dist": 2.65,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam14_vent_sw",
+     "px": 1529.3,
+     "py": 533.4,
+     "rel": 11.16,
+     "dist": 2.65,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam01_stage",
+     "px": 2764.9,
+     "py": 548.3,
+     "rel": 165.61,
+     "dist": 2.06,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  },
+  "cam17_vent_n_party": {
+   "id": "cam17_vent_n_party",
+   "name": "",
+   "name_key": "DRM_N17",
+   "kind": "vent",
+   "heading": -0.0,
+   "eye": 0.62,
+   "size": [
+    1.05,
+    10.4
+   ],
+   "map": [
+    652,
+    84
+   ],
+   "neighbours": [
+    "cam03_party",
+    "cam13_vent_ne",
+    "cam15_vent_se",
+    "cam16_vent_n_stage"
+   ],
+   "doors": [
+    {
+     "to": "cam13_vent_ne",
+     "px": 115.1,
+     "py": 484.4,
+     "rel": -165.61,
+     "dist": 2.06,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam16_vent_n_stage",
+     "px": 1350.7,
+     "py": 483.5,
+     "rel": -11.16,
+     "dist": 2.65,
+     "wall": "W",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam15_vent_se",
+     "px": 1529.3,
+     "py": 533.4,
+     "rel": 11.16,
+     "dist": 2.65,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    },
+    {
+     "to": "cam03_party",
+     "px": 2764.9,
+     "py": 548.3,
+     "rel": 165.61,
+     "dist": 2.06,
+     "wall": "E",
+     "kind": "vent",
+     "vent": true,
+     "target": false
+    }
+   ]
+  }
+ }
+}

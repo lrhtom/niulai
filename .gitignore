@@ -1,0 +1,34 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+
+# Blender automatic backups
+*.blend[0-9]*
+
+# Local builds, captures and test output
+/.build/
+/builds/
+/promo/*
+!/promo/.gdignore
+
+# Large art sources are versioned as Release archives.
+# Keep documentation and provenance in Git.
+/art/blend/*
+!/art/blend/README.md
+/art/render/
+/art/lib/*
+!/art/lib/LICENSES.md
+!/art/lib/ref/
+/art/lib/ref/*
+!/art/lib/ref/niulai/
+/art/lib/ref/niulai/*
+!/art/lib/ref/niulai/README.md
+
+# Local credentials
+.env
+.env.*
+!.env.example

@@ -1,0 +1,22 @@
+{
+ "size": [
+  2880,
+  960
+ ],
+ "rooms": [
+  "stw",
+  "tea",
+  "ele",
+  "lobby",
+  "board",
+  "ste",
+  "corw",
+  "corc",
+  "core",
+  "ceo",
+  "chief",
+  "founder",
+  "arch"
+ ],
+ "missing": []
+}

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://art/script/promo/_probe_cell_door.gd" id="1_cd"]
+
+[node name="probe" type="Node"]
+script = ExtResource("1_cd")
